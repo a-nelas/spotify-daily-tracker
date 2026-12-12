@@ -1,8 +1,8 @@
 {
   "region": "jp",
   "label": "Japan",
-  "chart_date": "2026-12-09",
-  "generated_at": "2026-12-11T11:23:08.458262+00:00",
+  "chart_date": "2026-12-10",
+  "generated_at": "2026-12-12T11:42:40.444312+00:00",
   "source_mode": "kworb.net daily chart",
   "source_url": "https://kworb.net/spotify/country/jp_daily.html",
   "entry_count": 200,
@@ -30,8 +30,8 @@
       "track_id": "7L1UsUbSqowTKwrgT0v8AS",
       "track_url": "https://open.spotify.com/track/7L1UsUbSqowTKwrgT0v8AS",
       "peak_rank": 1,
-      "days_on_chart": 161,
-      "streams": 338897
+      "days_on_chart": 162,
+      "streams": 356299
     },
     {
       "rank": 2,
@@ -47,8 +47,8 @@
       "track_id": "2j0mQg77Ivev2aIksyiiqc",
       "track_url": "https://open.spotify.com/track/2j0mQg77Ivev2aIksyiiqc",
       "peak_rank": 1,
-      "days_on_chart": 70,
-      "streams": 325994
+      "days_on_chart": 71,
+      "streams": 324511
     },
     {
       "rank": 3,
@@ -64,8 +64,8 @@
       "track_id": "4GvJskA0Jn4NorP2YWxuaf",
       "track_url": "https://open.spotify.com/track/4GvJskA0Jn4NorP2YWxuaf",
       "peak_rank": 1,
-      "days_on_chart": 291,
-      "streams": 301282
+      "days_on_chart": 292,
+      "streams": 297556
     },
     {
       "rank": 4,
@@ -81,15 +81,32 @@
       "track_id": "35MeePbBnryubkVG0v8GbI",
       "track_url": "https://open.spotify.com/track/35MeePbBnryubkVG0v8GbI",
       "peak_rank": 2,
-      "days_on_chart": 591,
-      "streams": 271150
+      "days_on_chart": 592,
+      "streams": 278926
     },
     {
       "rank": 5,
+      "prev_rank": 6,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "告白",
+      "artists": [
+        "Ayumu Imazu"
+      ],
+      "track_id": "5oqqAXPyGPmDJvAhE2YRNg",
+      "track_url": "https://open.spotify.com/track/5oqqAXPyGPmDJvAhE2YRNg",
+      "peak_rank": 5,
+      "days_on_chart": 8,
+      "streams": 275629
+    },
+    {
+      "rank": 6,
       "prev_rank": 5,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "down",
+        "delta": -1
       },
       "title": "체포하겠어",
       "artists": [
@@ -98,29 +115,29 @@
       "track_id": "30T1Q5lsYzCEKzifUWwFWM",
       "track_url": "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM",
       "peak_rank": 5,
-      "days_on_chart": 28,
-      "streams": 251992
-    },
-    {
-      "rank": 6,
-      "prev_rank": 8,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "告白",
-      "artists": [
-        "Ayumu Imazu"
-      ],
-      "track_id": "5oqqAXPyGPmDJvAhE2YRNg",
-      "track_url": "https://open.spotify.com/track/5oqqAXPyGPmDJvAhE2YRNg",
-      "peak_rank": 6,
-      "days_on_chart": 7,
-      "streams": 250269
+      "days_on_chart": 29,
+      "streams": 249668
     },
     {
       "rank": 7,
-      "prev_rank": 6,
+      "prev_rank": 8,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "クリスマスソング",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "5P8ZvBQoCrujjNcLAxO3Su",
+      "track_url": "https://open.spotify.com/track/5P8ZvBQoCrujjNcLAxO3Su",
+      "peak_rank": 1,
+      "days_on_chart": 1899,
+      "streams": 239490
+    },
+    {
+      "rank": 8,
+      "prev_rank": 7,
       "change": {
         "status": "down",
         "delta": -1
@@ -132,46 +149,12 @@
       "track_id": "3hBAYbAECEix9raaTq8S3H",
       "track_url": "https://open.spotify.com/track/3hBAYbAECEix9raaTq8S3H",
       "peak_rank": 3,
-      "days_on_chart": 1817,
-      "streams": 235223
-    },
-    {
-      "rank": 8,
-      "prev_rank": 7,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "クリスマスソング",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "5P8ZvBQoCrujjNcLAxO3Su",
-      "track_url": "https://open.spotify.com/track/5P8ZvBQoCrujjNcLAxO3Su",
-      "peak_rank": 1,
-      "days_on_chart": 1898,
-      "streams": 234642
+      "days_on_chart": 1818,
+      "streams": 235669
     },
     {
       "rank": 9,
-      "prev_rank": 9,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "It's Me",
-      "artists": [
-        "ILLIT"
-      ],
-      "track_id": "1D5L58KLBbceOynTP4DQnY",
-      "track_url": "https://open.spotify.com/track/1D5L58KLBbceOynTP4DQnY",
-      "peak_rank": 2,
-      "days_on_chart": 223,
-      "streams": 218599
-    },
-    {
-      "rank": 10,
-      "prev_rank": 11,
+      "prev_rank": 10,
       "change": {
         "status": "up",
         "delta": 1
@@ -183,15 +166,32 @@
       "track_id": "3QIAwtEEDOrv0g5NKCGrXZ",
       "track_url": "https://open.spotify.com/track/3QIAwtEEDOrv0g5NKCGrXZ",
       "peak_rank": 2,
-      "days_on_chart": 2618,
-      "streams": 207504
+      "days_on_chart": 2619,
+      "streams": 218963
     },
     {
-      "rank": 11,
-      "prev_rank": 10,
+      "rank": 10,
+      "prev_rank": 9,
       "change": {
         "status": "down",
         "delta": -1
+      },
+      "title": "It's Me",
+      "artists": [
+        "ILLIT"
+      ],
+      "track_id": "1D5L58KLBbceOynTP4DQnY",
+      "track_url": "https://open.spotify.com/track/1D5L58KLBbceOynTP4DQnY",
+      "peak_rank": 2,
+      "days_on_chart": 224,
+      "streams": 215427
+    },
+    {
+      "rank": 11,
+      "prev_rank": 11,
+      "change": {
+        "status": "same",
+        "delta": 0
       },
       "title": "運命さがし",
       "artists": [
@@ -200,8 +200,8 @@
       "track_id": "76lukrvGiAM7GBcjE4Gx4h",
       "track_url": "https://open.spotify.com/track/76lukrvGiAM7GBcjE4Gx4h",
       "peak_rank": 3,
-      "days_on_chart": 86,
-      "streams": 201327
+      "days_on_chart": 87,
+      "streams": 204529
     },
     {
       "rank": 12,
@@ -217,8 +217,8 @@
       "track_id": "4GqO80eGXA542oTvlYv4LS",
       "track_url": "https://open.spotify.com/track/4GqO80eGXA542oTvlYv4LS",
       "peak_rank": 6,
-      "days_on_chart": 2305,
-      "streams": 199035
+      "days_on_chart": 2306,
+      "streams": 203127
     },
     {
       "rank": 13,
@@ -234,8 +234,8 @@
       "track_id": "3Z8NMM7IRu4YKDHBo6vmX3",
       "track_url": "https://open.spotify.com/track/3Z8NMM7IRu4YKDHBo6vmX3",
       "peak_rank": 1,
-      "days_on_chart": 151,
-      "streams": 189839
+      "days_on_chart": 152,
+      "streams": 192905
     },
     {
       "rank": 14,
@@ -251,29 +251,12 @@
       "track_id": "0vDqNzQqEhl7boeRS3Joli",
       "track_url": "https://open.spotify.com/track/0vDqNzQqEhl7boeRS3Joli",
       "peak_rank": 2,
-      "days_on_chart": 396,
-      "streams": 186438
+      "days_on_chart": 397,
+      "streams": 189088
     },
     {
       "rank": 15,
-      "prev_rank": 15,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "ザッツ！超常",
-      "artists": [
-        "M!LK"
-      ],
-      "track_id": "5u9rjyUgfIJXRk0RHKQ2GK",
-      "track_url": "https://open.spotify.com/track/5u9rjyUgfIJXRk0RHKQ2GK",
-      "peak_rank": 4,
-      "days_on_chart": 45,
-      "streams": 177604
-    },
-    {
-      "rank": 16,
-      "prev_rank": 17,
+      "prev_rank": 16,
       "change": {
         "status": "up",
         "delta": 1
@@ -285,15 +268,15 @@
       "track_id": "3RvdkNMcSy71m0aT6UF9Uf",
       "track_url": "https://open.spotify.com/track/3RvdkNMcSy71m0aT6UF9Uf",
       "peak_rank": 1,
-      "days_on_chart": 1945,
-      "streams": 172980
+      "days_on_chart": 1946,
+      "streams": 181371
     },
     {
-      "rank": 17,
-      "prev_rank": 16,
+      "rank": 16,
+      "prev_rank": 17,
       "change": {
-        "status": "down",
-        "delta": -1
+        "status": "up",
+        "delta": 1
       },
       "title": "高嶺の花子さん",
       "artists": [
@@ -302,83 +285,32 @@
       "track_id": "2jdbZGFp8KVTuk0YxDNL4l",
       "track_url": "https://open.spotify.com/track/2jdbZGFp8KVTuk0YxDNL4l",
       "peak_rank": 2,
-      "days_on_chart": 2842,
-      "streams": 171214
+      "days_on_chart": 2843,
+      "streams": 176489
+    },
+    {
+      "rank": 17,
+      "prev_rank": 15,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "ザッツ！超常",
+      "artists": [
+        "M!LK"
+      ],
+      "track_id": "5u9rjyUgfIJXRk0RHKQ2GK",
+      "track_url": "https://open.spotify.com/track/5u9rjyUgfIJXRk0RHKQ2GK",
+      "peak_rank": 4,
+      "days_on_chart": 46,
+      "streams": 175484
     },
     {
       "rank": 18,
-      "prev_rank": 18,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "ライラック",
-      "artists": [
-        "Mrs. GREEN APPLE"
-      ],
-      "track_id": "78W4mTLIh4qoLu92W4IQhO",
-      "track_url": "https://open.spotify.com/track/78W4mTLIh4qoLu92W4IQhO",
-      "peak_rank": 1,
-      "days_on_chart": 973,
-      "streams": 167803
-    },
-    {
-      "rank": 19,
-      "prev_rank": 20,
+      "prev_rank": 22,
       "change": {
         "status": "up",
-        "delta": 1
-      },
-      "title": "lulu.",
-      "artists": [
-        "Mrs. GREEN APPLE"
-      ],
-      "track_id": "0vE1WglBbhmd5wDO49lcih",
-      "track_url": "https://open.spotify.com/track/0vE1WglBbhmd5wDO49lcih",
-      "peak_rank": 1,
-      "days_on_chart": 333,
-      "streams": 163421
-    },
-    {
-      "rank": 20,
-      "prev_rank": 19,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "日曜日",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "1LDxe7AgJ7DRYdV012EmyR",
-      "track_url": "https://open.spotify.com/track/1LDxe7AgJ7DRYdV012EmyR",
-      "peak_rank": 8,
-      "days_on_chart": 282,
-      "streams": 162571
-    },
-    {
-      "rank": 21,
-      "prev_rank": 21,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "Soranji",
-      "artists": [
-        "Mrs. GREEN APPLE"
-      ],
-      "track_id": "3YML5IHoqWbw9c9vJJvrvM",
-      "track_url": "https://open.spotify.com/track/3YML5IHoqWbw9c9vJJvrvM",
-      "peak_rank": 6,
-      "days_on_chart": 1514,
-      "streams": 162473
-    },
-    {
-      "rank": 22,
-      "prev_rank": 25,
-      "change": {
-        "status": "up",
-        "delta": 3
+        "delta": 4
       },
       "title": "恋",
       "artists": [
@@ -387,15 +319,117 @@
       "track_id": "7f9DsQEsIoeTwKxV6shsom",
       "track_url": "https://open.spotify.com/track/7f9DsQEsIoeTwKxV6shsom",
       "peak_rank": 15,
-      "days_on_chart": 1446,
-      "streams": 161189
+      "days_on_chart": 1447,
+      "streams": 169025
     },
     {
-      "rank": 23,
-      "prev_rank": 22,
+      "rank": 19,
+      "prev_rank": 18,
       "change": {
         "status": "down",
         "delta": -1
+      },
+      "title": "ライラック",
+      "artists": [
+        "Mrs. GREEN APPLE"
+      ],
+      "track_id": "78W4mTLIh4qoLu92W4IQhO",
+      "track_url": "https://open.spotify.com/track/78W4mTLIh4qoLu92W4IQhO",
+      "peak_rank": 1,
+      "days_on_chart": 974,
+      "streams": 168938
+    },
+    {
+      "rank": 20,
+      "prev_rank": 21,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "Soranji",
+      "artists": [
+        "Mrs. GREEN APPLE"
+      ],
+      "track_id": "3YML5IHoqWbw9c9vJJvrvM",
+      "track_url": "https://open.spotify.com/track/3YML5IHoqWbw9c9vJJvrvM",
+      "peak_rank": 6,
+      "days_on_chart": 1515,
+      "streams": 166181
+    },
+    {
+      "rank": 21,
+      "prev_rank": 25,
+      "change": {
+        "status": "up",
+        "delta": 4
+      },
+      "title": "夢中",
+      "artists": [
+        "BE:FIRST"
+      ],
+      "track_id": "7KNY1e9x1MDvpBAmIAN3tz",
+      "track_url": "https://open.spotify.com/track/7KNY1e9x1MDvpBAmIAN3tz",
+      "peak_rank": 4,
+      "days_on_chart": 595,
+      "streams": 164164
+    },
+    {
+      "rank": 22,
+      "prev_rank": 19,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "lulu.",
+      "artists": [
+        "Mrs. GREEN APPLE"
+      ],
+      "track_id": "0vE1WglBbhmd5wDO49lcih",
+      "track_url": "https://open.spotify.com/track/0vE1WglBbhmd5wDO49lcih",
+      "peak_rank": 1,
+      "days_on_chart": 334,
+      "streams": 159890
+    },
+    {
+      "rank": 23,
+      "prev_rank": 20,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "日曜日",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "1LDxe7AgJ7DRYdV012EmyR",
+      "track_url": "https://open.spotify.com/track/1LDxe7AgJ7DRYdV012EmyR",
+      "peak_rank": 8,
+      "days_on_chart": 283,
+      "streams": 159755
+    },
+    {
+      "rank": 24,
+      "prev_rank": 26,
+      "change": {
+        "status": "up",
+        "delta": 2
+      },
+      "title": "爆裂愛してる",
+      "artists": [
+        "M!LK"
+      ],
+      "track_id": "1F1hibBCtNeObRMmEMLHNh",
+      "track_url": "https://open.spotify.com/track/1F1hibBCtNeObRMmEMLHNh",
+      "peak_rank": 1,
+      "days_on_chart": 305,
+      "streams": 159174
+    },
+    {
+      "rank": 25,
+      "prev_rank": 23,
+      "change": {
+        "status": "down",
+        "delta": -2
       },
       "title": "ありふれた世界の果てに",
       "artists": [
@@ -408,15 +442,15 @@
       "track_id": "7HNGIBi7xkcN1YGyhdjPkA",
       "track_url": "https://open.spotify.com/track/7HNGIBi7xkcN1YGyhdjPkA",
       "peak_rank": 3,
-      "days_on_chart": 93,
-      "streams": 160357
+      "days_on_chart": 94,
+      "streams": 158440
     },
     {
-      "rank": 24,
+      "rank": 26,
       "prev_rank": 24,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "down",
+        "delta": -2
       },
       "title": "ダーリン",
       "artists": [
@@ -425,67 +459,15 @@
       "track_id": "7ikOwlVju9HYUKthPiNHwr",
       "track_url": "https://open.spotify.com/track/7ikOwlVju9HYUKthPiNHwr",
       "peak_rank": 1,
-      "days_on_chart": 690,
-      "streams": 159729
-    },
-    {
-      "rank": 25,
-      "prev_rank": 28,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "夢中",
-      "artists": [
-        "BE:FIRST"
-      ],
-      "track_id": "7KNY1e9x1MDvpBAmIAN3tz",
-      "track_url": "https://open.spotify.com/track/7KNY1e9x1MDvpBAmIAN3tz",
-      "peak_rank": 4,
-      "days_on_chart": 594,
-      "streams": 157534
-    },
-    {
-      "rank": 26,
-      "prev_rank": 23,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "爆裂愛してる",
-      "artists": [
-        "M!LK"
-      ],
-      "track_id": "1F1hibBCtNeObRMmEMLHNh",
-      "track_url": "https://open.spotify.com/track/1F1hibBCtNeObRMmEMLHNh",
-      "peak_rank": 1,
-      "days_on_chart": 304,
-      "streams": 149396
+      "days_on_chart": 691,
+      "streams": 153773
     },
     {
       "rank": 27,
-      "prev_rank": 26,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "点描の唄",
-      "artists": [
-        "Mrs. GREEN APPLE",
-        "Sonoko Inoue"
-      ],
-      "track_id": "1sIIlVrnPhrvmTrHtzM7tV",
-      "track_url": "https://open.spotify.com/track/1sIIlVrnPhrvmTrHtzM7tV",
-      "peak_rank": 5,
-      "days_on_chart": 2753,
-      "streams": 149296
-    },
-    {
-      "rank": 28,
-      "prev_rank": 32,
+      "prev_rank": 28,
       "change": {
         "status": "up",
-        "delta": 4
+        "delta": 1
       },
       "title": "奏(かなで)",
       "artists": [
@@ -494,32 +476,15 @@
       "track_id": "5RbMlPFL4gVyEHW2lEOuzG",
       "track_url": "https://open.spotify.com/track/5RbMlPFL4gVyEHW2lEOuzG",
       "peak_rank": 18,
-      "days_on_chart": 2300,
-      "streams": 148884
+      "days_on_chart": 2301,
+      "streams": 153353
     },
     {
-      "rank": 29,
-      "prev_rank": 27,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "マリーゴールド",
-      "artists": [
-        "Aimyon"
-      ],
-      "track_id": "2cKiHG16JBiqHdi7Llq0r7",
-      "track_url": "https://open.spotify.com/track/2cKiHG16JBiqHdi7Llq0r7",
-      "peak_rank": 1,
-      "days_on_chart": 3067,
-      "streams": 147702
-    },
-    {
-      "rank": 30,
-      "prev_rank": 31,
+      "rank": 28,
+      "prev_rank": 30,
       "change": {
         "status": "up",
-        "delta": 1
+        "delta": 2
       },
       "title": "HAPPY BIRTHDAY",
       "artists": [
@@ -528,12 +493,12 @@
       "track_id": "4FMz2RFrbDGzJO7K4D0vS3",
       "track_url": "https://open.spotify.com/track/4FMz2RFrbDGzJO7K4D0vS3",
       "peak_rank": 11,
-      "days_on_chart": 2251,
-      "streams": 146382
+      "days_on_chart": 2252,
+      "streams": 151876
     },
     {
-      "rank": 31,
-      "prev_rank": 33,
+      "rank": 29,
+      "prev_rank": 31,
       "change": {
         "status": "up",
         "delta": 2
@@ -545,32 +510,50 @@
       "track_id": "1YVuXOCjN1GkGYqZ8RCcF3",
       "track_url": "https://open.spotify.com/track/1YVuXOCjN1GkGYqZ8RCcF3",
       "peak_rank": 16,
-      "days_on_chart": 625,
-      "streams": 144946
+      "days_on_chart": 626,
+      "streams": 149638
     },
     {
-      "rank": 32,
+      "rank": 30,
       "prev_rank": 29,
       "change": {
         "status": "down",
-        "delta": -3
+        "delta": -1
       },
-      "title": "オールドファッション",
+      "title": "マリーゴールド",
       "artists": [
-        "back number"
+        "Aimyon"
       ],
-      "track_id": "0Xn30nT5EKFPsWvpiJ2Iav",
-      "track_url": "https://open.spotify.com/track/0Xn30nT5EKFPsWvpiJ2Iav",
-      "peak_rank": 29,
-      "days_on_chart": 1776,
-      "streams": 144629
+      "track_id": "2cKiHG16JBiqHdi7Llq0r7",
+      "track_url": "https://open.spotify.com/track/2cKiHG16JBiqHdi7Llq0r7",
+      "peak_rank": 1,
+      "days_on_chart": 3068,
+      "streams": 147524
     },
     {
-      "rank": 33,
-      "prev_rank": 30,
+      "rank": 31,
+      "prev_rank": 27,
       "change": {
         "status": "down",
-        "delta": -3
+        "delta": -4
+      },
+      "title": "点描の唄",
+      "artists": [
+        "Mrs. GREEN APPLE",
+        "Sonoko Inoue"
+      ],
+      "track_id": "1sIIlVrnPhrvmTrHtzM7tV",
+      "track_url": "https://open.spotify.com/track/1sIIlVrnPhrvmTrHtzM7tV",
+      "peak_rank": 5,
+      "days_on_chart": 2754,
+      "streams": 145826
+    },
+    {
+      "rank": 32,
+      "prev_rank": 33,
+      "change": {
+        "status": "up",
+        "delta": 1
       },
       "title": "IRIS OUT",
       "artists": [
@@ -579,30 +562,29 @@
       "track_id": "59hVbgr8rfYkDbHfr8RcGI",
       "track_url": "https://open.spotify.com/track/59hVbgr8rfYkDbHfr8RcGI",
       "peak_rank": 1,
-      "days_on_chart": 452,
-      "streams": 144569
+      "days_on_chart": 453,
+      "streams": 144130
+    },
+    {
+      "rank": 33,
+      "prev_rank": 40,
+      "change": {
+        "status": "up",
+        "delta": 7
+      },
+      "title": "君はロックを聴かない",
+      "artists": [
+        "Aimyon"
+      ],
+      "track_id": "59eluCMn0XbOWqeWQ91FTM",
+      "track_url": "https://open.spotify.com/track/59eluCMn0XbOWqeWQ91FTM",
+      "peak_rank": 2,
+      "days_on_chart": 3235,
+      "streams": 139278
     },
     {
       "rank": 34,
-      "prev_rank": 34,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "BPM",
-      "artists": [
-        "Kvi Baba",
-        "KREVA"
-      ],
-      "track_id": "6SMUXzvpo1dGg1N7QaMjvy",
-      "track_url": "https://open.spotify.com/track/6SMUXzvpo1dGg1N7QaMjvy",
-      "peak_rank": 15,
-      "days_on_chart": 227,
-      "streams": 139089
-    },
-    {
-      "rank": 35,
-      "prev_rank": 36,
+      "prev_rank": 35,
       "change": {
         "status": "up",
         "delta": 1
@@ -614,46 +596,12 @@
       "track_id": "7dTW21YAJxnAOiUh7Rtu9S",
       "track_url": "https://open.spotify.com/track/7dTW21YAJxnAOiUh7Rtu9S",
       "peak_rank": 1,
-      "days_on_chart": 2196,
-      "streams": 136017
+      "days_on_chart": 2197,
+      "streams": 137963
     },
     {
-      "rank": 36,
-      "prev_rank": 37,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Dance on Christmas",
-      "artists": [
-        "BE:FIRST"
-      ],
-      "track_id": "70kkcyjSpxTaS9pnOE5Jlk",
-      "track_url": "https://open.spotify.com/track/70kkcyjSpxTaS9pnOE5Jlk",
-      "peak_rank": 36,
-      "days_on_chart": 11,
-      "streams": 135576
-    },
-    {
-      "rank": 37,
+      "rank": 35,
       "prev_rank": 38,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "愛をこめて花束を",
-      "artists": [
-        "Superfly"
-      ],
-      "track_id": "7CmWXD3w1xOO53AAO4LRVQ",
-      "track_url": "https://open.spotify.com/track/7CmWXD3w1xOO53AAO4LRVQ",
-      "peak_rank": 4,
-      "days_on_chart": 2405,
-      "streams": 134481
-    },
-    {
-      "rank": 38,
-      "prev_rank": 41,
       "change": {
         "status": "up",
         "delta": 3
@@ -665,83 +613,33 @@
       "track_id": "5P3Nmg0jSYfrSKoYonTGan",
       "track_url": "https://open.spotify.com/track/5P3Nmg0jSYfrSKoYonTGan",
       "peak_rank": 6,
-      "days_on_chart": 73,
-      "streams": 134392
+      "days_on_chart": 74,
+      "streams": 136007
     },
     {
-      "rank": 39,
-      "prev_rank": 40,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "瞬き",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "7hIfpcdUZcyCKHYy8gp49E",
-      "track_url": "https://open.spotify.com/track/7hIfpcdUZcyCKHYy8gp49E",
-      "peak_rank": 30,
-      "days_on_chart": 1223,
-      "streams": 130388
-    },
-    {
-      "rank": 40,
-      "prev_rank": 39,
+      "rank": 36,
+      "prev_rank": 34,
       "change": {
         "status": "down",
-        "delta": -1
+        "delta": -2
       },
-      "title": "君はロックを聴かない",
+      "title": "BPM",
       "artists": [
-        "Aimyon"
+        "Kvi Baba",
+        "KREVA"
       ],
-      "track_id": "59eluCMn0XbOWqeWQ91FTM",
-      "track_url": "https://open.spotify.com/track/59eluCMn0XbOWqeWQ91FTM",
-      "peak_rank": 2,
-      "days_on_chart": 3234,
-      "streams": 130253
+      "track_id": "6SMUXzvpo1dGg1N7QaMjvy",
+      "track_url": "https://open.spotify.com/track/6SMUXzvpo1dGg1N7QaMjvy",
+      "peak_rank": 15,
+      "days_on_chart": 228,
+      "streams": 135701
     },
     {
-      "rank": 41,
-      "prev_rank": 47,
+      "rank": 37,
+      "prev_rank": 43,
       "change": {
         "status": "up",
         "delta": 6
-      },
-      "title": "君の恋人になったら",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "0k4KaqElLVjdR6sVHPTS6h",
-      "track_url": "https://open.spotify.com/track/0k4KaqElLVjdR6sVHPTS6h",
-      "peak_rank": 21,
-      "days_on_chart": 889,
-      "streams": 129835
-    },
-    {
-      "rank": 42,
-      "prev_rank": 44,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "青と夏",
-      "artists": [
-        "Mrs. GREEN APPLE"
-      ],
-      "track_id": "5BC6kr6etk2Y9J62AyI4i3",
-      "track_url": "https://open.spotify.com/track/5BC6kr6etk2Y9J62AyI4i3",
-      "peak_rank": 2,
-      "days_on_chart": 3069,
-      "streams": 128845
-    },
-    {
-      "rank": 43,
-      "prev_rank": 43,
-      "change": {
-        "status": "same",
-        "delta": 0
       },
       "title": "きらり",
       "artists": [
@@ -750,49 +648,66 @@
       "track_id": "51oc6MEsXTpnPn6GOw5VuP",
       "track_url": "https://open.spotify.com/track/51oc6MEsXTpnPn6GOw5VuP",
       "peak_rank": 3,
-      "days_on_chart": 2048,
-      "streams": 128601
+      "days_on_chart": 2049,
+      "streams": 135397
     },
     {
-      "rank": 44,
-      "prev_rank": 45,
+      "rank": 38,
+      "prev_rank": 32,
+      "change": {
+        "status": "down",
+        "delta": -6
+      },
+      "title": "オールドファッション",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "0Xn30nT5EKFPsWvpiJ2Iav",
+      "track_url": "https://open.spotify.com/track/0Xn30nT5EKFPsWvpiJ2Iav",
+      "peak_rank": 29,
+      "days_on_chart": 1777,
+      "streams": 134654
+    },
+    {
+      "rank": 39,
+      "prev_rank": 39,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "瞬き",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "7hIfpcdUZcyCKHYy8gp49E",
+      "track_url": "https://open.spotify.com/track/7hIfpcdUZcyCKHYy8gp49E",
+      "peak_rank": 30,
+      "days_on_chart": 1224,
+      "streams": 134060
+    },
+    {
+      "rank": 40,
+      "prev_rank": 36,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "Dance on Christmas",
+      "artists": [
+        "BE:FIRST"
+      ],
+      "track_id": "70kkcyjSpxTaS9pnOE5Jlk",
+      "track_url": "https://open.spotify.com/track/70kkcyjSpxTaS9pnOE5Jlk",
+      "peak_rank": 36,
+      "days_on_chart": 12,
+      "streams": 133987
+    },
+    {
+      "rank": 41,
+      "prev_rank": 46,
       "change": {
         "status": "up",
-        "delta": 1
-      },
-      "title": "恋人ごっこ",
-      "artists": [
-        "Macaroni Empitsu"
-      ],
-      "track_id": "2SihT7AVMiI2VtaAyVIcnO",
-      "track_url": "https://open.spotify.com/track/2SihT7AVMiI2VtaAyVIcnO",
-      "peak_rank": 30,
-      "days_on_chart": 2398,
-      "streams": 127212
-    },
-    {
-      "rank": 45,
-      "prev_rank": 42,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Blue Jeans",
-      "artists": [
-        "HANA"
-      ],
-      "track_id": "5klNADgwB1K5j2quV0SCDL",
-      "track_url": "https://open.spotify.com/track/5klNADgwB1K5j2quV0SCDL",
-      "peak_rank": 1,
-      "days_on_chart": 515,
-      "streams": 126659
-    },
-    {
-      "rank": 46,
-      "prev_rank": 35,
-      "change": {
-        "status": "down",
-        "delta": -11
+        "delta": 5
       },
       "title": "BUGS LIFE",
       "artists": [
@@ -801,15 +716,66 @@
       "track_id": "3o9jxRsczWG6Juy1KTDNuG",
       "track_url": "https://open.spotify.com/track/3o9jxRsczWG6Juy1KTDNuG",
       "peak_rank": 5,
-      "days_on_chart": 151,
-      "streams": 126556
+      "days_on_chart": 152,
+      "streams": 132610
     },
     {
-      "rank": 47,
-      "prev_rank": 46,
+      "rank": 42,
+      "prev_rank": 37,
+      "change": {
+        "status": "down",
+        "delta": -5
+      },
+      "title": "愛をこめて花束を",
+      "artists": [
+        "Superfly"
+      ],
+      "track_id": "7CmWXD3w1xOO53AAO4LRVQ",
+      "track_url": "https://open.spotify.com/track/7CmWXD3w1xOO53AAO4LRVQ",
+      "peak_rank": 4,
+      "days_on_chart": 2406,
+      "streams": 131043
+    },
+    {
+      "rank": 43,
+      "prev_rank": 42,
       "change": {
         "status": "down",
         "delta": -1
+      },
+      "title": "青と夏",
+      "artists": [
+        "Mrs. GREEN APPLE"
+      ],
+      "track_id": "5BC6kr6etk2Y9J62AyI4i3",
+      "track_url": "https://open.spotify.com/track/5BC6kr6etk2Y9J62AyI4i3",
+      "peak_rank": 2,
+      "days_on_chart": 3070,
+      "streams": 129086
+    },
+    {
+      "rank": 44,
+      "prev_rank": 41,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "君の恋人になったら",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "0k4KaqElLVjdR6sVHPTS6h",
+      "track_url": "https://open.spotify.com/track/0k4KaqElLVjdR6sVHPTS6h",
+      "peak_rank": 21,
+      "days_on_chart": 890,
+      "streams": 126836
+    },
+    {
+      "rank": 45,
+      "prev_rank": 47,
+      "change": {
+        "status": "up",
+        "delta": 2
       },
       "title": "ケセラセラ",
       "artists": [
@@ -818,32 +784,49 @@
       "track_id": "0teqQ0PYqVDyyXJuPOyMhu",
       "track_url": "https://open.spotify.com/track/0teqQ0PYqVDyyXJuPOyMhu",
       "peak_rank": 2,
-      "days_on_chart": 1326,
-      "streams": 125369
+      "days_on_chart": 1327,
+      "streams": 126235
+    },
+    {
+      "rank": 46,
+      "prev_rank": 44,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "恋人ごっこ",
+      "artists": [
+        "Macaroni Empitsu"
+      ],
+      "track_id": "2SihT7AVMiI2VtaAyVIcnO",
+      "track_url": "https://open.spotify.com/track/2SihT7AVMiI2VtaAyVIcnO",
+      "peak_rank": 30,
+      "days_on_chart": 2399,
+      "streams": 124921
+    },
+    {
+      "rank": 47,
+      "prev_rank": 45,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "Blue Jeans",
+      "artists": [
+        "HANA"
+      ],
+      "track_id": "5klNADgwB1K5j2quV0SCDL",
+      "track_url": "https://open.spotify.com/track/5klNADgwB1K5j2quV0SCDL",
+      "peak_rank": 1,
+      "days_on_chart": 516,
+      "streams": 122534
     },
     {
       "rank": 48,
-      "prev_rank": 55,
+      "prev_rank": 49,
       "change": {
         "status": "up",
-        "delta": 7
-      },
-      "title": "エバーグリーン",
-      "artists": [
-        "OFFICIAL HIGE DANDISM"
-      ],
-      "track_id": "6eEGYbD3L0QtmcOetoNp2I",
-      "track_url": "https://open.spotify.com/track/6eEGYbD3L0QtmcOetoNp2I",
-      "peak_rank": 43,
-      "days_on_chart": 9,
-      "streams": 120200
-    },
-    {
-      "rank": 49,
-      "prev_rank": 48,
-      "change": {
-        "status": "down",
-        "delta": -1
+        "delta": 1
       },
       "title": "チェリー",
       "artists": [
@@ -852,15 +835,15 @@
       "track_id": "1ihCiJaXRl4f6Sy4LJov5z",
       "track_url": "https://open.spotify.com/track/1ihCiJaXRl4f6Sy4LJov5z",
       "peak_rank": 22,
-      "days_on_chart": 2926,
-      "streams": 118779
+      "days_on_chart": 2927,
+      "streams": 121849
     },
     {
-      "rank": 50,
+      "rank": 49,
       "prev_rank": 50,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "up",
+        "delta": 1
       },
       "title": "Pretender",
       "artists": [
@@ -869,15 +852,32 @@
       "track_id": "15HNdxGKNCIO9pgaY4n7FU",
       "track_url": "https://open.spotify.com/track/15HNdxGKNCIO9pgaY4n7FU",
       "peak_rank": 1,
-      "days_on_chart": 2794,
-      "streams": 117983
+      "days_on_chart": 2795,
+      "streams": 118882
     },
     {
-      "rank": 51,
-      "prev_rank": 49,
+      "rank": 50,
+      "prev_rank": 48,
       "change": {
         "status": "down",
         "delta": -2
+      },
+      "title": "エバーグリーン",
+      "artists": [
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "track_id": "6eEGYbD3L0QtmcOetoNp2I",
+      "track_url": "https://open.spotify.com/track/6eEGYbD3L0QtmcOetoNp2I",
+      "peak_rank": 43,
+      "days_on_chart": 10,
+      "streams": 112463
+    },
+    {
+      "rank": 51,
+      "prev_rank": 51,
+      "change": {
+        "status": "same",
+        "delta": 0
       },
       "title": "NEON",
       "artists": [
@@ -887,49 +887,32 @@
       "track_id": "5PvLNQRNRj61y3CU4SFIY4",
       "track_url": "https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4",
       "peak_rank": 8,
-      "days_on_chart": 56,
-      "streams": 114498
+      "days_on_chart": 57,
+      "streams": 111514
     },
     {
       "rank": 52,
-      "prev_rank": 51,
+      "prev_rank": 55,
       "change": {
-        "status": "down",
-        "delta": -1
+        "status": "up",
+        "delta": 3
       },
-      "title": "花束を君に",
+      "title": "うららか",
       "artists": [
-        "Hikaru Utada"
+        "Da-iCE"
       ],
-      "track_id": "31yv1hR9gw1WSEmtqsaZbD",
-      "track_url": "https://open.spotify.com/track/31yv1hR9gw1WSEmtqsaZbD",
-      "peak_rank": 7,
-      "days_on_chart": 876,
-      "streams": 108153
+      "track_id": "1DDzoKgiAZQQLqIo35mwi9",
+      "track_url": "https://open.spotify.com/track/1DDzoKgiAZQQLqIo35mwi9",
+      "peak_rank": 52,
+      "days_on_chart": 44,
+      "streams": 108681
     },
     {
       "rank": 53,
-      "prev_rank": 52,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Love Options",
-      "artists": [
-        "BESTie"
-      ],
-      "track_id": "63gCdrDtZlt1PMIGrzYEqt",
-      "track_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
-      "peak_rank": 52,
-      "days_on_chart": 40,
-      "streams": 101170
-    },
-    {
-      "rank": 54,
       "prev_rank": 54,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "up",
+        "delta": 1
       },
       "title": "All I Want for Christmas Is You",
       "artists": [
@@ -938,83 +921,15 @@
       "track_id": "0bYg9bo50gSsH3LtXe2SQn",
       "track_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
       "peak_rank": 1,
-      "days_on_chart": 443,
-      "streams": 100034
+      "days_on_chart": 444,
+      "streams": 103400
     },
     {
-      "rank": 55,
-      "prev_rank": 66,
+      "rank": 54,
+      "prev_rank": 59,
       "change": {
         "status": "up",
-        "delta": 11
-      },
-      "title": "うららか",
-      "artists": [
-        "Da-iCE"
-      ],
-      "track_id": "1DDzoKgiAZQQLqIo35mwi9",
-      "track_url": "https://open.spotify.com/track/1DDzoKgiAZQQLqIo35mwi9",
-      "peak_rank": 55,
-      "days_on_chart": 43,
-      "streams": 98643
-    },
-    {
-      "rank": 56,
-      "prev_rank": 53,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "満ちてゆく",
-      "artists": [
-        "Fujii Kaze"
-      ],
-      "track_id": "5glPFBAuA1C85tBcVWVzvO",
-      "track_url": "https://open.spotify.com/track/5glPFBAuA1C85tBcVWVzvO",
-      "peak_rank": 3,
-      "days_on_chart": 980,
-      "streams": 97054
-    },
-    {
-      "rank": 57,
-      "prev_rank": 57,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "僕のこと",
-      "artists": [
-        "Mrs. GREEN APPLE"
-      ],
-      "track_id": "0tnhoHUrHfcLi9hPknUFZ4",
-      "track_url": "https://open.spotify.com/track/0tnhoHUrHfcLi9hPknUFZ4",
-      "peak_rank": 12,
-      "days_on_chart": 2799,
-      "streams": 94912
-    },
-    {
-      "rank": 58,
-      "prev_rank": 56,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "愛を伝えたいだとか",
-      "artists": [
-        "Aimyon"
-      ],
-      "track_id": "0N8Xztr4pBHJ7V0moJWhbO",
-      "track_url": "https://open.spotify.com/track/0N8Xztr4pBHJ7V0moJWhbO",
-      "peak_rank": 4,
-      "days_on_chart": 2516,
-      "streams": 93839
-    },
-    {
-      "rank": 59,
-      "prev_rank": 61,
-      "change": {
-        "status": "up",
-        "delta": 2
+        "delta": 5
       },
       "title": "裸の心",
       "artists": [
@@ -1023,49 +938,117 @@
       "track_id": "4Jv7U0JJpbQnOrjtDwDZTZ",
       "track_url": "https://open.spotify.com/track/4Jv7U0JJpbQnOrjtDwDZTZ",
       "peak_rank": 2,
-      "days_on_chart": 2371,
-      "streams": 92929
+      "days_on_chart": 2372,
+      "streams": 100599
     },
     {
-      "rank": 60,
+      "rank": 55,
+      "prev_rank": 56,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "満ちてゆく",
+      "artists": [
+        "Fujii Kaze"
+      ],
+      "track_id": "5glPFBAuA1C85tBcVWVzvO",
+      "track_url": "https://open.spotify.com/track/5glPFBAuA1C85tBcVWVzvO",
+      "peak_rank": 3,
+      "days_on_chart": 981,
+      "streams": 100357
+    },
+    {
+      "rank": 56,
+      "prev_rank": 52,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "花束を君に",
+      "artists": [
+        "Hikaru Utada"
+      ],
+      "track_id": "31yv1hR9gw1WSEmtqsaZbD",
+      "track_url": "https://open.spotify.com/track/31yv1hR9gw1WSEmtqsaZbD",
+      "peak_rank": 7,
+      "days_on_chart": 877,
+      "streams": 100143
+    },
+    {
+      "rank": 57,
+      "prev_rank": 53,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "Love Options",
+      "artists": [
+        "BESTie"
+      ],
+      "track_id": "63gCdrDtZlt1PMIGrzYEqt",
+      "track_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
+      "peak_rank": 52,
+      "days_on_chart": 41,
+      "streams": 99581
+    },
+    {
+      "rank": 58,
+      "prev_rank": 57,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "僕のこと",
+      "artists": [
+        "Mrs. GREEN APPLE"
+      ],
+      "track_id": "0tnhoHUrHfcLi9hPknUFZ4",
+      "track_url": "https://open.spotify.com/track/0tnhoHUrHfcLi9hPknUFZ4",
+      "peak_rank": 12,
+      "days_on_chart": 2800,
+      "streams": 94671
+    },
+    {
+      "rank": 59,
       "prev_rank": 58,
       "change": {
         "status": "down",
-        "delta": -2
+        "delta": -1
       },
-      "title": "恋の前ならえ",
-      "artists": [
-        "OFFICIAL HIGE DANDISM"
-      ],
-      "track_id": "6PXk100Wk2eFS94uoS0Umj",
-      "track_url": "https://open.spotify.com/track/6PXk100Wk2eFS94uoS0Umj",
-      "peak_rank": 58,
-      "days_on_chart": 123,
-      "streams": 91725
-    },
-    {
-      "rank": 61,
-      "prev_rank": 59,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "ハルノヒ",
+      "title": "愛を伝えたいだとか",
       "artists": [
         "Aimyon"
       ],
-      "track_id": "1oNeSCt0CMekCyyLo06kFs",
-      "track_url": "https://open.spotify.com/track/1oNeSCt0CMekCyyLo06kFs",
+      "track_id": "0N8Xztr4pBHJ7V0moJWhbO",
+      "track_url": "https://open.spotify.com/track/0N8Xztr4pBHJ7V0moJWhbO",
       "peak_rank": 4,
-      "days_on_chart": 2321,
-      "streams": 89940
+      "days_on_chart": 2517,
+      "streams": 94550
     },
     {
-      "rank": 62,
-      "prev_rank": 60,
+      "rank": 60,
+      "prev_rank": 192,
       "change": {
-        "status": "down",
-        "delta": -2
+        "status": "up",
+        "delta": 132
+      },
+      "title": "バディーズ",
+      "artists": [
+        "SixTONES"
+      ],
+      "track_id": "4UtXKlLiT9lJfdVa6UVFnZ",
+      "track_url": "https://open.spotify.com/track/4UtXKlLiT9lJfdVa6UVFnZ",
+      "peak_rank": 60,
+      "days_on_chart": 2,
+      "streams": 94438
+    },
+    {
+      "rank": 61,
+      "prev_rank": 62,
+      "change": {
+        "status": "up",
+        "delta": 1
       },
       "title": "ガーデン",
       "artists": [
@@ -1074,15 +1057,32 @@
       "track_id": "5U4PgFWzfzY7VEg9Ck4ziF",
       "track_url": "https://open.spotify.com/track/5U4PgFWzfzY7VEg9Ck4ziF",
       "peak_rank": 10,
-      "days_on_chart": 1315,
-      "streams": 85729
+      "days_on_chart": 1316,
+      "streams": 93636
+    },
+    {
+      "rank": 62,
+      "prev_rank": 61,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "ハルノヒ",
+      "artists": [
+        "Aimyon"
+      ],
+      "track_id": "1oNeSCt0CMekCyyLo06kFs",
+      "track_url": "https://open.spotify.com/track/1oNeSCt0CMekCyyLo06kFs",
+      "peak_rank": 4,
+      "days_on_chart": 2322,
+      "streams": 90089
     },
     {
       "rank": 63,
-      "prev_rank": 67,
+      "prev_rank": 63,
       "change": {
-        "status": "up",
-        "delta": 4
+        "status": "same",
+        "delta": 0
       },
       "title": "Santa Tell Me",
       "artists": [
@@ -1091,49 +1091,15 @@
       "track_id": "0lizgQ7Qw35od7CYaoMBZb",
       "track_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
       "peak_rank": 2,
-      "days_on_chart": 334,
-      "streams": 84246
+      "days_on_chart": 335,
+      "streams": 86889
     },
     {
       "rank": 64,
-      "prev_rank": 62,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "夜の踊り子",
-      "artists": [
-        "sakanaction"
-      ],
-      "track_id": "6qB3lZIfnDC8TE2245NDtO",
-      "track_url": "https://open.spotify.com/track/6qB3lZIfnDC8TE2245NDtO",
-      "peak_rank": 1,
-      "days_on_chart": 255,
-      "streams": 83892
-    },
-    {
-      "rank": 65,
-      "prev_rank": 71,
+      "prev_rank": 66,
       "change": {
         "status": "up",
-        "delta": 6
-      },
-      "title": "Who",
-      "artists": [
-        "Jimin"
-      ],
-      "track_id": "7tI8dRuH2Yc6RuoTjxo4dU",
-      "track_url": "https://open.spotify.com/track/7tI8dRuH2Yc6RuoTjxo4dU",
-      "peak_rank": 1,
-      "days_on_chart": 873,
-      "streams": 83744
-    },
-    {
-      "rank": 66,
-      "prev_rank": 70,
-      "change": {
-        "status": "up",
-        "delta": 4
+        "delta": 2
       },
       "title": "ドライフラワー",
       "artists": [
@@ -1142,29 +1108,46 @@
       "track_id": "4kPlQKwtPrnqLgrmmKFSlA",
       "track_url": "https://open.spotify.com/track/4kPlQKwtPrnqLgrmmKFSlA",
       "peak_rank": 1,
-      "days_on_chart": 2230,
-      "streams": 82183
+      "days_on_chart": 2231,
+      "streams": 86340
+    },
+    {
+      "rank": 65,
+      "prev_rank": 60,
+      "change": {
+        "status": "down",
+        "delta": -5
+      },
+      "title": "恋の前ならえ",
+      "artists": [
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "track_id": "6PXk100Wk2eFS94uoS0Umj",
+      "track_url": "https://open.spotify.com/track/6PXk100Wk2eFS94uoS0Umj",
+      "peak_rank": 58,
+      "days_on_chart": 124,
+      "streams": 84511
+    },
+    {
+      "rank": 66,
+      "prev_rank": 88,
+      "change": {
+        "status": "up",
+        "delta": 22
+      },
+      "title": "マイオンリー",
+      "artists": [
+        "SixTONES"
+      ],
+      "track_id": "0CeyAPE5CjL749WIjveUAc",
+      "track_url": "https://open.spotify.com/track/0CeyAPE5CjL749WIjveUAc",
+      "peak_rank": 10,
+      "days_on_chart": 153,
+      "streams": 84197
     },
     {
       "rank": 67,
-      "prev_rank": 63,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "Missing",
-      "artists": [
-        "BE:FIRST"
-      ],
-      "track_id": "1zsPhef2vOQaRSj1H7yvXq",
-      "track_url": "https://open.spotify.com/track/1zsPhef2vOQaRSj1H7yvXq",
-      "peak_rank": 4,
-      "days_on_chart": 164,
-      "streams": 81881
-    },
-    {
-      "rank": 68,
-      "prev_rank": 69,
+      "prev_rank": 68,
       "change": {
         "status": "up",
         "delta": 1
@@ -1176,32 +1159,49 @@
       "track_id": "172fMG26G2OoEzzg0wn26r",
       "track_url": "https://open.spotify.com/track/172fMG26G2OoEzzg0wn26r",
       "peak_rank": 3,
-      "days_on_chart": 2105,
-      "streams": 81771
+      "days_on_chart": 2106,
+      "streams": 83750
     },
     {
-      "rank": 69,
+      "rank": 68,
       "prev_rank": 64,
       "change": {
         "status": "down",
-        "delta": -5
+        "delta": -4
       },
-      "title": "First Love",
+      "title": "夜の踊り子",
       "artists": [
-        "Hikaru Utada"
+        "sakanaction"
       ],
-      "track_id": "39HrUxcvKF3jtLz7fUDWXc",
-      "track_url": "https://open.spotify.com/track/39HrUxcvKF3jtLz7fUDWXc",
-      "peak_rank": 8,
-      "days_on_chart": 1644,
-      "streams": 81232
+      "track_id": "6qB3lZIfnDC8TE2245NDtO",
+      "track_url": "https://open.spotify.com/track/6qB3lZIfnDC8TE2245NDtO",
+      "peak_rank": 1,
+      "days_on_chart": 256,
+      "streams": 82634
+    },
+    {
+      "rank": 69,
+      "prev_rank": 65,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "Who",
+      "artists": [
+        "Jimin"
+      ],
+      "track_id": "7tI8dRuH2Yc6RuoTjxo4dU",
+      "track_url": "https://open.spotify.com/track/7tI8dRuH2Yc6RuoTjxo4dU",
+      "peak_rank": 1,
+      "days_on_chart": 874,
+      "streams": 82100
     },
     {
       "rank": 70,
-      "prev_rank": 74,
+      "prev_rank": 70,
       "change": {
-        "status": "up",
-        "delta": 4
+        "status": "same",
+        "delta": 0
       },
       "title": "Subtitle",
       "artists": [
@@ -1210,100 +1210,15 @@
       "track_id": "49F3htNmwzPKFycPdOrDvf",
       "track_url": "https://open.spotify.com/track/49F3htNmwzPKFycPdOrDvf",
       "peak_rank": 1,
-      "days_on_chart": 1521,
-      "streams": 79839
+      "days_on_chart": 1522,
+      "streams": 81390
     },
     {
       "rank": 71,
-      "prev_rank": 82,
+      "prev_rank": 76,
       "change": {
         "status": "up",
-        "delta": 11
-      },
-      "title": "白い恋人達 [2022 Remaster]",
-      "artists": [
-        "Keisuke Kuwata"
-      ],
-      "track_id": "1SQiB9KEx06RbXuGmqCLuc",
-      "track_url": "https://open.spotify.com/track/1SQiB9KEx06RbXuGmqCLuc",
-      "peak_rank": 9,
-      "days_on_chart": 171,
-      "streams": 78563
-    },
-    {
-      "rank": 72,
-      "prev_rank": 72,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "Slidin",
-      "artists": [
-        "HANA"
-      ],
-      "track_id": "2wNsXxFKjKfiffzEK1RHqs",
-      "track_url": "https://open.spotify.com/track/2wNsXxFKjKfiffzEK1RHqs",
-      "peak_rank": 22,
-      "days_on_chart": 43,
-      "streams": 78355
-    },
-    {
-      "rank": 73,
-      "prev_rank": 75,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "旅路",
-      "artists": [
-        "Fujii Kaze"
-      ],
-      "track_id": "7uSLJCDetmdm3tQcoYLyty",
-      "track_url": "https://open.spotify.com/track/7uSLJCDetmdm3tQcoYLyty",
-      "peak_rank": 59,
-      "days_on_chart": 941,
-      "streams": 78321
-    },
-    {
-      "rank": 74,
-      "prev_rank": 65,
-      "change": {
-        "status": "down",
-        "delta": -9
-      },
-      "title": "なんでもないよ、",
-      "artists": [
-        "Macaroni Empitsu"
-      ],
-      "track_id": "5W7Y92LB4jWvu9NeEQ0GZl",
-      "track_url": "https://open.spotify.com/track/5W7Y92LB4jWvu9NeEQ0GZl",
-      "peak_rank": 1,
-      "days_on_chart": 1863,
-      "streams": 77394
-    },
-    {
-      "rank": 75,
-      "prev_rank": 78,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "アイドルパワー",
-      "artists": [
-        "M!LK"
-      ],
-      "track_id": "3NPdo1QXqBKIoQAX2xSCRJ",
-      "track_url": "https://open.spotify.com/track/3NPdo1QXqBKIoQAX2xSCRJ",
-      "peak_rank": 2,
-      "days_on_chart": 227,
-      "streams": 77183
-    },
-    {
-      "rank": 76,
-      "prev_rank": 77,
-      "change": {
-        "status": "up",
-        "delta": 1
+        "delta": 5
       },
       "title": "115万キロのフィルム",
       "artists": [
@@ -1312,100 +1227,100 @@
       "track_id": "278JqkBGkjDovOYAwE8TW7",
       "track_url": "https://open.spotify.com/track/278JqkBGkjDovOYAwE8TW7",
       "peak_rank": 6,
-      "days_on_chart": 2770,
-      "streams": 76948
+      "days_on_chart": 2771,
+      "streams": 81330
     },
     {
-      "rank": 77,
-      "prev_rank": 81,
+      "rank": 72,
+      "prev_rank": 69,
       "change": {
-        "status": "up",
-        "delta": 4
+        "status": "down",
+        "delta": -3
       },
-      "title": "時空超えてユニバース",
+      "title": "First Love",
       "artists": [
-        "M!LK"
+        "Hikaru Utada"
       ],
-      "track_id": "0sZJ7goWjAmHxNcoV3oRay",
-      "track_url": "https://open.spotify.com/track/0sZJ7goWjAmHxNcoV3oRay",
-      "peak_rank": 3,
-      "days_on_chart": 94,
-      "streams": 76157
+      "track_id": "39HrUxcvKF3jtLz7fUDWXc",
+      "track_url": "https://open.spotify.com/track/39HrUxcvKF3jtLz7fUDWXc",
+      "peak_rank": 8,
+      "days_on_chart": 1645,
+      "streams": 81293
     },
     {
-      "rank": 78,
+      "rank": 73,
+      "prev_rank": 67,
+      "change": {
+        "status": "down",
+        "delta": -6
+      },
+      "title": "Missing",
+      "artists": [
+        "BE:FIRST"
+      ],
+      "track_id": "1zsPhef2vOQaRSj1H7yvXq",
+      "track_url": "https://open.spotify.com/track/1zsPhef2vOQaRSj1H7yvXq",
+      "peak_rank": 4,
+      "days_on_chart": 165,
+      "streams": 80939
+    },
+    {
+      "rank": 74,
+      "prev_rank": 71,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "白い恋人達 [2022 Remaster]",
+      "artists": [
+        "Keisuke Kuwata"
+      ],
+      "track_id": "1SQiB9KEx06RbXuGmqCLuc",
+      "track_url": "https://open.spotify.com/track/1SQiB9KEx06RbXuGmqCLuc",
+      "peak_rank": 9,
+      "days_on_chart": 172,
+      "streams": 79987
+    },
+    {
+      "rank": 75,
       "prev_rank": 73,
       "change": {
         "status": "down",
-        "delta": -5
+        "delta": -2
       },
-      "title": "プラネタリウム",
+      "title": "旅路",
       "artists": [
-        "Ai Otsuka"
+        "Fujii Kaze"
       ],
-      "track_id": "3zfyzbHuqcT2AAffAyLm02",
-      "track_url": "https://open.spotify.com/track/3zfyzbHuqcT2AAffAyLm02",
+      "track_id": "7uSLJCDetmdm3tQcoYLyty",
+      "track_url": "https://open.spotify.com/track/7uSLJCDetmdm3tQcoYLyty",
       "peak_rank": 59,
-      "days_on_chart": 931,
-      "streams": 75737
+      "days_on_chart": 942,
+      "streams": 78825
     },
     {
-      "rank": 79,
-      "prev_rank": 85,
+      "rank": 76,
+      "prev_rank": 74,
       "change": {
-        "status": "up",
-        "delta": 6
+        "status": "down",
+        "delta": -2
       },
-      "title": "ただ君に晴れ",
-      "artists": [
-        "Yorushika"
-      ],
-      "track_id": "3wJHCry960drNlAUGrJLmz",
-      "track_url": "https://open.spotify.com/track/3wJHCry960drNlAUGrJLmz",
-      "peak_rank": 6,
-      "days_on_chart": 2775,
-      "streams": 75601
-    },
-    {
-      "rank": 80,
-      "prev_rank": 86,
-      "change": {
-        "status": "up",
-        "delta": 6
-      },
-      "title": "怪獣",
-      "artists": [
-        "sakanaction"
-      ],
-      "track_id": "6FhWelfRDMFZRtFUU6SIdC",
-      "track_url": "https://open.spotify.com/track/6FhWelfRDMFZRtFUU6SIdC",
-      "peak_rank": 1,
-      "days_on_chart": 658,
-      "streams": 75422
-    },
-    {
-      "rank": 81,
-      "prev_rank": 96,
-      "change": {
-        "status": "up",
-        "delta": 15
-      },
-      "title": "ブルーベリー・ナイツ",
+      "title": "なんでもないよ、",
       "artists": [
         "Macaroni Empitsu"
       ],
-      "track_id": "2UdvMWk0Z83lMJPbawy2Sm",
-      "track_url": "https://open.spotify.com/track/2UdvMWk0Z83lMJPbawy2Sm",
-      "peak_rank": 54,
-      "days_on_chart": 2346,
-      "streams": 75412
+      "track_id": "5W7Y92LB4jWvu9NeEQ0GZl",
+      "track_url": "https://open.spotify.com/track/5W7Y92LB4jWvu9NeEQ0GZl",
+      "peak_rank": 1,
+      "days_on_chart": 1864,
+      "streams": 78626
     },
     {
-      "rank": 82,
-      "prev_rank": 97,
+      "rank": 77,
+      "prev_rank": 82,
       "change": {
         "status": "up",
-        "delta": 15
+        "delta": 5
       },
       "title": "晩餐歌",
       "artists": [
@@ -1414,32 +1329,15 @@
       "track_id": "2cxcqKwQtfKq7giphxjzOu",
       "track_url": "https://open.spotify.com/track/2cxcqKwQtfKq7giphxjzOu",
       "peak_rank": 2,
-      "days_on_chart": 1168,
-      "streams": 74515
+      "days_on_chart": 1169,
+      "streams": 78273
     },
     {
-      "rank": 83,
-      "prev_rank": 79,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "AIZO",
-      "artists": [
-        "King Gnu"
-      ],
-      "track_id": "65X2koe1LhDgQmRkNdJFv9",
-      "track_url": "https://open.spotify.com/track/65X2koe1LhDgQmRkNdJFv9",
-      "peak_rank": 1,
-      "days_on_chart": 336,
-      "streams": 74440
-    },
-    {
-      "rank": 84,
-      "prev_rank": 103,
+      "rank": 78,
+      "prev_rank": 84,
       "change": {
         "status": "up",
-        "delta": 19
+        "delta": 6
       },
       "title": "Lovers Again",
       "artists": [
@@ -1447,33 +1345,118 @@
       ],
       "track_id": "4wLQr28uORriOx5rNM8by7",
       "track_url": "https://open.spotify.com/track/4wLQr28uORriOx5rNM8by7",
-      "peak_rank": 84,
-      "days_on_chart": 33,
-      "streams": 74333
+      "peak_rank": 78,
+      "days_on_chart": 34,
+      "streams": 77537
+    },
+    {
+      "rank": 79,
+      "prev_rank": 77,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "時空超えてユニバース",
+      "artists": [
+        "M!LK"
+      ],
+      "track_id": "0sZJ7goWjAmHxNcoV3oRay",
+      "track_url": "https://open.spotify.com/track/0sZJ7goWjAmHxNcoV3oRay",
+      "peak_rank": 3,
+      "days_on_chart": 95,
+      "streams": 77530
+    },
+    {
+      "rank": 80,
+      "prev_rank": 75,
+      "change": {
+        "status": "down",
+        "delta": -5
+      },
+      "title": "アイドルパワー",
+      "artists": [
+        "M!LK"
+      ],
+      "track_id": "3NPdo1QXqBKIoQAX2xSCRJ",
+      "track_url": "https://open.spotify.com/track/3NPdo1QXqBKIoQAX2xSCRJ",
+      "peak_rank": 2,
+      "days_on_chart": 228,
+      "streams": 77145
+    },
+    {
+      "rank": 81,
+      "prev_rank": 79,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "ただ君に晴れ",
+      "artists": [
+        "Yorushika"
+      ],
+      "track_id": "3wJHCry960drNlAUGrJLmz",
+      "track_url": "https://open.spotify.com/track/3wJHCry960drNlAUGrJLmz",
+      "peak_rank": 6,
+      "days_on_chart": 2776,
+      "streams": 77124
+    },
+    {
+      "rank": 82,
+      "prev_rank": 72,
+      "change": {
+        "status": "down",
+        "delta": -10
+      },
+      "title": "Slidin",
+      "artists": [
+        "HANA"
+      ],
+      "track_id": "2wNsXxFKjKfiffzEK1RHqs",
+      "track_url": "https://open.spotify.com/track/2wNsXxFKjKfiffzEK1RHqs",
+      "peak_rank": 22,
+      "days_on_chart": 44,
+      "streams": 77027
+    },
+    {
+      "rank": 83,
+      "prev_rank": 81,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "ブルーベリー・ナイツ",
+      "artists": [
+        "Macaroni Empitsu"
+      ],
+      "track_id": "2UdvMWk0Z83lMJPbawy2Sm",
+      "track_url": "https://open.spotify.com/track/2UdvMWk0Z83lMJPbawy2Sm",
+      "peak_rank": 54,
+      "days_on_chart": 2347,
+      "streams": 76375
+    },
+    {
+      "rank": 84,
+      "prev_rank": 80,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "怪獣",
+      "artists": [
+        "sakanaction"
+      ],
+      "track_id": "6FhWelfRDMFZRtFUU6SIdC",
+      "track_url": "https://open.spotify.com/track/6FhWelfRDMFZRtFUU6SIdC",
+      "peak_rank": 1,
+      "days_on_chart": 659,
+      "streams": 76144
     },
     {
       "rank": 85,
-      "prev_rank": 84,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "とくべチュ、して",
-      "artists": [
-        "=LOVE"
-      ],
-      "track_id": "2XS2jEncSJsetNZdVtlpeo",
-      "track_url": "https://open.spotify.com/track/2XS2jEncSJsetNZdVtlpeo",
-      "peak_rank": 36,
-      "days_on_chart": 592,
-      "streams": 74040
-    },
-    {
-      "rank": 86,
-      "prev_rank": 91,
+      "prev_rank": 86,
       "change": {
         "status": "up",
-        "delta": 5
+        "delta": 1
       },
       "title": "Magnetic",
       "artists": [
@@ -1482,134 +1465,15 @@
       "track_id": "1aKvZDoLGkNMxoRYgkckZG",
       "track_url": "https://open.spotify.com/track/1aKvZDoLGkNMxoRYgkckZG",
       "peak_rank": 2,
-      "days_on_chart": 928,
-      "streams": 73685
+      "days_on_chart": 929,
+      "streams": 76134
     },
     {
-      "rank": 87,
-      "prev_rank": 68,
-      "change": {
-        "status": "down",
-        "delta": -19
-      },
-      "title": "どうしてもどうしても",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "6hlYmR30RGaHIz4UlVOG2U",
-      "track_url": "https://open.spotify.com/track/6hlYmR30RGaHIz4UlVOG2U",
-      "peak_rank": 27,
-      "days_on_chart": 348,
-      "streams": 73586
-    },
-    {
-      "rank": 88,
-      "prev_rank": 93,
+      "rank": 86,
+      "prev_rank": 94,
       "change": {
         "status": "up",
-        "delta": 5
-      },
-      "title": "マイオンリー",
-      "artists": [
-        "SixTONES"
-      ],
-      "track_id": "0CeyAPE5CjL749WIjveUAc",
-      "track_url": "https://open.spotify.com/track/0CeyAPE5CjL749WIjveUAc",
-      "peak_rank": 10,
-      "days_on_chart": 152,
-      "streams": 73546
-    },
-    {
-      "rank": 89,
-      "prev_rank": 89,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "今夜このまま",
-      "artists": [
-        "Aimyon"
-      ],
-      "track_id": "6kKvmT4i0Dercz6f3kftg3",
-      "track_url": "https://open.spotify.com/track/6kKvmT4i0Dercz6f3kftg3",
-      "peak_rank": 1,
-      "days_on_chart": 1556,
-      "streams": 73307
-    },
-    {
-      "rank": 90,
-      "prev_rank": 90,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "ROSE",
-      "artists": [
-        "HANA"
-      ],
-      "track_id": "5JTNhYqB0eG0ivgZcBviJ0",
-      "track_url": "https://open.spotify.com/track/5JTNhYqB0eG0ivgZcBviJ0",
-      "peak_rank": 2,
-      "days_on_chart": 618,
-      "streams": 73105
-    },
-    {
-      "rank": 91,
-      "prev_rank": 76,
-      "change": {
-        "status": "down",
-        "delta": -15
-      },
-      "title": "3XL",
-      "artists": [
-        "Number_i"
-      ],
-      "track_id": "3sNbkM4pIy1l7p6K2lhpvm",
-      "track_url": "https://open.spotify.com/track/3sNbkM4pIy1l7p6K2lhpvm",
-      "peak_rank": 1,
-      "days_on_chart": 319,
-      "streams": 72793
-    },
-    {
-      "rank": 92,
-      "prev_rank": 92,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "Shape of You",
-      "artists": [
-        "Ed Sheeran"
-      ],
-      "track_id": "7qiZfU4dY1lWllzX7mPBI3",
-      "track_url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
-      "peak_rank": 1,
-      "days_on_chart": 3582,
-      "streams": 72638
-    },
-    {
-      "rank": 93,
-      "prev_rank": 102,
-      "change": {
-        "status": "up",
-        "delta": 9
-      },
-      "title": "Lemon",
-      "artists": [
-        "Kenshi Yonezu"
-      ],
-      "track_id": "04TshWXkhV1qkqHzf31Hn6",
-      "track_url": "https://open.spotify.com/track/04TshWXkhV1qkqHzf31Hn6",
-      "peak_rank": 4,
-      "days_on_chart": 2292,
-      "streams": 71850
-    },
-    {
-      "rank": 94,
-      "prev_rank": 80,
-      "change": {
-        "status": "down",
-        "delta": -14
+        "delta": 8
       },
       "title": "見知らぬ糸",
       "artists": [
@@ -1618,115 +1482,369 @@
       "track_id": "01Wc6RiaghdtkpJXV9WmAj",
       "track_url": "https://open.spotify.com/track/01Wc6RiaghdtkpJXV9WmAj",
       "peak_rank": 7,
-      "days_on_chart": 125,
-      "streams": 71804
+      "days_on_chart": 126,
+      "streams": 75459
+    },
+    {
+      "rank": 87,
+      "prev_rank": 78,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "プラネタリウム",
+      "artists": [
+        "Ai Otsuka"
+      ],
+      "track_id": "3zfyzbHuqcT2AAffAyLm02",
+      "track_url": "https://open.spotify.com/track/3zfyzbHuqcT2AAffAyLm02",
+      "peak_rank": 59,
+      "days_on_chart": 932,
+      "streams": 75447
+    },
+    {
+      "rank": 88,
+      "prev_rank": 85,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "とくべチュ、して",
+      "artists": [
+        "=LOVE"
+      ],
+      "track_id": "2XS2jEncSJsetNZdVtlpeo",
+      "track_url": "https://open.spotify.com/track/2XS2jEncSJsetNZdVtlpeo",
+      "peak_rank": 36,
+      "days_on_chart": 593,
+      "streams": 74993
+    },
+    {
+      "rank": 89,
+      "prev_rank": 90,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "ROSE",
+      "artists": [
+        "HANA"
+      ],
+      "track_id": "5JTNhYqB0eG0ivgZcBviJ0",
+      "track_url": "https://open.spotify.com/track/5JTNhYqB0eG0ivgZcBviJ0",
+      "peak_rank": 2,
+      "days_on_chart": 619,
+      "streams": 74625
+    },
+    {
+      "rank": 90,
+      "prev_rank": 117,
+      "change": {
+        "status": "up",
+        "delta": 27
+      },
+      "title": "ベテルギウス",
+      "artists": [
+        "Yuuri"
+      ],
+      "track_id": "4JK1kDUdH9RTBQrrSO1QfR",
+      "track_url": "https://open.spotify.com/track/4JK1kDUdH9RTBQrrSO1QfR",
+      "peak_rank": 1,
+      "days_on_chart": 1863,
+      "streams": 74249
+    },
+    {
+      "rank": 91,
+      "prev_rank": 105,
+      "change": {
+        "status": "up",
+        "delta": 14
+      },
+      "title": "花",
+      "artists": [
+        "Fujii Kaze"
+      ],
+      "track_id": "5RIQU2JDuXC4NkLiHNNMon",
+      "track_url": "https://open.spotify.com/track/5RIQU2JDuXC4NkLiHNNMon",
+      "peak_rank": 7,
+      "days_on_chart": 1117,
+      "streams": 74139
+    },
+    {
+      "rank": 92,
+      "prev_rank": 104,
+      "change": {
+        "status": "up",
+        "delta": 12
+      },
+      "title": "わたがし",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "23NPPhiLqHywaExkaEey8l",
+      "track_url": "https://open.spotify.com/track/23NPPhiLqHywaExkaEey8l",
+      "peak_rank": 54,
+      "days_on_chart": 309,
+      "streams": 73367
+    },
+    {
+      "rank": 93,
+      "prev_rank": 121,
+      "change": {
+        "status": "up",
+        "delta": 28
+      },
+      "title": "怪盗",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "014Dp0tBp4d9uuFAvH1mlc",
+      "track_url": "https://open.spotify.com/track/014Dp0tBp4d9uuFAvH1mlc",
+      "peak_rank": 10,
+      "days_on_chart": 2027,
+      "streams": 73305
+    },
+    {
+      "rank": 94,
+      "prev_rank": 103,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "Last Christmas",
+      "artists": [
+        "Wham!"
+      ],
+      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
+      "track_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+      "peak_rank": 2,
+      "days_on_chart": 294,
+      "streams": 73051
     },
     {
       "rank": 95,
-      "prev_rank": 100,
+      "prev_rank": 87,
       "change": {
-        "status": "up",
-        "delta": 5
+        "status": "down",
+        "delta": -8
       },
-      "title": "JANE DOE",
+      "title": "どうしてもどうしても",
       "artists": [
-        "Kenshi Yonezu",
-        "Hikaru Utada"
+        "back number"
       ],
-      "track_id": "4oE7MyJhqSD3BaHRpNs8Nl",
-      "track_url": "https://open.spotify.com/track/4oE7MyJhqSD3BaHRpNs8Nl",
-      "peak_rank": 2,
-      "days_on_chart": 445,
-      "streams": 71699
+      "track_id": "6hlYmR30RGaHIz4UlVOG2U",
+      "track_url": "https://open.spotify.com/track/6hlYmR30RGaHIz4UlVOG2U",
+      "peak_rank": 27,
+      "days_on_chart": 349,
+      "streams": 73041
     },
     {
       "rank": 96,
-      "prev_rank": 99,
+      "prev_rank": 120,
       "change": {
         "status": "up",
-        "delta": 3
+        "delta": 24
       },
-      "title": "キセキ",
+      "title": "ツキミソウ",
       "artists": [
-        "GReeeeN"
+        "Novelbright"
       ],
-      "track_id": "7ztdl6cnbJgHRdMkKldkts",
-      "track_url": "https://open.spotify.com/track/7ztdl6cnbJgHRdMkKldkts",
-      "peak_rank": 19,
-      "days_on_chart": 3097,
-      "streams": 71503
+      "track_id": "6sElEqOIGENWjpxGFeo5ct",
+      "track_url": "https://open.spotify.com/track/6sElEqOIGENWjpxGFeo5ct",
+      "peak_rank": 51,
+      "days_on_chart": 1877,
+      "streams": 73032
     },
     {
       "rank": 97,
-      "prev_rank": 95,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "烏 - Raven",
-      "artists": [
-        "Kenshi Yonezu"
-      ],
-      "track_id": "5Ij88F5dK7yib1RoNA8wGV",
-      "track_url": "https://open.spotify.com/track/5Ij88F5dK7yib1RoNA8wGV",
-      "peak_rank": 1,
-      "days_on_chart": 179,
-      "streams": 71408
-    },
-    {
-      "rank": 98,
-      "prev_rank": 120,
+      "prev_rank": 119,
       "change": {
         "status": "up",
         "delta": 22
       },
-      "title": "DEPENDS",
+      "title": "Closer",
       "artists": [
-        "XG"
+        "SixTONES"
       ],
-      "track_id": "23rcMbTChRPIwtCycyb3E4",
-      "track_url": "https://open.spotify.com/track/23rcMbTChRPIwtCycyb3E4",
-      "peak_rank": 52,
-      "days_on_chart": 34,
-      "streams": 71296
+      "track_id": "2Y0PeypB8lMAZo4cbpqUpZ",
+      "track_url": "https://open.spotify.com/track/2Y0PeypB8lMAZo4cbpqUpZ",
+      "peak_rank": 16,
+      "days_on_chart": 14,
+      "streams": 72741
+    },
+    {
+      "rank": 98,
+      "prev_rank": 83,
+      "change": {
+        "status": "down",
+        "delta": -15
+      },
+      "title": "AIZO",
+      "artists": [
+        "King Gnu"
+      ],
+      "track_id": "65X2koe1LhDgQmRkNdJFv9",
+      "track_url": "https://open.spotify.com/track/65X2koe1LhDgQmRkNdJFv9",
+      "peak_rank": 1,
+      "days_on_chart": 337,
+      "streams": 72609
     },
     {
       "rank": 99,
-      "prev_rank": 106,
+      "prev_rank": 92,
+      "change": {
+        "status": "down",
+        "delta": -7
+      },
+      "title": "Shape of You",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "track_id": "7qiZfU4dY1lWllzX7mPBI3",
+      "track_url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
+      "peak_rank": 1,
+      "days_on_chart": 3583,
+      "streams": 72505
+    },
+    {
+      "rank": 100,
+      "prev_rank": 115,
+      "change": {
+        "status": "up",
+        "delta": 15
+      },
+      "title": "アイネクライネ",
+      "artists": [
+        "Kenshi Yonezu"
+      ],
+      "track_id": "45YBVp6zMwQZRbUDcPzmMB",
+      "track_url": "https://open.spotify.com/track/45YBVp6zMwQZRbUDcPzmMB",
+      "peak_rank": 57,
+      "days_on_chart": 1556,
+      "streams": 72170
+    },
+    {
+      "rank": 101,
+      "prev_rank": 108,
       "change": {
         "status": "up",
         "delta": 7
       },
-      "title": "桜が降る夜は",
+      "title": "HANABI",
       "artists": [
-        "Aimyon"
+        "Mr.Children"
       ],
-      "track_id": "1iEsGutpDvMJG0zYqoKKmQ",
-      "track_url": "https://open.spotify.com/track/1iEsGutpDvMJG0zYqoKKmQ",
-      "peak_rank": 12,
-      "days_on_chart": 904,
-      "streams": 71052
+      "track_id": "77lmDcPPyY6kK907gdgC6i",
+      "track_url": "https://open.spotify.com/track/77lmDcPPyY6kK907gdgC6i",
+      "peak_rank": 1,
+      "days_on_chart": 2360,
+      "streams": 71837
     },
     {
-      "rank": 100,
-      "prev_rank": 110,
+      "rank": 102,
+      "prev_rank": 102,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "恋、はじめました。",
+      "artists": [
+        "=LOVE"
+      ],
+      "track_id": "1DkRsJu6pgBkyt016HlPdZ",
+      "track_url": "https://open.spotify.com/track/1DkRsJu6pgBkyt016HlPdZ",
+      "peak_rank": 29,
+      "days_on_chart": 129,
+      "streams": 71622
+    },
+    {
+      "rank": 103,
+      "prev_rank": 134,
+      "change": {
+        "status": "up",
+        "delta": 31
+      },
+      "title": "アップルパイ",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "4xNvQ8WlKXs8k8z5acCSoQ",
+      "track_url": "https://open.spotify.com/track/4xNvQ8WlKXs8k8z5acCSoQ",
+      "peak_rank": 103,
+      "days_on_chart": 17,
+      "streams": 71417
+    },
+    {
+      "rank": 104,
+      "prev_rank": 93,
+      "change": {
+        "status": "down",
+        "delta": -11
+      },
+      "title": "Lemon",
+      "artists": [
+        "Kenshi Yonezu"
+      ],
+      "track_id": "04TshWXkhV1qkqHzf31Hn6",
+      "track_url": "https://open.spotify.com/track/04TshWXkhV1qkqHzf31Hn6",
+      "peak_rank": 4,
+      "days_on_chart": 2293,
+      "streams": 71114
+    },
+    {
+      "rank": 105,
+      "prev_rank": 107,
+      "change": {
+        "status": "up",
+        "delta": 2
+      },
+      "title": "silent",
+      "artists": [
+        "SEKAI NO OWARI"
+      ],
+      "track_id": "6c5k0VC9TBzlcKwtjpzFW2",
+      "track_url": "https://open.spotify.com/track/6c5k0VC9TBzlcKwtjpzFW2",
+      "peak_rank": 3,
+      "days_on_chart": 578,
+      "streams": 70783
+    },
+    {
+      "rank": 106,
+      "prev_rank": 116,
       "change": {
         "status": "up",
         "delta": 10
       },
-      "title": "インフェルノ",
+      "title": "新宝島",
       "artists": [
-        "Mrs. GREEN APPLE"
+        "sakanaction"
       ],
-      "track_id": "2vOAHp8PBBFYqvQUWSoITY",
-      "track_url": "https://open.spotify.com/track/2vOAHp8PBBFYqvQUWSoITY",
-      "peak_rank": 13,
-      "days_on_chart": 2701,
-      "streams": 70621
+      "track_id": "4a48lWUd64bZgHUDx0GZlj",
+      "track_url": "https://open.spotify.com/track/4a48lWUd64bZgHUDx0GZlj",
+      "peak_rank": 2,
+      "days_on_chart": 1646,
+      "streams": 70758
     },
     {
-      "rank": 101,
-      "prev_rank": 94,
+      "rank": 107,
+      "prev_rank": 113,
+      "change": {
+        "status": "up",
+        "delta": 6
+      },
+      "title": "いつか",
+      "artists": [
+        "Saucy Dog"
+      ],
+      "track_id": "0v3iUTe5rskRsxbUhboRlT",
+      "track_url": "https://open.spotify.com/track/0v3iUTe5rskRsxbUhboRlT",
+      "peak_rank": 51,
+      "days_on_chart": 2223,
+      "streams": 70703
+    },
+    {
+      "rank": 108,
+      "prev_rank": 101,
       "change": {
         "status": "down",
         "delta": -7
@@ -1738,219 +1856,32 @@
       "track_id": "1oFqKeepmT5S8BCGqJl7Ar",
       "track_url": "https://open.spotify.com/track/1oFqKeepmT5S8BCGqJl7Ar",
       "peak_rank": 4,
-      "days_on_chart": 524,
-      "streams": 70565
-    },
-    {
-      "rank": 102,
-      "prev_rank": 87,
-      "change": {
-        "status": "down",
-        "delta": -15
-      },
-      "title": "恋、はじめました。",
-      "artists": [
-        "=LOVE"
-      ],
-      "track_id": "1DkRsJu6pgBkyt016HlPdZ",
-      "track_url": "https://open.spotify.com/track/1DkRsJu6pgBkyt016HlPdZ",
-      "peak_rank": 29,
-      "days_on_chart": 128,
-      "streams": 70485
-    },
-    {
-      "rank": 103,
-      "prev_rank": 115,
-      "change": {
-        "status": "up",
-        "delta": 12
-      },
-      "title": "Last Christmas",
-      "artists": [
-        "Wham!"
-      ],
-      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
-      "track_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-      "peak_rank": 2,
-      "days_on_chart": 293,
-      "streams": 70467
-    },
-    {
-      "rank": 104,
-      "prev_rank": 123,
-      "change": {
-        "status": "up",
-        "delta": 19
-      },
-      "title": "わたがし",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "23NPPhiLqHywaExkaEey8l",
-      "track_url": "https://open.spotify.com/track/23NPPhiLqHywaExkaEey8l",
-      "peak_rank": 54,
-      "days_on_chart": 308,
-      "streams": 70349
-    },
-    {
-      "rank": 105,
-      "prev_rank": 116,
-      "change": {
-        "status": "up",
-        "delta": 11
-      },
-      "title": "花",
-      "artists": [
-        "Fujii Kaze"
-      ],
-      "track_id": "5RIQU2JDuXC4NkLiHNNMon",
-      "track_url": "https://open.spotify.com/track/5RIQU2JDuXC4NkLiHNNMon",
-      "peak_rank": 7,
-      "days_on_chart": 1116,
-      "streams": 70175
-    },
-    {
-      "rank": 106,
-      "prev_rank": 104,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "シンデレラ",
-      "artists": [
-        "Mrs. GREEN APPLE"
-      ],
-      "track_id": "0JTVR2cwtb41OVDWZJenvC",
-      "track_url": "https://open.spotify.com/track/0JTVR2cwtb41OVDWZJenvC",
-      "peak_rank": 9,
-      "days_on_chart": 73,
-      "streams": 70056
-    },
-    {
-      "rank": 107,
-      "prev_rank": 105,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "silent",
-      "artists": [
-        "SEKAI NO OWARI"
-      ],
-      "track_id": "6c5k0VC9TBzlcKwtjpzFW2",
-      "track_url": "https://open.spotify.com/track/6c5k0VC9TBzlcKwtjpzFW2",
-      "peak_rank": 3,
-      "days_on_chart": 577,
-      "streams": 70000
-    },
-    {
-      "rank": 108,
-      "prev_rank": 98,
-      "change": {
-        "status": "down",
-        "delta": -10
-      },
-      "title": "HANABI",
-      "artists": [
-        "Mr.Children"
-      ],
-      "track_id": "77lmDcPPyY6kK907gdgC6i",
-      "track_url": "https://open.spotify.com/track/77lmDcPPyY6kK907gdgC6i",
-      "peak_rank": 1,
-      "days_on_chart": 2359,
-      "streams": 69952
+      "days_on_chart": 525,
+      "streams": 70507
     },
     {
       "rank": 109,
-      "prev_rank": 107,
+      "prev_rank": 89,
       "change": {
         "status": "down",
-        "delta": -2
+        "delta": -20
       },
-      "title": "REDRED",
+      "title": "今夜このまま",
       "artists": [
-        "CORTIS"
+        "Aimyon"
       ],
-      "track_id": "2fCwv2ppU5nTRTckomIGsd",
-      "track_url": "https://open.spotify.com/track/2fCwv2ppU5nTRTckomIGsd",
-      "peak_rank": 84,
-      "days_on_chart": 179,
-      "streams": 69594
+      "track_id": "6kKvmT4i0Dercz6f3kftg3",
+      "track_url": "https://open.spotify.com/track/6kKvmT4i0Dercz6f3kftg3",
+      "peak_rank": 1,
+      "days_on_chart": 1557,
+      "streams": 70010
     },
     {
       "rank": 110,
-      "prev_rank": 88,
-      "change": {
-        "status": "down",
-        "delta": -22
-      },
-      "title": "NOW U KNOW",
-      "artists": [
-        "BE:FIRST"
-      ],
-      "track_id": "1ZQwDMEIBQaKGP6mpElU4i",
-      "track_url": "https://open.spotify.com/track/1ZQwDMEIBQaKGP6mpElU4i",
-      "peak_rank": 23,
-      "days_on_chart": 38,
-      "streams": 69587
-    },
-    {
-      "rank": 111,
-      "prev_rank": 127,
+      "prev_rank": 114,
       "change": {
         "status": "up",
-        "delta": 16
-      },
-      "title": "ロビンソン",
-      "artists": [
-        "SPITZ"
-      ],
-      "track_id": "0sVnyL71jTOuMt9TZ59bws",
-      "track_url": "https://open.spotify.com/track/0sVnyL71jTOuMt9TZ59bws",
-      "peak_rank": 32,
-      "days_on_chart": 2282,
-      "streams": 69295
-    },
-    {
-      "rank": 112,
-      "prev_rank": 101,
-      "change": {
-        "status": "down",
-        "delta": -11
-      },
-      "title": "Angel Bite",
-      "artists": [
-        "TOMORROW X TOGETHER"
-      ],
-      "track_id": "7IxaMPg9lL86fszI8oHZgr",
-      "track_url": "https://open.spotify.com/track/7IxaMPg9lL86fszI8oHZgr",
-      "peak_rank": 52,
-      "days_on_chart": 24,
-      "streams": 68999
-    },
-    {
-      "rank": 113,
-      "prev_rank": 113,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "いつか",
-      "artists": [
-        "Saucy Dog"
-      ],
-      "track_id": "0v3iUTe5rskRsxbUhboRlT",
-      "track_url": "https://open.spotify.com/track/0v3iUTe5rskRsxbUhboRlT",
-      "peak_rank": 51,
-      "days_on_chart": 2222,
-      "streams": 68654
-    },
-    {
-      "rank": 114,
-      "prev_rank": 108,
-      "change": {
-        "status": "down",
-        "delta": -6
+        "delta": 4
       },
       "title": "さよならエレジー",
       "artists": [
@@ -1959,236 +1890,100 @@
       "track_id": "3oYD2O31b05fILFpv0AXRI",
       "track_url": "https://open.spotify.com/track/3oYD2O31b05fILFpv0AXRI",
       "peak_rank": 62,
-      "days_on_chart": 1617,
-      "streams": 68650
+      "days_on_chart": 1618,
+      "streams": 69988
     },
     {
-      "rank": 115,
-      "prev_rank": 117,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "アイネクライネ",
-      "artists": [
-        "Kenshi Yonezu"
-      ],
-      "track_id": "45YBVp6zMwQZRbUDcPzmMB",
-      "track_url": "https://open.spotify.com/track/45YBVp6zMwQZRbUDcPzmMB",
-      "peak_rank": 57,
-      "days_on_chart": 1555,
-      "streams": 68435
-    },
-    {
-      "rank": 116,
-      "prev_rank": 118,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "新宝島",
-      "artists": [
-        "sakanaction"
-      ],
-      "track_id": "4a48lWUd64bZgHUDx0GZlj",
-      "track_url": "https://open.spotify.com/track/4a48lWUd64bZgHUDx0GZlj",
-      "peak_rank": 2,
-      "days_on_chart": 1645,
-      "streams": 68330
-    },
-    {
-      "rank": 117,
-      "prev_rank": 126,
-      "change": {
-        "status": "up",
-        "delta": 9
-      },
-      "title": "ベテルギウス",
-      "artists": [
-        "Yuuri"
-      ],
-      "track_id": "4JK1kDUdH9RTBQrrSO1QfR",
-      "track_url": "https://open.spotify.com/track/4JK1kDUdH9RTBQrrSO1QfR",
-      "peak_rank": 1,
-      "days_on_chart": 1862,
-      "streams": 67864
-    },
-    {
-      "rank": 118,
-      "prev_rank": 83,
-      "change": {
-        "status": "down",
-        "delta": -35
-      },
-      "title": "僕は君の事が好きだけど君は僕を別に好きじゃないみたい",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "1WutVejYvP7220sofj3xId",
-      "track_url": "https://open.spotify.com/track/1WutVejYvP7220sofj3xId",
-      "peak_rank": 83,
-      "days_on_chart": 393,
-      "streams": 67632
-    },
-    {
-      "rank": 119,
-      "prev_rank": 141,
-      "change": {
-        "status": "up",
-        "delta": 22
-      },
-      "title": "Closer",
-      "artists": [
-        "SixTONES"
-      ],
-      "track_id": "2Y0PeypB8lMAZo4cbpqUpZ",
-      "track_url": "https://open.spotify.com/track/2Y0PeypB8lMAZo4cbpqUpZ",
-      "peak_rank": 16,
-      "days_on_chart": 13,
-      "streams": 67092
-    },
-    {
-      "rank": 120,
-      "prev_rank": 112,
-      "change": {
-        "status": "down",
-        "delta": -8
-      },
-      "title": "ツキミソウ",
-      "artists": [
-        "Novelbright"
-      ],
-      "track_id": "6sElEqOIGENWjpxGFeo5ct",
-      "track_url": "https://open.spotify.com/track/6sElEqOIGENWjpxGFeo5ct",
-      "peak_rank": 51,
-      "days_on_chart": 1876,
-      "streams": 66862
-    },
-    {
-      "rank": 121,
+      "rank": 111,
       "prev_rank": 111,
       "change": {
-        "status": "down",
-        "delta": -10
+        "status": "same",
+        "delta": 0
       },
-      "title": "怪盗",
+      "title": "ロビンソン",
       "artists": [
-        "back number"
+        "SPITZ"
       ],
-      "track_id": "014Dp0tBp4d9uuFAvH1mlc",
-      "track_url": "https://open.spotify.com/track/014Dp0tBp4d9uuFAvH1mlc",
-      "peak_rank": 10,
-      "days_on_chart": 2026,
-      "streams": 66610
+      "track_id": "0sVnyL71jTOuMt9TZ59bws",
+      "track_url": "https://open.spotify.com/track/0sVnyL71jTOuMt9TZ59bws",
+      "peak_rank": 32,
+      "days_on_chart": 2283,
+      "streams": 69987
     },
     {
-      "rank": 122,
+      "rank": 112,
       "prev_rank": 109,
       "change": {
         "status": "down",
-        "delta": -13
+        "delta": -3
       },
-      "title": "DIGITAL GIRL",
+      "title": "REDRED",
       "artists": [
-        "Number_i"
+        "CORTIS"
       ],
-      "track_id": "45Us1IGeAiIRmj3bKWaAkH",
-      "track_url": "https://open.spotify.com/track/45Us1IGeAiIRmj3bKWaAkH",
-      "peak_rank": 23,
-      "days_on_chart": 79,
-      "streams": 66394
+      "track_id": "2fCwv2ppU5nTRTckomIGsd",
+      "track_url": "https://open.spotify.com/track/2fCwv2ppU5nTRTckomIGsd",
+      "peak_rank": 84,
+      "days_on_chart": 180,
+      "streams": 69905
     },
     {
-      "rank": 123,
-      "prev_rank": 119,
+      "rank": 113,
+      "prev_rank": 110,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -3
       },
-      "title": "正解",
+      "title": "NOW U KNOW",
       "artists": [
-        "RADWIMPS"
+        "BE:FIRST"
       ],
-      "track_id": "6vg9UGXRVL4YKNVqVMmOKF",
-      "track_url": "https://open.spotify.com/track/6vg9UGXRVL4YKNVqVMmOKF",
-      "peak_rank": 29,
-      "days_on_chart": 427,
-      "streams": 65982
+      "track_id": "1ZQwDMEIBQaKGP6mpElU4i",
+      "track_url": "https://open.spotify.com/track/1ZQwDMEIBQaKGP6mpElU4i",
+      "peak_rank": 23,
+      "days_on_chart": 39,
+      "streams": 69854
     },
     {
-      "rank": 124,
+      "rank": 114,
+      "prev_rank": 100,
+      "change": {
+        "status": "down",
+        "delta": -14
+      },
+      "title": "インフェルノ",
+      "artists": [
+        "Mrs. GREEN APPLE"
+      ],
+      "track_id": "2vOAHp8PBBFYqvQUWSoITY",
+      "track_url": "https://open.spotify.com/track/2vOAHp8PBBFYqvQUWSoITY",
+      "peak_rank": 13,
+      "days_on_chart": 2702,
+      "streams": 69516
+    },
+    {
+      "rank": 115,
+      "prev_rank": 96,
+      "change": {
+        "status": "down",
+        "delta": -19
+      },
+      "title": "キセキ",
+      "artists": [
+        "GReeeeN"
+      ],
+      "track_id": "7ztdl6cnbJgHRdMkKldkts",
+      "track_url": "https://open.spotify.com/track/7ztdl6cnbJgHRdMkKldkts",
+      "peak_rank": 19,
+      "days_on_chart": 3098,
+      "streams": 69194
+    },
+    {
+      "rank": 116,
       "prev_rank": 128,
       "change": {
         "status": "up",
-        "delta": 4
-      },
-      "title": "不可幸力",
-      "artists": [
-        "Vaundy"
-      ],
-      "track_id": "6AncLCxf4U7ivJEaqih9zA",
-      "track_url": "https://open.spotify.com/track/6AncLCxf4U7ivJEaqih9zA",
-      "peak_rank": 18,
-      "days_on_chart": 2334,
-      "streams": 65811
-    },
-    {
-      "rank": 125,
-      "prev_rank": 114,
-      "change": {
-        "status": "down",
-        "delta": -11
-      },
-      "title": "スパークル",
-      "artists": [
-        "RADWIMPS"
-      ],
-      "track_id": "1HdqMIGjLm8wkL4vWDcFPm",
-      "track_url": "https://open.spotify.com/track/1HdqMIGjLm8wkL4vWDcFPm",
-      "peak_rank": 51,
-      "days_on_chart": 101,
-      "streams": 65405
-    },
-    {
-      "rank": 126,
-      "prev_rank": 122,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "You!Joy!Parade!",
-      "artists": [
-        "M!LK"
-      ],
-      "track_id": "74ThDjhS3BXmghci7Qbhv9",
-      "track_url": "https://open.spotify.com/track/74ThDjhS3BXmghci7Qbhv9",
-      "peak_rank": 16,
-      "days_on_chart": 147,
-      "streams": 64776
-    },
-    {
-      "rank": 127,
-      "prev_rank": 121,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "REBON",
-      "artists": [
-        "Number_i"
-      ],
-      "track_id": "7hORRB8tJcRsi9aK0D0LGc",
-      "track_url": "https://open.spotify.com/track/7hORRB8tJcRsi9aK0D0LGc",
-      "peak_rank": 32,
-      "days_on_chart": 79,
-      "streams": 64349
-    },
-    {
-      "rank": 128,
-      "prev_rank": 130,
-      "change": {
-        "status": "up",
-        "delta": 2
+        "delta": 12
       },
       "title": "SAD SONG",
       "artists": [
@@ -2197,49 +1992,169 @@
       "track_id": "2zxK14g3shGRbgjUmKaj2x",
       "track_url": "https://open.spotify.com/track/2zxK14g3shGRbgjUmKaj2x",
       "peak_rank": 6,
-      "days_on_chart": 683,
-      "streams": 64162
+      "days_on_chart": 684,
+      "streams": 68850
     },
     {
-      "rank": 129,
-      "prev_rank": 132,
+      "rank": 117,
+      "prev_rank": 95,
+      "change": {
+        "status": "down",
+        "delta": -22
+      },
+      "title": "JANE DOE",
+      "artists": [
+        "Kenshi Yonezu",
+        "Hikaru Utada"
+      ],
+      "track_id": "4oE7MyJhqSD3BaHRpNs8Nl",
+      "track_url": "https://open.spotify.com/track/4oE7MyJhqSD3BaHRpNs8Nl",
+      "peak_rank": 2,
+      "days_on_chart": 446,
+      "streams": 68745
+    },
+    {
+      "rank": 118,
+      "prev_rank": 91,
+      "change": {
+        "status": "down",
+        "delta": -27
+      },
+      "title": "3XL",
+      "artists": [
+        "Number_i"
+      ],
+      "track_id": "3sNbkM4pIy1l7p6K2lhpvm",
+      "track_url": "https://open.spotify.com/track/3sNbkM4pIy1l7p6K2lhpvm",
+      "peak_rank": 1,
+      "days_on_chart": 320,
+      "streams": 68394
+    },
+    {
+      "rank": 119,
+      "prev_rank": 97,
+      "change": {
+        "status": "down",
+        "delta": -22
+      },
+      "title": "烏 - Raven",
+      "artists": [
+        "Kenshi Yonezu"
+      ],
+      "track_id": "5Ij88F5dK7yib1RoNA8wGV",
+      "track_url": "https://open.spotify.com/track/5Ij88F5dK7yib1RoNA8wGV",
+      "peak_rank": 1,
+      "days_on_chart": 180,
+      "streams": 68326
+    },
+    {
+      "rank": 120,
+      "prev_rank": 106,
+      "change": {
+        "status": "down",
+        "delta": -14
+      },
+      "title": "シンデレラ",
+      "artists": [
+        "Mrs. GREEN APPLE"
+      ],
+      "track_id": "0JTVR2cwtb41OVDWZJenvC",
+      "track_url": "https://open.spotify.com/track/0JTVR2cwtb41OVDWZJenvC",
+      "peak_rank": 9,
+      "days_on_chart": 74,
+      "streams": 68093
+    },
+    {
+      "rank": 121,
+      "prev_rank": 122,
       "change": {
         "status": "up",
-        "delta": 3
+        "delta": 1
       },
-      "title": "さよーならまたいつか！- Sayonara",
+      "title": "DIGITAL GIRL",
       "artists": [
-        "Kenshi Yonezu"
+        "Number_i"
       ],
-      "track_id": "5pN2AyWwjzwRoI7gukEVNd",
-      "track_url": "https://open.spotify.com/track/5pN2AyWwjzwRoI7gukEVNd",
-      "peak_rank": 3,
-      "days_on_chart": 939,
-      "streams": 63634
-    },
-    {
-      "rank": 130,
-      "prev_rank": 129,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "感電",
-      "artists": [
-        "Kenshi Yonezu"
-      ],
-      "track_id": "6H0PLsSYMzDOqhLgyOlzIj",
-      "track_url": "https://open.spotify.com/track/6H0PLsSYMzDOqhLgyOlzIj",
+      "track_id": "45Us1IGeAiIRmj3bKWaAkH",
+      "track_url": "https://open.spotify.com/track/45Us1IGeAiIRmj3bKWaAkH",
       "peak_rank": 23,
-      "days_on_chart": 1724,
-      "streams": 63513
+      "days_on_chart": 80,
+      "streams": 67754
     },
     {
-      "rank": 131,
-      "prev_rank": 125,
+      "rank": 122,
+      "prev_rank": 124,
+      "change": {
+        "status": "up",
+        "delta": 2
+      },
+      "title": "不可幸力",
+      "artists": [
+        "Vaundy"
+      ],
+      "track_id": "6AncLCxf4U7ivJEaqih9zA",
+      "track_url": "https://open.spotify.com/track/6AncLCxf4U7ivJEaqih9zA",
+      "peak_rank": 18,
+      "days_on_chart": 2335,
+      "streams": 66789
+    },
+    {
+      "rank": 123,
+      "prev_rank": 123,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "正解",
+      "artists": [
+        "RADWIMPS"
+      ],
+      "track_id": "6vg9UGXRVL4YKNVqVMmOKF",
+      "track_url": "https://open.spotify.com/track/6vg9UGXRVL4YKNVqVMmOKF",
+      "peak_rank": 29,
+      "days_on_chart": 428,
+      "streams": 66578
+    },
+    {
+      "rank": 124,
+      "prev_rank": 99,
       "change": {
         "status": "down",
-        "delta": -6
+        "delta": -25
+      },
+      "title": "桜が降る夜は",
+      "artists": [
+        "Aimyon"
+      ],
+      "track_id": "1iEsGutpDvMJG0zYqoKKmQ",
+      "track_url": "https://open.spotify.com/track/1iEsGutpDvMJG0zYqoKKmQ",
+      "peak_rank": 12,
+      "days_on_chart": 905,
+      "streams": 65755
+    },
+    {
+      "rank": 125,
+      "prev_rank": 135,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "幾億光年",
+      "artists": [
+        "Omoinotake"
+      ],
+      "track_id": "4dmruTsdHIOjfOIeaFitXK",
+      "track_url": "https://open.spotify.com/track/4dmruTsdHIOjfOIeaFitXK",
+      "peak_rank": 2,
+      "days_on_chart": 1048,
+      "streams": 65590
+    },
+    {
+      "rank": 126,
+      "prev_rank": 131,
+      "change": {
+        "status": "up",
+        "delta": 5
       },
       "title": "Never Grow Up",
       "artists": [
@@ -2248,29 +2163,12 @@
       "track_id": "5aDgM8rYPT15CqjkN1EIKq",
       "track_url": "https://open.spotify.com/track/5aDgM8rYPT15CqjkN1EIKq",
       "peak_rank": 21,
-      "days_on_chart": 1702,
-      "streams": 63495
+      "days_on_chart": 1703,
+      "streams": 65569
     },
     {
-      "rank": 132,
-      "prev_rank": 172,
-      "change": {
-        "status": "up",
-        "delta": 40
-      },
-      "title": "アイラブユー",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "34ayWAUrQcrjlKZOJAzqke",
-      "track_url": "https://open.spotify.com/track/34ayWAUrQcrjlKZOJAzqke",
-      "peak_rank": 8,
-      "days_on_chart": 1351,
-      "streams": 63280
-    },
-    {
-      "rank": 133,
-      "prev_rank": 139,
+      "rank": 127,
+      "prev_rank": 133,
       "change": {
         "status": "up",
         "delta": 6
@@ -2282,100 +2180,32 @@
       "track_id": "5wWLNNwMAehpj83FU4Lz0m",
       "track_url": "https://open.spotify.com/track/5wWLNNwMAehpj83FU4Lz0m",
       "peak_rank": 1,
-      "days_on_chart": 2420,
-      "streams": 62970
+      "days_on_chart": 2421,
+      "streams": 65460
     },
     {
-      "rank": 134,
-      "prev_rank": 131,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "アップルパイ",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "4xNvQ8WlKXs8k8z5acCSoQ",
-      "track_url": "https://open.spotify.com/track/4xNvQ8WlKXs8k8z5acCSoQ",
-      "peak_rank": 112,
-      "days_on_chart": 16,
-      "streams": 62833
-    },
-    {
-      "rank": 135,
-      "prev_rank": 133,
+      "rank": 128,
+      "prev_rank": 126,
       "change": {
         "status": "down",
         "delta": -2
       },
-      "title": "幾億光年",
+      "title": "You!Joy!Parade!",
       "artists": [
-        "Omoinotake"
+        "M!LK"
       ],
-      "track_id": "4dmruTsdHIOjfOIeaFitXK",
-      "track_url": "https://open.spotify.com/track/4dmruTsdHIOjfOIeaFitXK",
-      "peak_rank": 2,
-      "days_on_chart": 1047,
-      "streams": 62500
+      "track_id": "74ThDjhS3BXmghci7Qbhv9",
+      "track_url": "https://open.spotify.com/track/74ThDjhS3BXmghci7Qbhv9",
+      "peak_rank": 16,
+      "days_on_chart": 148,
+      "streams": 65297
     },
     {
-      "rank": 136,
-      "prev_rank": 142,
+      "rank": 129,
+      "prev_rank": 139,
       "change": {
         "status": "up",
-        "delta": 6
-      },
-      "title": "クスシキ",
-      "artists": [
-        "Mrs. GREEN APPLE"
-      ],
-      "track_id": "57zS3lPil2VxdlBLXHu8l2",
-      "track_url": "https://open.spotify.com/track/57zS3lPil2VxdlBLXHu8l2",
-      "peak_rank": 1,
-      "days_on_chart": 615,
-      "streams": 62274
-    },
-    {
-      "rank": 137,
-      "prev_rank": 136,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Beautiful",
-      "artists": [
-        "Superfly"
-      ],
-      "track_id": "2ruHYPN3a77Ra8WvvPyfwb",
-      "track_url": "https://open.spotify.com/track/2ruHYPN3a77Ra8WvvPyfwb",
-      "peak_rank": 87,
-      "days_on_chart": 153,
-      "streams": 62192
-    },
-    {
-      "rank": 138,
-      "prev_rank": 137,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Wherever you are",
-      "artists": [
-        "ONE OK ROCK"
-      ],
-      "track_id": "7a7EIFzJLd7lcDRgThMQgm",
-      "track_url": "https://open.spotify.com/track/7a7EIFzJLd7lcDRgThMQgm",
-      "peak_rank": 4,
-      "days_on_chart": 3082,
-      "streams": 61881
-    },
-    {
-      "rank": 139,
-      "prev_rank": 147,
-      "change": {
-        "status": "up",
-        "delta": 8
+        "delta": 10
       },
       "title": "チェックのワンピース",
       "artists": [
@@ -2384,134 +2214,100 @@
       "track_id": "3TpD7kfsRSbXYzYvug4yey",
       "track_url": "https://open.spotify.com/track/3TpD7kfsRSbXYzYvug4yey",
       "peak_rank": 61,
-      "days_on_chart": 359,
-      "streams": 61369
+      "days_on_chart": 360,
+      "streams": 65238
     },
     {
-      "rank": 140,
-      "prev_rank": 135,
+      "rank": 130,
+      "prev_rank": 130,
       "change": {
-        "status": "down",
-        "delta": -5
+        "status": "same",
+        "delta": 0
       },
-      "title": "愛のレンタル",
+      "title": "感電",
       "artists": [
-        "Macaroni Empitsu"
+        "Kenshi Yonezu"
       ],
-      "track_id": "4GgI6ESeHw4SPqicVY3HPV",
-      "track_url": "https://open.spotify.com/track/4GgI6ESeHw4SPqicVY3HPV",
-      "peak_rank": 62,
-      "days_on_chart": 215,
-      "streams": 61189
+      "track_id": "6H0PLsSYMzDOqhLgyOlzIj",
+      "track_url": "https://open.spotify.com/track/6H0PLsSYMzDOqhLgyOlzIj",
+      "peak_rank": 23,
+      "days_on_chart": 1725,
+      "streams": 65020
     },
     {
-      "rank": 141,
-      "prev_rank": 124,
-      "change": {
-        "status": "down",
-        "delta": -17
-      },
-      "title": "空も飛べるはず",
-      "artists": [
-        "SPITZ"
-      ],
-      "track_id": "3P2aSkjcbUYbcYr13EFE8n",
-      "track_url": "https://open.spotify.com/track/3P2aSkjcbUYbcYr13EFE8n",
-      "peak_rank": 58,
-      "days_on_chart": 1454,
-      "streams": 60783
-    },
-    {
-      "rank": 142,
-      "prev_rank": 140,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "愛とか恋とか",
-      "artists": [
-        "Novelbright"
-      ],
-      "track_id": "1VHL1PIkhDwWbFc65xHwOr",
-      "track_url": "https://open.spotify.com/track/1VHL1PIkhDwWbFc65xHwOr",
-      "peak_rank": 7,
-      "days_on_chart": 1697,
-      "streams": 60737
-    },
-    {
-      "rank": 143,
-      "prev_rank": 146,
+      "rank": 131,
+      "prev_rank": 136,
       "change": {
         "status": "up",
-        "delta": 3
+        "delta": 5
       },
-      "title": "雪月花",
+      "title": "クスシキ",
       "artists": [
-        "yangskinny"
+        "Mrs. GREEN APPLE"
       ],
-      "track_id": "21UVLrJ0yuJ6CGeElXMG0C",
-      "track_url": "https://open.spotify.com/track/21UVLrJ0yuJ6CGeElXMG0C",
-      "peak_rank": 28,
-      "days_on_chart": 334,
-      "streams": 60107
+      "track_id": "57zS3lPil2VxdlBLXHu8l2",
+      "track_url": "https://open.spotify.com/track/57zS3lPil2VxdlBLXHu8l2",
+      "peak_rank": 1,
+      "days_on_chart": 616,
+      "streams": 64307
     },
     {
-      "rank": 144,
-      "prev_rank": 150,
+      "rank": 132,
+      "prev_rank": 129,
       "change": {
-        "status": "up",
-        "delta": 6
+        "status": "down",
+        "delta": -3
       },
-      "title": "Theater",
+      "title": "さよーならまたいつか！- Sayonara",
       "artists": [
-        "King & Prince"
+        "Kenshi Yonezu"
       ],
-      "track_id": "6iltt0n1DkQ0AtCcwxXNZJ",
-      "track_url": "https://open.spotify.com/track/6iltt0n1DkQ0AtCcwxXNZJ",
-      "peak_rank": 4,
-      "days_on_chart": 334,
-      "streams": 59797
+      "track_id": "5pN2AyWwjzwRoI7gukEVNd",
+      "track_url": "https://open.spotify.com/track/5pN2AyWwjzwRoI7gukEVNd",
+      "peak_rank": 3,
+      "days_on_chart": 940,
+      "streams": 63689
     },
     {
-      "rank": 145,
-      "prev_rank": 144,
+      "rank": 133,
+      "prev_rank": 132,
       "change": {
         "status": "down",
         "delta": -1
       },
-      "title": "napori",
+      "title": "アイラブユー",
       "artists": [
-        "Vaundy"
+        "back number"
       ],
-      "track_id": "7hDX39mc6Uf6zp8RXYUQ6d",
-      "track_url": "https://open.spotify.com/track/7hDX39mc6Uf6zp8RXYUQ6d",
-      "peak_rank": 16,
-      "days_on_chart": 2160,
-      "streams": 59460
+      "track_id": "34ayWAUrQcrjlKZOJAzqke",
+      "track_url": "https://open.spotify.com/track/34ayWAUrQcrjlKZOJAzqke",
+      "peak_rank": 8,
+      "days_on_chart": 1352,
+      "streams": 63420
     },
     {
-      "rank": 146,
-      "prev_rank": 149,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "大阪LOVER",
-      "artists": [
-        "DREAMS COME TRUE"
-      ],
-      "track_id": "2WpgKrUoWaZHQLTgT6aZBF",
-      "track_url": "https://open.spotify.com/track/2WpgKrUoWaZHQLTgT6aZBF",
-      "peak_rank": 81,
-      "days_on_chart": 638,
-      "streams": 59195
-    },
-    {
-      "rank": 147,
-      "prev_rank": 138,
+      "rank": 134,
+      "prev_rank": 118,
       "change": {
         "status": "down",
-        "delta": -9
+        "delta": -16
+      },
+      "title": "僕は君の事が好きだけど君は僕を別に好きじゃないみたい",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "1WutVejYvP7220sofj3xId",
+      "track_url": "https://open.spotify.com/track/1WutVejYvP7220sofj3xId",
+      "peak_rank": 83,
+      "days_on_chart": 394,
+      "streams": 62878
+    },
+    {
+      "rank": 135,
+      "prev_rank": 147,
+      "change": {
+        "status": "up",
+        "delta": 12
       },
       "title": "Story",
       "artists": [
@@ -2520,117 +2316,117 @@
       "track_id": "0V2axJ946WH1vt9t5SGMLV",
       "track_url": "https://open.spotify.com/track/0V2axJ946WH1vt9t5SGMLV",
       "peak_rank": 17,
-      "days_on_chart": 1596,
-      "streams": 59102
+      "days_on_chart": 1597,
+      "streams": 62723
     },
     {
-      "rank": 148,
-      "prev_rank": 145,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "W / X / Y",
-      "artists": [
-        "Tani Yuuki"
-      ],
-      "track_id": "4IfrM44LofE9bSs6TDZS49",
-      "track_url": "https://open.spotify.com/track/4IfrM44LofE9bSs6TDZS49",
-      "peak_rank": 1,
-      "days_on_chart": 1810,
-      "streams": 59021
-    },
-    {
-      "rank": 149,
-      "prev_rank": 153,
+      "rank": 136,
+      "prev_rank": 140,
       "change": {
         "status": "up",
         "delta": 4
       },
-      "title": "本と彗星",
+      "title": "愛のレンタル",
       "artists": [
-        "Mrs. GREEN APPLE"
+        "Macaroni Empitsu"
       ],
-      "track_id": "2fQMCSu4kT2sgml5YuUtrf",
-      "track_url": "https://open.spotify.com/track/2fQMCSu4kT2sgml5YuUtrf",
-      "peak_rank": 21,
-      "days_on_chart": 55,
-      "streams": 59002
+      "track_id": "4GgI6ESeHw4SPqicVY3HPV",
+      "track_url": "https://open.spotify.com/track/4GgI6ESeHw4SPqicVY3HPV",
+      "peak_rank": 62,
+      "days_on_chart": 216,
+      "streams": 62546
     },
     {
-      "rank": 150,
-      "prev_rank": 143,
+      "rank": 137,
+      "prev_rank": 125,
       "change": {
         "status": "down",
-        "delta": -7
+        "delta": -12
       },
-      "title": "Love so sweet",
+      "title": "スパークル",
       "artists": [
-        "ARASHI"
+        "RADWIMPS"
       ],
-      "track_id": "5I6JLJqnZICLvPebTj2YCm",
-      "track_url": "https://open.spotify.com/track/5I6JLJqnZICLvPebTj2YCm",
-      "peak_rank": 3,
-      "days_on_chart": 909,
-      "streams": 58666
+      "track_id": "1HdqMIGjLm8wkL4vWDcFPm",
+      "track_url": "https://open.spotify.com/track/1HdqMIGjLm8wkL4vWDcFPm",
+      "peak_rank": 51,
+      "days_on_chart": 102,
+      "streams": 62408
     },
     {
-      "rank": 151,
-      "prev_rank": 134,
+      "rank": 138,
+      "prev_rank": 127,
       "change": {
         "status": "down",
-        "delta": -17
+        "delta": -11
       },
-      "title": "楓",
+      "title": "REBON",
       "artists": [
-        "SPITZ"
+        "Number_i"
       ],
-      "track_id": "0b7IBgZjedM53ufZV4f4CL",
-      "track_url": "https://open.spotify.com/track/0b7IBgZjedM53ufZV4f4CL",
-      "peak_rank": 24,
-      "days_on_chart": 1365,
-      "streams": 58551
+      "track_id": "7hORRB8tJcRsi9aK0D0LGc",
+      "track_url": "https://open.spotify.com/track/7hORRB8tJcRsi9aK0D0LGc",
+      "peak_rank": 32,
+      "days_on_chart": 80,
+      "streams": 62363
     },
     {
-      "rank": 152,
-      "prev_rank": 152,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "逆夢",
-      "artists": [
-        "King Gnu"
-      ],
-      "track_id": "6ZiEWet0uFRwWBCEKCQ8rY",
-      "track_url": "https://open.spotify.com/track/6ZiEWet0uFRwWBCEKCQ8rY",
-      "peak_rank": 1,
-      "days_on_chart": 949,
-      "streams": 58398
-    },
-    {
-      "rank": 153,
-      "prev_rank": 155,
+      "rank": 139,
+      "prev_rank": 163,
       "change": {
         "status": "up",
-        "delta": 2
+        "delta": 24
       },
-      "title": "蕾(つぼみ)",
+      "title": "本当のことを言うと",
       "artists": [
-        "KOBUKURO"
+        "timelesz"
       ],
-      "track_id": "54TCi06LKnlO2NeSrdouQU",
-      "track_url": "https://open.spotify.com/track/54TCi06LKnlO2NeSrdouQU",
-      "peak_rank": 97,
-      "days_on_chart": 315,
-      "streams": 58194
+      "track_id": "4J8JcQBWtKRpFC2ck4W0Fw",
+      "track_url": "https://open.spotify.com/track/4J8JcQBWtKRpFC2ck4W0Fw",
+      "peak_rank": 130,
+      "days_on_chart": 12,
+      "streams": 62233
     },
     {
-      "rank": 154,
-      "prev_rank": 148,
+      "rank": 140,
+      "prev_rank": 98,
       "change": {
         "status": "down",
-        "delta": -6
+        "delta": -42
+      },
+      "title": "DEPENDS",
+      "artists": [
+        "XG"
+      ],
+      "track_id": "23rcMbTChRPIwtCycyb3E4",
+      "track_url": "https://open.spotify.com/track/23rcMbTChRPIwtCycyb3E4",
+      "peak_rank": 52,
+      "days_on_chart": 35,
+      "streams": 62036
+    },
+    {
+      "rank": 141,
+      "prev_rank": 112,
+      "change": {
+        "status": "down",
+        "delta": -29
+      },
+      "title": "Angel Bite",
+      "artists": [
+        "TOMORROW X TOGETHER"
+      ],
+      "track_id": "7IxaMPg9lL86fszI8oHZgr",
+      "track_url": "https://open.spotify.com/track/7IxaMPg9lL86fszI8oHZgr",
+      "peak_rank": 52,
+      "days_on_chart": 25,
+      "streams": 61484
+    },
+    {
+      "rank": 142,
+      "prev_rank": 154,
+      "change": {
+        "status": "up",
+        "delta": 12
       },
       "title": "me me she",
       "artists": [
@@ -2639,80 +2435,318 @@
       "track_id": "0BYa5V0RyOYthDeCMUBJQZ",
       "track_url": "https://open.spotify.com/track/0BYa5V0RyOYthDeCMUBJQZ",
       "peak_rank": 51,
-      "days_on_chart": 662,
-      "streams": 58091
+      "days_on_chart": 663,
+      "streams": 61365
+    },
+    {
+      "rank": 143,
+      "prev_rank": 151,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "楓",
+      "artists": [
+        "SPITZ"
+      ],
+      "track_id": "0b7IBgZjedM53ufZV4f4CL",
+      "track_url": "https://open.spotify.com/track/0b7IBgZjedM53ufZV4f4CL",
+      "peak_rank": 24,
+      "days_on_chart": 1366,
+      "streams": 61137
+    },
+    {
+      "rank": 144,
+      "prev_rank": 145,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "napori",
+      "artists": [
+        "Vaundy"
+      ],
+      "track_id": "7hDX39mc6Uf6zp8RXYUQ6d",
+      "track_url": "https://open.spotify.com/track/7hDX39mc6Uf6zp8RXYUQ6d",
+      "peak_rank": 16,
+      "days_on_chart": 2161,
+      "streams": 61092
+    },
+    {
+      "rank": 145,
+      "prev_rank": 153,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "蕾(つぼみ)",
+      "artists": [
+        "KOBUKURO"
+      ],
+      "track_id": "54TCi06LKnlO2NeSrdouQU",
+      "track_url": "https://open.spotify.com/track/54TCi06LKnlO2NeSrdouQU",
+      "peak_rank": 97,
+      "days_on_chart": 316,
+      "streams": 60552
+    },
+    {
+      "rank": 146,
+      "prev_rank": 142,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "愛とか恋とか",
+      "artists": [
+        "Novelbright"
+      ],
+      "track_id": "1VHL1PIkhDwWbFc65xHwOr",
+      "track_url": "https://open.spotify.com/track/1VHL1PIkhDwWbFc65xHwOr",
+      "peak_rank": 7,
+      "days_on_chart": 1698,
+      "streams": 60510
+    },
+    {
+      "rank": 147,
+      "prev_rank": 150,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "Love so sweet",
+      "artists": [
+        "ARASHI"
+      ],
+      "track_id": "5I6JLJqnZICLvPebTj2YCm",
+      "track_url": "https://open.spotify.com/track/5I6JLJqnZICLvPebTj2YCm",
+      "peak_rank": 3,
+      "days_on_chart": 910,
+      "streams": 60134
+    },
+    {
+      "rank": 148,
+      "prev_rank": 138,
+      "change": {
+        "status": "down",
+        "delta": -10
+      },
+      "title": "Wherever you are",
+      "artists": [
+        "ONE OK ROCK"
+      ],
+      "track_id": "7a7EIFzJLd7lcDRgThMQgm",
+      "track_url": "https://open.spotify.com/track/7a7EIFzJLd7lcDRgThMQgm",
+      "peak_rank": 4,
+      "days_on_chart": 3083,
+      "streams": 59959
+    },
+    {
+      "rank": 149,
+      "prev_rank": 148,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "W / X / Y",
+      "artists": [
+        "Tani Yuuki"
+      ],
+      "track_id": "4IfrM44LofE9bSs6TDZS49",
+      "track_url": "https://open.spotify.com/track/4IfrM44LofE9bSs6TDZS49",
+      "peak_rank": 1,
+      "days_on_chart": 1811,
+      "streams": 59940
+    },
+    {
+      "rank": 150,
+      "prev_rank": 141,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "空も飛べるはず",
+      "artists": [
+        "SPITZ"
+      ],
+      "track_id": "3P2aSkjcbUYbcYr13EFE8n",
+      "track_url": "https://open.spotify.com/track/3P2aSkjcbUYbcYr13EFE8n",
+      "peak_rank": 58,
+      "days_on_chart": 1455,
+      "streams": 59495
+    },
+    {
+      "rank": 151,
+      "prev_rank": 137,
+      "change": {
+        "status": "down",
+        "delta": -14
+      },
+      "title": "Beautiful",
+      "artists": [
+        "Superfly"
+      ],
+      "track_id": "2ruHYPN3a77Ra8WvvPyfwb",
+      "track_url": "https://open.spotify.com/track/2ruHYPN3a77Ra8WvvPyfwb",
+      "peak_rank": 87,
+      "days_on_chart": 154,
+      "streams": 59040
+    },
+    {
+      "rank": 152,
+      "prev_rank": 143,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "雪月花",
+      "artists": [
+        "yangskinny"
+      ],
+      "track_id": "21UVLrJ0yuJ6CGeElXMG0C",
+      "track_url": "https://open.spotify.com/track/21UVLrJ0yuJ6CGeElXMG0C",
+      "peak_rank": 28,
+      "days_on_chart": 335,
+      "streams": 58760
+    },
+    {
+      "rank": 153,
+      "prev_rank": 171,
+      "change": {
+        "status": "up",
+        "delta": 18
+      },
+      "title": "ラブリーズン",
+      "artists": [
+        "GNJB"
+      ],
+      "track_id": "3Uyt5XXGWjbwkbZaEWfrno",
+      "track_url": "https://open.spotify.com/track/3Uyt5XXGWjbwkbZaEWfrno",
+      "peak_rank": 104,
+      "days_on_chart": 17,
+      "streams": 58677
+    },
+    {
+      "rank": 154,
+      "prev_rank": 198,
+      "change": {
+        "status": "up",
+        "delta": 44
+      },
+      "title": "I wonder",
+      "artists": [
+        "Da-iCE"
+      ],
+      "track_id": "0voOaunLYYqPHrsgXbFVlW",
+      "track_url": "https://open.spotify.com/track/0voOaunLYYqPHrsgXbFVlW",
+      "peak_rank": 2,
+      "days_on_chart": 690,
+      "streams": 58629
     },
     {
       "rank": 155,
-      "prev_rank": 168,
+      "prev_rank": 146,
       "change": {
-        "status": "up",
-        "delta": 13
+        "status": "down",
+        "delta": -9
       },
-      "title": "全力少年",
+      "title": "大阪LOVER",
       "artists": [
-        "Sukima Switch"
+        "DREAMS COME TRUE"
       ],
-      "track_id": "3Ztjw8utVpcrzms1RrsJvR",
-      "track_url": "https://open.spotify.com/track/3Ztjw8utVpcrzms1RrsJvR",
-      "peak_rank": 58,
-      "days_on_chart": 1540,
-      "streams": 57429
+      "track_id": "2WpgKrUoWaZHQLTgT6aZBF",
+      "track_url": "https://open.spotify.com/track/2WpgKrUoWaZHQLTgT6aZBF",
+      "peak_rank": 81,
+      "days_on_chart": 639,
+      "streams": 58614
     },
     {
       "rank": 156,
-      "prev_rank": 151,
+      "prev_rank": 144,
       "change": {
         "status": "down",
-        "delta": -5
+        "delta": -12
       },
-      "title": "新しい恋人達に",
+      "title": "Theater",
       "artists": [
-        "back number"
+        "King & Prince"
       ],
-      "track_id": "5LclntckGFFGFUVGJk9Z4x",
-      "track_url": "https://open.spotify.com/track/5LclntckGFFGFUVGJk9Z4x",
-      "peak_rank": 3,
-      "days_on_chart": 651,
-      "streams": 57041
+      "track_id": "6iltt0n1DkQ0AtCcwxXNZJ",
+      "track_url": "https://open.spotify.com/track/6iltt0n1DkQ0AtCcwxXNZJ",
+      "peak_rank": 4,
+      "days_on_chart": 335,
+      "streams": 58490
     },
     {
       "rank": 157,
-      "prev_rank": 164,
+      "prev_rank": 149,
       "change": {
-        "status": "up",
-        "delta": 7
+        "status": "down",
+        "delta": -8
       },
-      "title": "夕星-ゆうづつ-",
+      "title": "本と彗星",
       "artists": [
-        "RADWIMPS"
+        "Mrs. GREEN APPLE"
       ],
-      "track_id": "4zFFLQwm2zzQg8bcg9dald",
-      "track_url": "https://open.spotify.com/track/4zFFLQwm2zzQg8bcg9dald",
-      "peak_rank": 37,
-      "days_on_chart": 69,
-      "streams": 56636
+      "track_id": "2fQMCSu4kT2sgml5YuUtrf",
+      "track_url": "https://open.spotify.com/track/2fQMCSu4kT2sgml5YuUtrf",
+      "peak_rank": 21,
+      "days_on_chart": 56,
+      "streams": 58460
     },
     {
       "rank": 158,
-      "prev_rank": 173,
+      "prev_rank": null,
       "change": {
-        "status": "up",
-        "delta": 15
+        "status": "re-entry",
+        "delta": null
       },
-      "title": "丸ノ内サディスティック",
+      "title": "魔法の絨毯",
       "artists": [
-        "Sheena Ringo"
+        "Takaya Kawasaki"
       ],
-      "track_id": "1mWN1USPKg632qQXG9sfDL",
-      "track_url": "https://open.spotify.com/track/1mWN1USPKg632qQXG9sfDL",
-      "peak_rank": 37,
-      "days_on_chart": 1616,
-      "streams": 56010
+      "track_id": "3PK5ERLCyMuQ5Cb89GbZVL",
+      "track_url": "https://open.spotify.com/track/3PK5ERLCyMuQ5Cb89GbZVL",
+      "peak_rank": 13,
+      "days_on_chart": 1736,
+      "streams": 58319
     },
     {
       "rank": 159,
-      "prev_rank": 157,
+      "prev_rank": 152,
+      "change": {
+        "status": "down",
+        "delta": -7
+      },
+      "title": "逆夢",
+      "artists": [
+        "King Gnu"
+      ],
+      "track_id": "6ZiEWet0uFRwWBCEKCQ8rY",
+      "track_url": "https://open.spotify.com/track/6ZiEWet0uFRwWBCEKCQ8rY",
+      "peak_rank": 1,
+      "days_on_chart": 950,
+      "streams": 58143
+    },
+    {
+      "rank": 160,
+      "prev_rank": 182,
+      "change": {
+        "status": "up",
+        "delta": 22
+      },
+      "title": "CITRUS",
+      "artists": [
+        "Da-iCE"
+      ],
+      "track_id": "2IL2asrtx7XM1y8fu2RMnR",
+      "track_url": "https://open.spotify.com/track/2IL2asrtx7XM1y8fu2RMnR",
+      "peak_rank": 8,
+      "days_on_chart": 1882,
+      "streams": 57930
+    },
+    {
+      "rank": 161,
+      "prev_rank": 159,
       "change": {
         "status": "down",
         "delta": -2
@@ -2724,134 +2758,117 @@
       "track_id": "1Vqs0lXeJafYZz2sxnfB3V",
       "track_url": "https://open.spotify.com/track/1Vqs0lXeJafYZz2sxnfB3V",
       "peak_rank": 2,
-      "days_on_chart": 1882,
-      "streams": 55731
-    },
-    {
-      "rank": 160,
-      "prev_rank": 170,
-      "change": {
-        "status": "up",
-        "delta": 10
-      },
-      "title": "らびゅー",
-      "artists": [
-        "Tele"
-      ],
-      "track_id": "3Qb2QAsOn0GQEa3PF1YKRh",
-      "track_url": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
-      "peak_rank": 132,
-      "days_on_chart": 10,
-      "streams": 55535
-    },
-    {
-      "rank": 161,
-      "prev_rank": 197,
-      "change": {
-        "status": "up",
-        "delta": 36
-      },
-      "title": "ベルベットの詩",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "7ELIV5p6Irk5MHsazeAFv6",
-      "track_url": "https://open.spotify.com/track/7ELIV5p6Irk5MHsazeAFv6",
-      "peak_rank": 22,
-      "days_on_chart": 541,
-      "streams": 55520
+      "days_on_chart": 1883,
+      "streams": 57614
     },
     {
       "rank": 162,
-      "prev_rank": 177,
-      "change": {
-        "status": "up",
-        "delta": 15
-      },
-      "title": "Time goes by",
-      "artists": [
-        "Every Little Thing"
-      ],
-      "track_id": "1U2It4ydGIJ9L2LKyyRYCc",
-      "track_url": "https://open.spotify.com/track/1U2It4ydGIJ9L2LKyyRYCc",
-      "peak_rank": 140,
-      "days_on_chart": 7,
-      "streams": 55342
-    },
-    {
-      "rank": 163,
-      "prev_rank": 176,
-      "change": {
-        "status": "up",
-        "delta": 13
-      },
-      "title": "本当のことを言うと",
-      "artists": [
-        "timelesz"
-      ],
-      "track_id": "4J8JcQBWtKRpFC2ck4W0Fw",
-      "track_url": "https://open.spotify.com/track/4J8JcQBWtKRpFC2ck4W0Fw",
-      "peak_rank": 130,
-      "days_on_chart": 11,
-      "streams": 55339
-    },
-    {
-      "rank": 164,
       "prev_rank": 180,
       "change": {
         "status": "up",
-        "delta": 16
+        "delta": 18
       },
-      "title": "春泥棒",
+      "title": "また逢う日まで",
       "artists": [
-        "Yorushika"
+        "HIRAIDAI"
       ],
-      "track_id": "1rr2DJOxV0sHXeUXCAz1yf",
-      "track_url": "https://open.spotify.com/track/1rr2DJOxV0sHXeUXCAz1yf",
-      "peak_rank": 51,
-      "days_on_chart": 1645,
-      "streams": 55319
+      "track_id": "3awymLmIrvn9lkJeFpmRSf",
+      "track_url": "https://open.spotify.com/track/3awymLmIrvn9lkJeFpmRSf",
+      "peak_rank": 60,
+      "days_on_chart": 1156,
+      "streams": 57515
     },
     {
-      "rank": 165,
-      "prev_rank": 195,
-      "change": {
-        "status": "up",
-        "delta": 30
-      },
-      "title": "粉雪",
-      "artists": [
-        "Remioromen"
-      ],
-      "track_id": "1Vimcaq6kgTq6xgHSnr4pS",
-      "track_url": "https://open.spotify.com/track/1Vimcaq6kgTq6xgHSnr4pS",
-      "peak_rank": 75,
-      "days_on_chart": 207,
-      "streams": 55197
-    },
-    {
-      "rank": 166,
-      "prev_rank": 188,
-      "change": {
-        "status": "up",
-        "delta": 22
-      },
-      "title": "TSUNAMI",
-      "artists": [
-        "SOUTHERN ALL STARS"
-      ],
-      "track_id": "2iXZA6Ecf9AZHw92tZBNLv",
-      "track_url": "https://open.spotify.com/track/2iXZA6Ecf9AZHw92tZBNLv",
-      "peak_rank": 54,
-      "days_on_chart": 450,
-      "streams": 55184
-    },
-    {
-      "rank": 167,
+      "rank": 163,
       "prev_rank": 156,
       "change": {
         "status": "down",
-        "delta": -11
+        "delta": -7
+      },
+      "title": "新しい恋人達に",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "5LclntckGFFGFUVGJk9Z4x",
+      "track_url": "https://open.spotify.com/track/5LclntckGFFGFUVGJk9Z4x",
+      "peak_rank": 3,
+      "days_on_chart": 652,
+      "streams": 57493
+    },
+    {
+      "rank": 164,
+      "prev_rank": 195,
+      "change": {
+        "status": "up",
+        "delta": 31
+      },
+      "title": "三日月",
+      "artists": [
+        "ayaka"
+      ],
+      "track_id": "5SDVaYU4nfaIV0rNSlWSCa",
+      "track_url": "https://open.spotify.com/track/5SDVaYU4nfaIV0rNSlWSCa",
+      "peak_rank": 84,
+      "days_on_chart": 605,
+      "streams": 56700
+    },
+    {
+      "rank": 165,
+      "prev_rank": 179,
+      "change": {
+        "status": "up",
+        "delta": 14
+      },
+      "title": "あなた",
+      "artists": [
+        "Hikaru Utada"
+      ],
+      "track_id": "3yCVsL9xnnnhtOQ1CfPD7W",
+      "track_url": "https://open.spotify.com/track/3yCVsL9xnnnhtOQ1CfPD7W",
+      "peak_rank": 99,
+      "days_on_chart": 114,
+      "streams": 56523
+    },
+    {
+      "rank": 166,
+      "prev_rank": 191,
+      "change": {
+        "status": "up",
+        "delta": 25
+      },
+      "title": "イイじゃん",
+      "artists": [
+        "M!LK"
+      ],
+      "track_id": "0jj4mLjwYcos3PPzjQwVzh",
+      "track_url": "https://open.spotify.com/track/0jj4mLjwYcos3PPzjQwVzh",
+      "peak_rank": 55,
+      "days_on_chart": 346,
+      "streams": 56440
+    },
+    {
+      "rank": 167,
+      "prev_rank": 158,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "丸ノ内サディスティック",
+      "artists": [
+        "Sheena Ringo"
+      ],
+      "track_id": "1mWN1USPKg632qQXG9sfDL",
+      "track_url": "https://open.spotify.com/track/1mWN1USPKg632qQXG9sfDL",
+      "peak_rank": 37,
+      "days_on_chart": 1617,
+      "streams": 56350
+    },
+    {
+      "rank": 168,
+      "prev_rank": 167,
+      "change": {
+        "status": "down",
+        "delta": -1
       },
       "title": "GOOD DAY",
       "artists": [
@@ -2860,15 +2877,151 @@
       "track_id": "61UOoqGI1B9qdeD5Dzupyb",
       "track_url": "https://open.spotify.com/track/61UOoqGI1B9qdeD5Dzupyb",
       "peak_rank": 6,
-      "days_on_chart": 413,
-      "streams": 55162
+      "days_on_chart": 414,
+      "streams": 56312
     },
     {
-      "rank": 168,
-      "prev_rank": 163,
+      "rank": 169,
+      "prev_rank": 190,
+      "change": {
+        "status": "up",
+        "delta": 21
+      },
+      "title": "部屋",
+      "artists": [
+        "shytaupe"
+      ],
+      "track_id": "4ECgL11icHnXzZ3RjTaoxJ",
+      "track_url": "https://open.spotify.com/track/4ECgL11icHnXzZ3RjTaoxJ",
+      "peak_rank": 115,
+      "days_on_chart": 74,
+      "streams": 56287
+    },
+    {
+      "rank": 170,
+      "prev_rank": 165,
       "change": {
         "status": "down",
         "delta": -5
+      },
+      "title": "粉雪",
+      "artists": [
+        "Remioromen"
+      ],
+      "track_id": "1Vimcaq6kgTq6xgHSnr4pS",
+      "track_url": "https://open.spotify.com/track/1Vimcaq6kgTq6xgHSnr4pS",
+      "peak_rank": 75,
+      "days_on_chart": 208,
+      "streams": 56079
+    },
+    {
+      "rank": 171,
+      "prev_rank": 172,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "愛唄",
+      "artists": [
+        "GReeeeN"
+      ],
+      "track_id": "7iXHLtPosbHvglVSJ4rxLq",
+      "track_url": "https://open.spotify.com/track/7iXHLtPosbHvglVSJ4rxLq",
+      "peak_rank": 4,
+      "days_on_chart": 2920,
+      "streams": 55708
+    },
+    {
+      "rank": 172,
+      "prev_rank": 187,
+      "change": {
+        "status": "up",
+        "delta": 15
+      },
+      "title": "Shinunoga E-Wa",
+      "artists": [
+        "Fujii Kaze"
+      ],
+      "track_id": "0o9zmvc5f3EFApU52PPIyW",
+      "track_url": "https://open.spotify.com/track/0o9zmvc5f3EFApU52PPIyW",
+      "peak_rank": 18,
+      "days_on_chart": 513,
+      "streams": 55679
+    },
+    {
+      "rank": 173,
+      "prev_rank": 174,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "僕らまた",
+      "artists": [
+        "SG"
+      ],
+      "track_id": "5hzOyvCqy8sb39xGXUEdpb",
+      "track_url": "https://open.spotify.com/track/5hzOyvCqy8sb39xGXUEdpb",
+      "peak_rank": 62,
+      "days_on_chart": 777,
+      "streams": 55460
+    },
+    {
+      "rank": 174,
+      "prev_rank": 188,
+      "change": {
+        "status": "up",
+        "delta": 14
+      },
+      "title": "君の為のキミノウタ",
+      "artists": [
+        "Takaya Kawasaki"
+      ],
+      "track_id": "56Cdqx7BdhEsUUMctdORvU",
+      "track_url": "https://open.spotify.com/track/56Cdqx7BdhEsUUMctdORvU",
+      "peak_rank": 74,
+      "days_on_chart": 420,
+      "streams": 55380
+    },
+    {
+      "rank": 175,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "ハレンチ",
+      "artists": [
+        "CHANMINA"
+      ],
+      "track_id": "2BfzhBl79bcPOHHXAXJkTY",
+      "track_url": "https://open.spotify.com/track/2BfzhBl79bcPOHHXAXJkTY",
+      "peak_rank": 17,
+      "days_on_chart": 885,
+      "streams": 55326
+    },
+    {
+      "rank": 176,
+      "prev_rank": 157,
+      "change": {
+        "status": "down",
+        "delta": -19
+      },
+      "title": "夕星-ゆうづつ-",
+      "artists": [
+        "RADWIMPS"
+      ],
+      "track_id": "4zFFLQwm2zzQg8bcg9dald",
+      "track_url": "https://open.spotify.com/track/4zFFLQwm2zzQg8bcg9dald",
+      "peak_rank": 37,
+      "days_on_chart": 70,
+      "streams": 55164
+    },
+    {
+      "rank": 177,
+      "prev_rank": 168,
+      "change": {
+        "status": "down",
+        "delta": -9
       },
       "title": "Walking with you",
       "artists": [
@@ -2877,15 +3030,66 @@
       "track_id": "7tGDXCPLpAScEwmqab9YZd",
       "track_url": "https://open.spotify.com/track/7tGDXCPLpAScEwmqab9YZd",
       "peak_rank": 13,
-      "days_on_chart": 2356,
-      "streams": 55020
+      "days_on_chart": 2357,
+      "streams": 55147
     },
     {
-      "rank": 169,
-      "prev_rank": 187,
+      "rank": 178,
+      "prev_rank": 155,
+      "change": {
+        "status": "down",
+        "delta": -23
+      },
+      "title": "全力少年",
+      "artists": [
+        "Sukima Switch"
+      ],
+      "track_id": "3Ztjw8utVpcrzms1RrsJvR",
+      "track_url": "https://open.spotify.com/track/3Ztjw8utVpcrzms1RrsJvR",
+      "peak_rank": 58,
+      "days_on_chart": 1541,
+      "streams": 55118
+    },
+    {
+      "rank": 179,
+      "prev_rank": 193,
       "change": {
         "status": "up",
-        "delta": 18
+        "delta": 14
+      },
+      "title": "姿",
+      "artists": [
+        "Aimyon"
+      ],
+      "track_id": "5okAqlWhkOADHjd61PKslW",
+      "track_url": "https://open.spotify.com/track/5okAqlWhkOADHjd61PKslW",
+      "peak_rank": 77,
+      "days_on_chart": 94,
+      "streams": 55039
+    },
+    {
+      "rank": 180,
+      "prev_rank": 162,
+      "change": {
+        "status": "down",
+        "delta": -18
+      },
+      "title": "Time goes by",
+      "artists": [
+        "Every Little Thing"
+      ],
+      "track_id": "1U2It4ydGIJ9L2LKyyRYCc",
+      "track_url": "https://open.spotify.com/track/1U2It4ydGIJ9L2LKyyRYCc",
+      "peak_rank": 140,
+      "days_on_chart": 8,
+      "streams": 54746
+    },
+    {
+      "rank": 181,
+      "prev_rank": 169,
+      "change": {
+        "status": "down",
+        "delta": -12
       },
       "title": "美しい鰭",
       "artists": [
@@ -2894,15 +3098,32 @@
       "track_id": "1H3qOzheTPhE7aVvJOWfvA",
       "track_url": "https://open.spotify.com/track/1H3qOzheTPhE7aVvJOWfvA",
       "peak_rank": 2,
-      "days_on_chart": 1300,
-      "streams": 54979
+      "days_on_chart": 1301,
+      "streams": 54706
     },
     {
-      "rank": 170,
-      "prev_rank": 167,
+      "rank": 182,
+      "prev_rank": 166,
       "change": {
         "status": "down",
-        "delta": -3
+        "delta": -16
+      },
+      "title": "TSUNAMI",
+      "artists": [
+        "SOUTHERN ALL STARS"
+      ],
+      "track_id": "2iXZA6Ecf9AZHw92tZBNLv",
+      "track_url": "https://open.spotify.com/track/2iXZA6Ecf9AZHw92tZBNLv",
+      "peak_rank": 54,
+      "days_on_chart": 451,
+      "streams": 54660
+    },
+    {
+      "rank": 183,
+      "prev_rank": 170,
+      "change": {
+        "status": "down",
+        "delta": -13
       },
       "title": "Beauty And A Beat",
       "artists": [
@@ -2912,236 +3133,15 @@
       "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
       "track_url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
       "peak_rank": 64,
-      "days_on_chart": 214,
-      "streams": 54907
-    },
-    {
-      "rank": 171,
-      "prev_rank": 160,
-      "change": {
-        "status": "down",
-        "delta": -11
-      },
-      "title": "ラブリーズン",
-      "artists": [
-        "GNJB"
-      ],
-      "track_id": "3Uyt5XXGWjbwkbZaEWfrno",
-      "track_url": "https://open.spotify.com/track/3Uyt5XXGWjbwkbZaEWfrno",
-      "peak_rank": 104,
-      "days_on_chart": 16,
-      "streams": 54868
-    },
-    {
-      "rank": 172,
-      "prev_rank": 154,
-      "change": {
-        "status": "down",
-        "delta": -18
-      },
-      "title": "愛唄",
-      "artists": [
-        "GReeeeN"
-      ],
-      "track_id": "7iXHLtPosbHvglVSJ4rxLq",
-      "track_url": "https://open.spotify.com/track/7iXHLtPosbHvglVSJ4rxLq",
-      "peak_rank": 4,
-      "days_on_chart": 2919,
-      "streams": 54850
-    },
-    {
-      "rank": 173,
-      "prev_rank": 174,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "群青",
-      "artists": [
-        "YOASOBI"
-      ],
-      "track_id": "1zd35Y44Blc1CwwVbW3Qnk",
-      "track_url": "https://open.spotify.com/track/1zd35Y44Blc1CwwVbW3Qnk",
-      "peak_rank": 5,
-      "days_on_chart": 2072,
-      "streams": 54763
-    },
-    {
-      "rank": 174,
-      "prev_rank": 179,
-      "change": {
-        "status": "up",
-        "delta": 5
-      },
-      "title": "僕らまた",
-      "artists": [
-        "SG"
-      ],
-      "track_id": "5hzOyvCqy8sb39xGXUEdpb",
-      "track_url": "https://open.spotify.com/track/5hzOyvCqy8sb39xGXUEdpb",
-      "peak_rank": 62,
-      "days_on_chart": 776,
-      "streams": 54560
-    },
-    {
-      "rank": 175,
-      "prev_rank": 193,
-      "change": {
-        "status": "up",
-        "delta": 18
-      },
-      "title": "春雷",
-      "artists": [
-        "Kenshi Yonezu"
-      ],
-      "track_id": "6megNXGjmim4OitjZnIn9v",
-      "track_url": "https://open.spotify.com/track/6megNXGjmim4OitjZnIn9v",
-      "peak_rank": 119,
-      "days_on_chart": 162,
-      "streams": 54296
-    },
-    {
-      "rank": 176,
-      "prev_rank": 191,
-      "change": {
-        "status": "up",
-        "delta": 15
-      },
-      "title": "東京フラッシュ",
-      "artists": [
-        "Vaundy"
-      ],
-      "track_id": "04e72JtsOIIlHUQ7CvWwvX",
-      "track_url": "https://open.spotify.com/track/04e72JtsOIIlHUQ7CvWwvX",
-      "peak_rank": 78,
-      "days_on_chart": 1564,
-      "streams": 54234
-    },
-    {
-      "rank": 177,
-      "prev_rank": 161,
-      "change": {
-        "status": "down",
-        "delta": -16
-      },
-      "title": "ダンスホール",
-      "artists": [
-        "Mrs. GREEN APPLE"
-      ],
-      "track_id": "5LkmpgQYtwHtuvASgnLBe1",
-      "track_url": "https://open.spotify.com/track/5LkmpgQYtwHtuvASgnLBe1",
-      "peak_rank": 2,
-      "days_on_chart": 1651,
-      "streams": 54129
-    },
-    {
-      "rank": 178,
-      "prev_rank": 158,
-      "change": {
-        "status": "down",
-        "delta": -20
-      },
-      "title": "Five",
-      "artists": [
-        "ARASHI"
-      ],
-      "track_id": "2cIqVZFyBH8h5dnrzBvtre",
-      "track_url": "https://open.spotify.com/track/2cIqVZFyBH8h5dnrzBvtre",
-      "peak_rank": 1,
-      "days_on_chart": 263,
-      "streams": 54126
-    },
-    {
-      "rank": 179,
-      "prev_rank": 181,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "あなた",
-      "artists": [
-        "Hikaru Utada"
-      ],
-      "track_id": "3yCVsL9xnnnhtOQ1CfPD7W",
-      "track_url": "https://open.spotify.com/track/3yCVsL9xnnnhtOQ1CfPD7W",
-      "peak_rank": 99,
-      "days_on_chart": 113,
-      "streams": 54101
-    },
-    {
-      "rank": 180,
-      "prev_rank": 185,
-      "change": {
-        "status": "up",
-        "delta": 5
-      },
-      "title": "また逢う日まで",
-      "artists": [
-        "HIRAIDAI"
-      ],
-      "track_id": "3awymLmIrvn9lkJeFpmRSf",
-      "track_url": "https://open.spotify.com/track/3awymLmIrvn9lkJeFpmRSf",
-      "peak_rank": 60,
-      "days_on_chart": 1155,
-      "streams": 54050
-    },
-    {
-      "rank": 181,
-      "prev_rank": 199,
-      "change": {
-        "status": "up",
-        "delta": 18
-      },
-      "title": "らしさ",
-      "artists": [
-        "OFFICIAL HIGE DANDISM"
-      ],
-      "track_id": "2TRxremVZ0t2JVu5OFxbiA",
-      "track_url": "https://open.spotify.com/track/2TRxremVZ0t2JVu5OFxbiA",
-      "peak_rank": 20,
-      "days_on_chart": 421,
-      "streams": 54047
-    },
-    {
-      "rank": 182,
-      "prev_rank": 182,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "CITRUS",
-      "artists": [
-        "Da-iCE"
-      ],
-      "track_id": "2IL2asrtx7XM1y8fu2RMnR",
-      "track_url": "https://open.spotify.com/track/2IL2asrtx7XM1y8fu2RMnR",
-      "peak_rank": 8,
-      "days_on_chart": 1881,
-      "streams": 53985
-    },
-    {
-      "rank": 183,
-      "prev_rank": 159,
-      "change": {
-        "status": "down",
-        "delta": -24
-      },
-      "title": "GiiiRIP",
-      "artists": [
-        "BIGBANG"
-      ],
-      "track_id": "4i115Ijs5MbfNBYpNsM0Sq",
-      "track_url": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq",
-      "peak_rank": 115,
-      "days_on_chart": 15,
-      "streams": 53649
+      "days_on_chart": 215,
+      "streams": 54317
     },
     {
       "rank": 184,
-      "prev_rank": 175,
+      "prev_rank": 184,
       "change": {
-        "status": "down",
-        "delta": -9
+        "status": "same",
+        "delta": 0
       },
       "title": "Mela!",
       "artists": [
@@ -3150,393 +3150,83 @@
       "track_id": "6IO5nn84TKArsi3cjpIqaD",
       "track_url": "https://open.spotify.com/track/6IO5nn84TKArsi3cjpIqaD",
       "peak_rank": 21,
-      "days_on_chart": 2322,
-      "streams": 53545
+      "days_on_chart": 2323,
+      "streams": 54301
     },
     {
       "rank": 185,
-      "prev_rank": 190,
+      "prev_rank": null,
       "change": {
-        "status": "up",
-        "delta": 5
+        "status": "re-entry",
+        "delta": null
       },
-      "title": "小さな恋のうた",
+      "title": "366日",
       "artists": [
-        "MONGOL800"
+        "HY"
       ],
-      "track_id": "23atyJacJVHvB9RHBNhr35",
-      "track_url": "https://open.spotify.com/track/23atyJacJVHvB9RHBNhr35",
+      "track_id": "22aZD7yaGYfhgCYazL4nbc",
+      "track_url": "https://open.spotify.com/track/22aZD7yaGYfhgCYazL4nbc",
       "peak_rank": 6,
-      "days_on_chart": 3171,
-      "streams": 53526
+      "days_on_chart": 1734,
+      "streams": 54158
     },
     {
       "rank": 186,
-      "prev_rank": 171,
+      "prev_rank": 160,
       "change": {
         "status": "down",
-        "delta": -15
+        "delta": -26
       },
-      "title": "魔法が解けたら",
+      "title": "らびゅー",
       "artists": [
-        "Saucy Dog"
+        "Tele"
       ],
-      "track_id": "3TplgwQZg91VTrAu5pK9lq",
-      "track_url": "https://open.spotify.com/track/3TplgwQZg91VTrAu5pK9lq",
-      "peak_rank": 75,
-      "days_on_chart": 231,
-      "streams": 53487
+      "track_id": "3Qb2QAsOn0GQEa3PF1YKRh",
+      "track_url": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
+      "peak_rank": 132,
+      "days_on_chart": 11,
+      "streams": 53826
     },
     {
       "rank": 187,
-      "prev_rank": 194,
+      "prev_rank": null,
       "change": {
-        "status": "up",
-        "delta": 7
+        "status": "new",
+        "delta": null
       },
-      "title": "Shinunoga E-Wa",
+      "title": "SAYONARAベイベー",
       "artists": [
-        "Fujii Kaze"
+        "Miliyah"
       ],
-      "track_id": "0o9zmvc5f3EFApU52PPIyW",
-      "track_url": "https://open.spotify.com/track/0o9zmvc5f3EFApU52PPIyW",
-      "peak_rank": 18,
-      "days_on_chart": 512,
-      "streams": 53487
+      "track_id": "5a3QKIKjqWochXnyPSe9XS",
+      "track_url": "https://open.spotify.com/track/5a3QKIKjqWochXnyPSe9XS",
+      "peak_rank": 187,
+      "days_on_chart": 1,
+      "streams": 53765
     },
     {
       "rank": 188,
-      "prev_rank": 166,
+      "prev_rank": null,
       "change": {
-        "status": "down",
-        "delta": -22
+        "status": "re-entry",
+        "delta": null
       },
-      "title": "君の為のキミノウタ",
+      "title": "ハピネス",
       "artists": [
-        "Takaya Kawasaki"
+        "AI"
       ],
-      "track_id": "56Cdqx7BdhEsUUMctdORvU",
-      "track_url": "https://open.spotify.com/track/56Cdqx7BdhEsUUMctdORvU",
-      "peak_rank": 74,
-      "days_on_chart": 419,
-      "streams": 53384
+      "track_id": "4Ls20opS0EzPb7NuA6F8VI",
+      "track_url": "https://open.spotify.com/track/4Ls20opS0EzPb7NuA6F8VI",
+      "peak_rank": 42,
+      "days_on_chart": 405,
+      "streams": 53733
     },
     {
       "rank": 189,
-      "prev_rank": 178,
+      "prev_rank": 161,
       "change": {
         "status": "down",
-        "delta": -11
-      },
-      "title": "Lovers",
-      "artists": [
-        "sumika"
-      ],
-      "track_id": "6IEqiEgTQn4FwE0seKXFZO",
-      "track_url": "https://open.spotify.com/track/6IEqiEgTQn4FwE0seKXFZO",
-      "peak_rank": 57,
-      "days_on_chart": 943,
-      "streams": 53281
-    },
-    {
-      "rank": 190,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "部屋",
-      "artists": [
-        "shytaupe"
-      ],
-      "track_id": "4ECgL11icHnXzZ3RjTaoxJ",
-      "track_url": "https://open.spotify.com/track/4ECgL11icHnXzZ3RjTaoxJ",
-      "peak_rank": 115,
-      "days_on_chart": 73,
-      "streams": 53210
-    },
-    {
-      "rank": 191,
-      "prev_rank": 162,
-      "change": {
-        "status": "down",
-        "delta": -29
-      },
-      "title": "イイじゃん",
-      "artists": [
-        "M!LK"
-      ],
-      "track_id": "0jj4mLjwYcos3PPzjQwVzh",
-      "track_url": "https://open.spotify.com/track/0jj4mLjwYcos3PPzjQwVzh",
-      "peak_rank": 55,
-      "days_on_chart": 345,
-      "streams": 53055
-    },
-    {
-      "rank": 192,
-      "prev_rank": null,
-      "change": {
-        "status": "new",
-        "delta": null
-      },
-      "title": "バディーズ",
-      "artists": [
-        "SixTONES"
-      ],
-      "track_id": "4UtXKlLiT9lJfdVa6UVFnZ",
-      "track_url": "https://open.spotify.com/track/4UtXKlLiT9lJfdVa6UVFnZ",
-      "peak_rank": 192,
-      "days_on_chart": 1,
-      "streams": 52870
-    },
-    {
-      "rank": 193,
-      "prev_rank": 192,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "姿",
-      "artists": [
-        "Aimyon"
-      ],
-      "track_id": "5okAqlWhkOADHjd61PKslW",
-      "track_url": "https://open.spotify.com/track/5okAqlWhkOADHjd61PKslW",
-      "peak_rank": 77,
-      "days_on_chart": 93,
-      "streams": 52807
-    },
-    {
-      "rank": 194,
-      "prev_rank": 169,
-      "change": {
-        "status": "down",
-        "delta": -25
-      },
-      "title": "カリスマックス",
-      "artists": [
-        "Snow Man"
-      ],
-      "track_id": "76OElzXqlyLCdlSypwSKBy",
-      "track_url": "https://open.spotify.com/track/76OElzXqlyLCdlSypwSKBy",
-      "peak_rank": 7,
-      "days_on_chart": 469,
-      "streams": 52421
-    },
-    {
-      "rank": 195,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "三日月",
-      "artists": [
-        "ayaka"
-      ],
-      "track_id": "5SDVaYU4nfaIV0rNSlWSCa",
-      "track_url": "https://open.spotify.com/track/5SDVaYU4nfaIV0rNSlWSCa",
-      "peak_rank": 84,
-      "days_on_chart": 604,
-      "streams": 52034
-    },
-    {
-      "rank": 196,
-      "prev_rank": 186,
-      "change": {
-        "status": "down",
-        "delta": -10
-      },
-      "title": "Almond Chocolate",
-      "artists": [
-        "ILLIT"
-      ],
-      "track_id": "75yAymNsjxzPPNG6LiIQ9P",
-      "track_url": "https://open.spotify.com/track/75yAymNsjxzPPNG6LiIQ9P",
-      "peak_rank": 12,
-      "days_on_chart": 241,
-      "streams": 52030
-    },
-    {
-      "rank": 197,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "3月9日",
-      "artists": [
-        "Remioromen"
-      ],
-      "track_id": "4g066xFUp3cTUuTfOCPytT",
-      "track_url": "https://open.spotify.com/track/4g066xFUp3cTUuTfOCPytT",
-      "peak_rank": 5,
-      "days_on_chart": 431,
-      "streams": 51847
-    },
-    {
-      "rank": 198,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "I wonder",
-      "artists": [
-        "Da-iCE"
-      ],
-      "track_id": "0voOaunLYYqPHrsgXbFVlW",
-      "track_url": "https://open.spotify.com/track/0voOaunLYYqPHrsgXbFVlW",
-      "peak_rank": 2,
-      "days_on_chart": 689,
-      "streams": 51813
-    },
-    {
-      "rank": 199,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "何なんw",
-      "artists": [
-        "Fujii Kaze"
-      ],
-      "track_id": "2Nl3vx5qRnATIckVRZxb4T",
-      "track_url": "https://open.spotify.com/track/2Nl3vx5qRnATIckVRZxb4T",
-      "peak_rank": 63,
-      "days_on_chart": 336,
-      "streams": 51800
-    },
-    {
-      "rank": 200,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "夜に駆ける",
-      "artists": [
-        "YOASOBI"
-      ],
-      "track_id": "6MCjmGYlw6mQVWRFVgBRvB",
-      "track_url": "https://open.spotify.com/track/6MCjmGYlw6mQVWRFVgBRvB",
-      "peak_rank": 1,
-      "days_on_chart": 2029,
-      "streams": 51742
-    }
-  ],
-  "new_entries": [
-    {
-      "rank": 192,
-      "prev_rank": null,
-      "change": {
-        "status": "new",
-        "delta": null
-      },
-      "title": "バディーズ",
-      "artists": [
-        "SixTONES"
-      ],
-      "track_id": "4UtXKlLiT9lJfdVa6UVFnZ",
-      "track_url": "https://open.spotify.com/track/4UtXKlLiT9lJfdVa6UVFnZ",
-      "peak_rank": 192,
-      "days_on_chart": 1,
-      "streams": 52870
-    }
-  ],
-  "top_climbers": [
-    {
-      "rank": 84,
-      "prev_rank": 103,
-      "change": {
-        "status": "up",
-        "delta": 19
-      },
-      "title": "Lovers Again",
-      "artists": [
-        "EXILE"
-      ],
-      "track_id": "4wLQr28uORriOx5rNM8by7",
-      "track_url": "https://open.spotify.com/track/4wLQr28uORriOx5rNM8by7",
-      "peak_rank": 84,
-      "days_on_chart": 33,
-      "streams": 74333
-    },
-    {
-      "rank": 98,
-      "prev_rank": 120,
-      "change": {
-        "status": "up",
-        "delta": 22
-      },
-      "title": "DEPENDS",
-      "artists": [
-        "XG"
-      ],
-      "track_id": "23rcMbTChRPIwtCycyb3E4",
-      "track_url": "https://open.spotify.com/track/23rcMbTChRPIwtCycyb3E4",
-      "peak_rank": 52,
-      "days_on_chart": 34,
-      "streams": 71296
-    },
-    {
-      "rank": 104,
-      "prev_rank": 123,
-      "change": {
-        "status": "up",
-        "delta": 19
-      },
-      "title": "わたがし",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "23NPPhiLqHywaExkaEey8l",
-      "track_url": "https://open.spotify.com/track/23NPPhiLqHywaExkaEey8l",
-      "peak_rank": 54,
-      "days_on_chart": 308,
-      "streams": 70349
-    },
-    {
-      "rank": 119,
-      "prev_rank": 141,
-      "change": {
-        "status": "up",
-        "delta": 22
-      },
-      "title": "Closer",
-      "artists": [
-        "SixTONES"
-      ],
-      "track_id": "2Y0PeypB8lMAZo4cbpqUpZ",
-      "track_url": "https://open.spotify.com/track/2Y0PeypB8lMAZo4cbpqUpZ",
-      "peak_rank": 16,
-      "days_on_chart": 13,
-      "streams": 67092
-    },
-    {
-      "rank": 132,
-      "prev_rank": 172,
-      "change": {
-        "status": "up",
-        "delta": 40
-      },
-      "title": "アイラブユー",
-      "artists": [
-        "back number"
-      ],
-      "track_id": "34ayWAUrQcrjlKZOJAzqke",
-      "track_url": "https://open.spotify.com/track/34ayWAUrQcrjlKZOJAzqke",
-      "peak_rank": 8,
-      "days_on_chart": 1351,
-      "streams": 63280
-    },
-    {
-      "rank": 161,
-      "prev_rank": 197,
-      "change": {
-        "status": "up",
-        "delta": 36
+        "delta": -28
       },
       "title": "ベルベットの詩",
       "artists": [
@@ -3545,66 +3235,100 @@
       "track_id": "7ELIV5p6Irk5MHsazeAFv6",
       "track_url": "https://open.spotify.com/track/7ELIV5p6Irk5MHsazeAFv6",
       "peak_rank": 22,
-      "days_on_chart": 541,
-      "streams": 55520
+      "days_on_chart": 542,
+      "streams": 53630
     },
     {
-      "rank": 165,
-      "prev_rank": 195,
+      "rank": 190,
+      "prev_rank": 164,
       "change": {
-        "status": "up",
-        "delta": 30
+        "status": "down",
+        "delta": -26
       },
-      "title": "粉雪",
+      "title": "春泥棒",
       "artists": [
-        "Remioromen"
+        "Yorushika"
       ],
-      "track_id": "1Vimcaq6kgTq6xgHSnr4pS",
-      "track_url": "https://open.spotify.com/track/1Vimcaq6kgTq6xgHSnr4pS",
-      "peak_rank": 75,
-      "days_on_chart": 207,
-      "streams": 55197
+      "track_id": "1rr2DJOxV0sHXeUXCAz1yf",
+      "track_url": "https://open.spotify.com/track/1rr2DJOxV0sHXeUXCAz1yf",
+      "peak_rank": 51,
+      "days_on_chart": 1646,
+      "streams": 53573
     },
     {
-      "rank": 166,
-      "prev_rank": 188,
+      "rank": 191,
+      "prev_rank": 199,
       "change": {
         "status": "up",
-        "delta": 22
+        "delta": 8
       },
-      "title": "TSUNAMI",
+      "title": "何なんw",
       "artists": [
-        "SOUTHERN ALL STARS"
+        "Fujii Kaze"
       ],
-      "track_id": "2iXZA6Ecf9AZHw92tZBNLv",
-      "track_url": "https://open.spotify.com/track/2iXZA6Ecf9AZHw92tZBNLv",
-      "peak_rank": 54,
-      "days_on_chart": 450,
-      "streams": 55184
+      "track_id": "2Nl3vx5qRnATIckVRZxb4T",
+      "track_url": "https://open.spotify.com/track/2Nl3vx5qRnATIckVRZxb4T",
+      "peak_rank": 63,
+      "days_on_chart": 337,
+      "streams": 53524
     },
     {
-      "rank": 169,
-      "prev_rank": 187,
+      "rank": 192,
+      "prev_rank": 173,
       "change": {
-        "status": "up",
-        "delta": 18
+        "status": "down",
+        "delta": -19
       },
-      "title": "美しい鰭",
+      "title": "群青",
       "artists": [
-        "SPITZ"
+        "YOASOBI"
       ],
-      "track_id": "1H3qOzheTPhE7aVvJOWfvA",
-      "track_url": "https://open.spotify.com/track/1H3qOzheTPhE7aVvJOWfvA",
-      "peak_rank": 2,
-      "days_on_chart": 1300,
-      "streams": 54979
+      "track_id": "1zd35Y44Blc1CwwVbW3Qnk",
+      "track_url": "https://open.spotify.com/track/1zd35Y44Blc1CwwVbW3Qnk",
+      "peak_rank": 5,
+      "days_on_chart": 2073,
+      "streams": 53206
     },
     {
-      "rank": 175,
-      "prev_rank": 193,
+      "rank": 193,
+      "prev_rank": 178,
       "change": {
-        "status": "up",
-        "delta": 18
+        "status": "down",
+        "delta": -15
+      },
+      "title": "Five",
+      "artists": [
+        "ARASHI"
+      ],
+      "track_id": "2cIqVZFyBH8h5dnrzBvtre",
+      "track_url": "https://open.spotify.com/track/2cIqVZFyBH8h5dnrzBvtre",
+      "peak_rank": 1,
+      "days_on_chart": 264,
+      "streams": 53056
+    },
+    {
+      "rank": 194,
+      "prev_rank": 185,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "小さな恋のうた",
+      "artists": [
+        "MONGOL800"
+      ],
+      "track_id": "23atyJacJVHvB9RHBNhr35",
+      "track_url": "https://open.spotify.com/track/23atyJacJVHvB9RHBNhr35",
+      "peak_rank": 6,
+      "days_on_chart": 3172,
+      "streams": 52934
+    },
+    {
+      "rank": 195,
+      "prev_rank": 175,
+      "change": {
+        "status": "down",
+        "delta": -20
       },
       "title": "春雷",
       "artists": [
@@ -3613,8 +3337,284 @@
       "track_id": "6megNXGjmim4OitjZnIn9v",
       "track_url": "https://open.spotify.com/track/6megNXGjmim4OitjZnIn9v",
       "peak_rank": 119,
-      "days_on_chart": 162,
-      "streams": 54296
+      "days_on_chart": 163,
+      "streams": 52813
+    },
+    {
+      "rank": 196,
+      "prev_rank": 194,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "カリスマックス",
+      "artists": [
+        "Snow Man"
+      ],
+      "track_id": "76OElzXqlyLCdlSypwSKBy",
+      "track_url": "https://open.spotify.com/track/76OElzXqlyLCdlSypwSKBy",
+      "peak_rank": 7,
+      "days_on_chart": 470,
+      "streams": 52734
+    },
+    {
+      "rank": 197,
+      "prev_rank": 196,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "Almond Chocolate",
+      "artists": [
+        "ILLIT"
+      ],
+      "track_id": "75yAymNsjxzPPNG6LiIQ9P",
+      "track_url": "https://open.spotify.com/track/75yAymNsjxzPPNG6LiIQ9P",
+      "peak_rank": 12,
+      "days_on_chart": 242,
+      "streams": 52653
+    },
+    {
+      "rank": 198,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Tomorrow never knows",
+      "artists": [
+        "Mr.Children"
+      ],
+      "track_id": "42JrgapwGBuPHG9YKjR6dj",
+      "track_url": "https://open.spotify.com/track/42JrgapwGBuPHG9YKjR6dj",
+      "peak_rank": 5,
+      "days_on_chart": 436,
+      "streams": 52615
+    },
+    {
+      "rank": 199,
+      "prev_rank": 177,
+      "change": {
+        "status": "down",
+        "delta": -22
+      },
+      "title": "ダンスホール",
+      "artists": [
+        "Mrs. GREEN APPLE"
+      ],
+      "track_id": "5LkmpgQYtwHtuvASgnLBe1",
+      "track_url": "https://open.spotify.com/track/5LkmpgQYtwHtuvASgnLBe1",
+      "peak_rank": 2,
+      "days_on_chart": 1652,
+      "streams": 52567
+    },
+    {
+      "rank": 200,
+      "prev_rank": 176,
+      "change": {
+        "status": "down",
+        "delta": -24
+      },
+      "title": "東京フラッシュ",
+      "artists": [
+        "Vaundy"
+      ],
+      "track_id": "04e72JtsOIIlHUQ7CvWwvX",
+      "track_url": "https://open.spotify.com/track/04e72JtsOIIlHUQ7CvWwvX",
+      "peak_rank": 78,
+      "days_on_chart": 1565,
+      "streams": 52537
+    }
+  ],
+  "new_entries": [
+    {
+      "rank": 187,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "SAYONARAベイベー",
+      "artists": [
+        "Miliyah"
+      ],
+      "track_id": "5a3QKIKjqWochXnyPSe9XS",
+      "track_url": "https://open.spotify.com/track/5a3QKIKjqWochXnyPSe9XS",
+      "peak_rank": 187,
+      "days_on_chart": 1,
+      "streams": 53765
+    }
+  ],
+  "top_climbers": [
+    {
+      "rank": 60,
+      "prev_rank": 192,
+      "change": {
+        "status": "up",
+        "delta": 132
+      },
+      "title": "バディーズ",
+      "artists": [
+        "SixTONES"
+      ],
+      "track_id": "4UtXKlLiT9lJfdVa6UVFnZ",
+      "track_url": "https://open.spotify.com/track/4UtXKlLiT9lJfdVa6UVFnZ",
+      "peak_rank": 60,
+      "days_on_chart": 2,
+      "streams": 94438
+    },
+    {
+      "rank": 66,
+      "prev_rank": 88,
+      "change": {
+        "status": "up",
+        "delta": 22
+      },
+      "title": "マイオンリー",
+      "artists": [
+        "SixTONES"
+      ],
+      "track_id": "0CeyAPE5CjL749WIjveUAc",
+      "track_url": "https://open.spotify.com/track/0CeyAPE5CjL749WIjveUAc",
+      "peak_rank": 10,
+      "days_on_chart": 153,
+      "streams": 84197
+    },
+    {
+      "rank": 90,
+      "prev_rank": 117,
+      "change": {
+        "status": "up",
+        "delta": 27
+      },
+      "title": "ベテルギウス",
+      "artists": [
+        "Yuuri"
+      ],
+      "track_id": "4JK1kDUdH9RTBQrrSO1QfR",
+      "track_url": "https://open.spotify.com/track/4JK1kDUdH9RTBQrrSO1QfR",
+      "peak_rank": 1,
+      "days_on_chart": 1863,
+      "streams": 74249
+    },
+    {
+      "rank": 93,
+      "prev_rank": 121,
+      "change": {
+        "status": "up",
+        "delta": 28
+      },
+      "title": "怪盗",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "014Dp0tBp4d9uuFAvH1mlc",
+      "track_url": "https://open.spotify.com/track/014Dp0tBp4d9uuFAvH1mlc",
+      "peak_rank": 10,
+      "days_on_chart": 2027,
+      "streams": 73305
+    },
+    {
+      "rank": 96,
+      "prev_rank": 120,
+      "change": {
+        "status": "up",
+        "delta": 24
+      },
+      "title": "ツキミソウ",
+      "artists": [
+        "Novelbright"
+      ],
+      "track_id": "6sElEqOIGENWjpxGFeo5ct",
+      "track_url": "https://open.spotify.com/track/6sElEqOIGENWjpxGFeo5ct",
+      "peak_rank": 51,
+      "days_on_chart": 1877,
+      "streams": 73032
+    },
+    {
+      "rank": 103,
+      "prev_rank": 134,
+      "change": {
+        "status": "up",
+        "delta": 31
+      },
+      "title": "アップルパイ",
+      "artists": [
+        "back number"
+      ],
+      "track_id": "4xNvQ8WlKXs8k8z5acCSoQ",
+      "track_url": "https://open.spotify.com/track/4xNvQ8WlKXs8k8z5acCSoQ",
+      "peak_rank": 103,
+      "days_on_chart": 17,
+      "streams": 71417
+    },
+    {
+      "rank": 139,
+      "prev_rank": 163,
+      "change": {
+        "status": "up",
+        "delta": 24
+      },
+      "title": "本当のことを言うと",
+      "artists": [
+        "timelesz"
+      ],
+      "track_id": "4J8JcQBWtKRpFC2ck4W0Fw",
+      "track_url": "https://open.spotify.com/track/4J8JcQBWtKRpFC2ck4W0Fw",
+      "peak_rank": 130,
+      "days_on_chart": 12,
+      "streams": 62233
+    },
+    {
+      "rank": 154,
+      "prev_rank": 198,
+      "change": {
+        "status": "up",
+        "delta": 44
+      },
+      "title": "I wonder",
+      "artists": [
+        "Da-iCE"
+      ],
+      "track_id": "0voOaunLYYqPHrsgXbFVlW",
+      "track_url": "https://open.spotify.com/track/0voOaunLYYqPHrsgXbFVlW",
+      "peak_rank": 2,
+      "days_on_chart": 690,
+      "streams": 58629
+    },
+    {
+      "rank": 164,
+      "prev_rank": 195,
+      "change": {
+        "status": "up",
+        "delta": 31
+      },
+      "title": "三日月",
+      "artists": [
+        "ayaka"
+      ],
+      "track_id": "5SDVaYU4nfaIV0rNSlWSCa",
+      "track_url": "https://open.spotify.com/track/5SDVaYU4nfaIV0rNSlWSCa",
+      "peak_rank": 84,
+      "days_on_chart": 605,
+      "streams": 56700
+    },
+    {
+      "rank": 166,
+      "prev_rank": 191,
+      "change": {
+        "status": "up",
+        "delta": 25
+      },
+      "title": "イイじゃん",
+      "artists": [
+        "M!LK"
+      ],
+      "track_id": "0jj4mLjwYcos3PPzjQwVzh",
+      "track_url": "https://open.spotify.com/track/0jj4mLjwYcos3PPzjQwVzh",
+      "peak_rank": 55,
+      "days_on_chart": 346,
+      "streams": 56440
     }
   ]
 }

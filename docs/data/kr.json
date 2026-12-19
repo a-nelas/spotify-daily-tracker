@@ -1,8 +1,8 @@
 {
   "region": "kr",
   "label": "South Korea",
-  "chart_date": "2026-12-16",
-  "generated_at": "2026-12-18T01:12:28.646418+00:00",
+  "chart_date": "2026-12-17",
+  "generated_at": "2026-12-19T01:00:29.121994+00:00",
   "source_mode": "kworb.net daily chart",
   "source_url": "https://kworb.net/spotify/country/kr_daily.html",
   "entry_count": 200,
@@ -21,8 +21,8 @@
       "track_id": "63gCdrDtZlt1PMIGrzYEqt",
       "track_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
       "peak_rank": 1,
-      "days_on_chart": 107,
-      "streams": 96075
+      "days_on_chart": 108,
+      "streams": 103455
     },
     {
       "rank": 2,
@@ -38,15 +38,15 @@
       "track_id": "30T1Q5lsYzCEKzifUWwFWM",
       "track_url": "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM",
       "peak_rank": 1,
-      "days_on_chart": 35,
-      "streams": 85579
+      "days_on_chart": 36,
+      "streams": 87317
     },
     {
       "rank": 3,
-      "prev_rank": 4,
+      "prev_rank": 3,
       "change": {
-        "status": "up",
-        "delta": 1
+        "status": "same",
+        "delta": 0
       },
       "title": "Love is Blind (Feat. Jung Kook of BTS)",
       "artists": [
@@ -56,15 +56,15 @@
       "track_id": "6DBSLZM0XwIeRtlb5RaFw7",
       "track_url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
       "peak_rank": 3,
-      "days_on_chart": 14,
-      "streams": 81768
+      "days_on_chart": 15,
+      "streams": 82713
     },
     {
       "rank": 4,
-      "prev_rank": 3,
+      "prev_rank": 4,
       "change": {
-        "status": "down",
-        "delta": -1
+        "status": "same",
+        "delta": 0
       },
       "title": "The Adult I Dreamed Of",
       "artists": [
@@ -73,8 +73,8 @@
       "track_id": "67bXdWqZFre6lPaBIaZHlO",
       "track_url": "https://open.spotify.com/track/67bXdWqZFre6lPaBIaZHlO",
       "peak_rank": 1,
-      "days_on_chart": 100,
-      "streams": 79849
+      "days_on_chart": 101,
+      "streams": 79457
     },
     {
       "rank": 5,
@@ -91,15 +91,32 @@
       "track_id": "5PvLNQRNRj61y3CU4SFIY4",
       "track_url": "https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4",
       "peak_rank": 1,
-      "days_on_chart": 65,
-      "streams": 75180
+      "days_on_chart": 66,
+      "streams": 77176
     },
     {
       "rank": 6,
-      "prev_rank": 10,
+      "prev_rank": 8,
       "change": {
         "status": "up",
-        "delta": 4
+        "delta": 2
+      },
+      "title": "With",
+      "artists": [
+        "RESCENE"
+      ],
+      "track_id": "6GNvsmhrkdPp5skYLq42nY",
+      "track_url": "https://open.spotify.com/track/6GNvsmhrkdPp5skYLq42nY",
+      "peak_rank": 1,
+      "days_on_chart": 45,
+      "streams": 58526
+    },
+    {
+      "rank": 7,
+      "prev_rank": 6,
+      "change": {
+        "status": "down",
+        "delta": -1
       },
       "title": "Seven",
       "artists": [
@@ -109,12 +126,12 @@
       "track_id": "2HRgqmZQC0MC7GeNuDIXHN",
       "track_url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
       "peak_rank": 1,
-      "days_on_chart": 1252,
-      "streams": 60600
+      "days_on_chart": 1253,
+      "streams": 57167
     },
     {
-      "rank": 7,
-      "prev_rank": 6,
+      "rank": 8,
+      "prev_rank": 7,
       "change": {
         "status": "down",
         "delta": -1
@@ -126,32 +143,15 @@
       "track_id": "7tI8dRuH2Yc6RuoTjxo4dU",
       "track_url": "https://open.spotify.com/track/7tI8dRuH2Yc6RuoTjxo4dU",
       "peak_rank": 1,
-      "days_on_chart": 881,
-      "streams": 60599
-    },
-    {
-      "rank": 8,
-      "prev_rank": 7,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "With",
-      "artists": [
-        "RESCENE"
-      ],
-      "track_id": "6GNvsmhrkdPp5skYLq42nY",
-      "track_url": "https://open.spotify.com/track/6GNvsmhrkdPp5skYLq42nY",
-      "peak_rank": 1,
-      "days_on_chart": 44,
-      "streams": 57813
+      "days_on_chart": 882,
+      "streams": 56842
     },
     {
       "rank": 9,
-      "prev_rank": 8,
+      "prev_rank": 9,
       "change": {
-        "status": "down",
-        "delta": -1
+        "status": "same",
+        "delta": 0
       },
       "title": "REDRED",
       "artists": [
@@ -160,15 +160,15 @@
       "track_id": "2fCwv2ppU5nTRTckomIGsd",
       "track_url": "https://open.spotify.com/track/2fCwv2ppU5nTRTckomIGsd",
       "peak_rank": 1,
-      "days_on_chart": 241,
-      "streams": 54660
+      "days_on_chart": 242,
+      "streams": 56484
     },
     {
       "rank": 10,
-      "prev_rank": 9,
+      "prev_rank": 10,
       "change": {
-        "status": "down",
-        "delta": -1
+        "status": "same",
+        "delta": 0
       },
       "title": "LOVE ATTACK",
       "artists": [
@@ -177,8 +177,8 @@
       "track_id": "6uosenLUNFZtOIih5T0qfV",
       "track_url": "https://open.spotify.com/track/6uosenLUNFZtOIih5T0qfV",
       "peak_rank": 1,
-      "days_on_chart": 210,
-      "streams": 48608
+      "days_on_chart": 211,
+      "streams": 48778
     },
     {
       "rank": 11,
@@ -194,32 +194,15 @@
       "track_id": "3TQHPUEVdvdq8ejwEcHUlL",
       "track_url": "https://open.spotify.com/track/3TQHPUEVdvdq8ejwEcHUlL",
       "peak_rank": 9,
-      "days_on_chart": 1127,
-      "streams": 45827
+      "days_on_chart": 1128,
+      "streams": 44830
     },
     {
       "rank": 12,
-      "prev_rank": 18,
-      "change": {
-        "status": "up",
-        "delta": 6
-      },
-      "title": "Forever Has Always Been",
-      "artists": [
-        "Redoor"
-      ],
-      "track_id": "3tbHqU6PKS2bIGWx9cn082",
-      "track_url": "https://open.spotify.com/track/3tbHqU6PKS2bIGWx9cn082",
-      "peak_rank": 5,
-      "days_on_chart": 578,
-      "streams": 43687
-    },
-    {
-      "rank": 13,
       "prev_rank": 13,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "up",
+        "delta": 1
       },
       "title": "Inside Out",
       "artists": [
@@ -228,32 +211,15 @@
       "track_id": "6t45ZC1w8QADl5HpeyJ3Rr",
       "track_url": "https://open.spotify.com/track/6t45ZC1w8QADl5HpeyJ3Rr",
       "peak_rank": 4,
-      "days_on_chart": 44,
-      "streams": 43678
+      "days_on_chart": 45,
+      "streams": 44752
     },
     {
-      "rank": 14,
-      "prev_rank": 14,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "When I stop thinking",
-      "artists": [
-        "Choi Yu Ree"
-      ],
-      "track_id": "2lC9w6JGMzBkiQrx8Wy6uM",
-      "track_url": "https://open.spotify.com/track/2lC9w6JGMzBkiQrx8Wy6uM",
-      "peak_rank": 12,
-      "days_on_chart": 163,
-      "streams": 42147
-    },
-    {
-      "rank": 15,
-      "prev_rank": 22,
+      "rank": 13,
+      "prev_rank": 15,
       "change": {
         "status": "up",
-        "delta": 7
+        "delta": 2
       },
       "title": "KISS N TELL",
       "artists": [
@@ -261,33 +227,33 @@
       ],
       "track_id": "3Fse9qXqMNey4TL5mLy8IF",
       "track_url": "https://open.spotify.com/track/3Fse9qXqMNey4TL5mLy8IF",
-      "peak_rank": 15,
-      "days_on_chart": 70,
-      "streams": 41983
+      "peak_rank": 13,
+      "days_on_chart": 71,
+      "streams": 43911
     },
     {
-      "rank": 16,
+      "rank": 14,
       "prev_rank": 12,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -2
       },
-      "title": "RUDE!",
+      "title": "Forever Has Always Been",
       "artists": [
-        "Hearts2Hearts"
+        "Redoor"
       ],
-      "track_id": "0WA27lZzPKFJKAbiDRmQDc",
-      "track_url": "https://open.spotify.com/track/0WA27lZzPKFJKAbiDRmQDc",
-      "peak_rank": 1,
-      "days_on_chart": 300,
-      "streams": 40871
+      "track_id": "3tbHqU6PKS2bIGWx9cn082",
+      "track_url": "https://open.spotify.com/track/3tbHqU6PKS2bIGWx9cn082",
+      "peak_rank": 5,
+      "days_on_chart": 579,
+      "streams": 43273
     },
     {
-      "rank": 17,
-      "prev_rank": 15,
+      "rank": 15,
+      "prev_rank": 17,
       "change": {
-        "status": "down",
-        "delta": -2
+        "status": "up",
+        "delta": 2
       },
       "title": "It's Me",
       "artists": [
@@ -296,12 +262,63 @@
       "track_id": "1D5L58KLBbceOynTP4DQnY",
       "track_url": "https://open.spotify.com/track/1D5L58KLBbceOynTP4DQnY",
       "peak_rank": 2,
-      "days_on_chart": 231,
-      "streams": 40669
+      "days_on_chart": 232,
+      "streams": 41553
+    },
+    {
+      "rank": 16,
+      "prev_rank": 14,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "When I stop thinking",
+      "artists": [
+        "Choi Yu Ree"
+      ],
+      "track_id": "2lC9w6JGMzBkiQrx8Wy6uM",
+      "track_url": "https://open.spotify.com/track/2lC9w6JGMzBkiQrx8Wy6uM",
+      "peak_rank": 12,
+      "days_on_chart": 164,
+      "streams": 41500
+    },
+    {
+      "rank": 17,
+      "prev_rank": 16,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "RUDE!",
+      "artists": [
+        "Hearts2Hearts"
+      ],
+      "track_id": "0WA27lZzPKFJKAbiDRmQDc",
+      "track_url": "https://open.spotify.com/track/0WA27lZzPKFJKAbiDRmQDc",
+      "peak_rank": 1,
+      "days_on_chart": 301,
+      "streams": 40893
     },
     {
       "rank": 18,
-      "prev_rank": 17,
+      "prev_rank": 22,
+      "change": {
+        "status": "up",
+        "delta": 4
+      },
+      "title": "Heavy Serenade",
+      "artists": [
+        "NMIXX"
+      ],
+      "track_id": "1Sjs93mMgi9bX06FFU9Mcv",
+      "track_url": "https://open.spotify.com/track/1Sjs93mMgi9bX06FFU9Mcv",
+      "peak_rank": 3,
+      "days_on_chart": 221,
+      "streams": 39335
+    },
+    {
+      "rank": 19,
+      "prev_rank": 18,
       "change": {
         "status": "down",
         "delta": -1
@@ -313,25 +330,8 @@
       "track_id": "55UDXtbNJBAdTdUdbRu8T3",
       "track_url": "https://open.spotify.com/track/55UDXtbNJBAdTdUdbRu8T3",
       "peak_rank": 7,
-      "days_on_chart": 170,
-      "streams": 39337
-    },
-    {
-      "rank": 19,
-      "prev_rank": 25,
-      "change": {
-        "status": "up",
-        "delta": 6
-      },
-      "title": "Looks Can Kill",
-      "artists": [
-        "IVE"
-      ],
-      "track_id": "6DCc1MCY8fjkDPR9pMtJaN",
-      "track_url": "https://open.spotify.com/track/6DCc1MCY8fjkDPR9pMtJaN",
-      "peak_rank": 3,
-      "days_on_chart": 59,
-      "streams": 38608
+      "days_on_chart": 171,
+      "streams": 39119
     },
     {
       "rank": 20,
@@ -340,22 +340,22 @@
         "status": "down",
         "delta": -1
       },
-      "title": "Landing in Love",
+      "title": "Looks Can Kill",
       "artists": [
-        "HANRORO"
+        "IVE"
       ],
-      "track_id": "3WvM2dIR9iIxMGNMP7WsNw",
-      "track_url": "https://open.spotify.com/track/3WvM2dIR9iIxMGNMP7WsNw",
-      "peak_rank": 1,
-      "days_on_chart": 520,
-      "streams": 38068
+      "track_id": "6DCc1MCY8fjkDPR9pMtJaN",
+      "track_url": "https://open.spotify.com/track/6DCc1MCY8fjkDPR9pMtJaN",
+      "peak_rank": 3,
+      "days_on_chart": 60,
+      "streams": 38825
     },
     {
       "rank": 21,
-      "prev_rank": 20,
+      "prev_rank": 21,
       "change": {
-        "status": "down",
-        "delta": -1
+        "status": "same",
+        "delta": 0
       },
       "title": "GiiiRIP",
       "artists": [
@@ -364,32 +364,117 @@
       "track_id": "4i115Ijs5MbfNBYpNsM0Sq",
       "track_url": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq",
       "peak_rank": 6,
-      "days_on_chart": 27,
-      "streams": 37969
+      "days_on_chart": 28,
+      "streams": 37879
     },
     {
       "rank": 22,
-      "prev_rank": 27,
+      "prev_rank": 26,
       "change": {
         "status": "up",
-        "delta": 5
+        "delta": 4
       },
-      "title": "Heavy Serenade",
+      "title": "All I Want for Christmas Is You",
       "artists": [
-        "NMIXX"
+        "Mariah Carey"
       ],
-      "track_id": "1Sjs93mMgi9bX06FFU9Mcv",
-      "track_url": "https://open.spotify.com/track/1Sjs93mMgi9bX06FFU9Mcv",
-      "peak_rank": 3,
-      "days_on_chart": 220,
-      "streams": 37681
+      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
+      "track_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+      "peak_rank": 1,
+      "days_on_chart": 334,
+      "streams": 37654
     },
     {
       "rank": 23,
-      "prev_rank": 16,
+      "prev_rank": 24,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "0+0",
+      "artists": [
+        "HANRORO"
+      ],
+      "track_id": "3sOAwRg5esaxDcWnUigWPv",
+      "track_url": "https://open.spotify.com/track/3sOAwRg5esaxDcWnUigWPv",
+      "peak_rank": 1,
+      "days_on_chart": 456,
+      "streams": 37323
+    },
+    {
+      "rank": 24,
+      "prev_rank": 20,
       "change": {
         "status": "down",
-        "delta": -7
+        "delta": -4
+      },
+      "title": "Landing in Love",
+      "artists": [
+        "HANRORO"
+      ],
+      "track_id": "3WvM2dIR9iIxMGNMP7WsNw",
+      "track_url": "https://open.spotify.com/track/3WvM2dIR9iIxMGNMP7WsNw",
+      "peak_rank": 1,
+      "days_on_chart": 521,
+      "streams": 37301
+    },
+    {
+      "rank": 25,
+      "prev_rank": 25,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "Deja Vu",
+      "artists": [
+        "RESCENE"
+      ],
+      "track_id": "1pBUzZE9PoKLoPxo6QxsG6",
+      "track_url": "https://open.spotify.com/track/1pBUzZE9PoKLoPxo6QxsG6",
+      "peak_rank": 4,
+      "days_on_chart": 200,
+      "streams": 35636
+    },
+    {
+      "rank": 26,
+      "prev_rank": 35,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "Ling Ling",
+      "artists": [
+        "The Black Skirts"
+      ],
+      "track_id": "5BGxDtIEw8zxoP29Fid69a",
+      "track_url": "https://open.spotify.com/track/5BGxDtIEw8zxoP29Fid69a",
+      "peak_rank": 21,
+      "days_on_chart": 407,
+      "streams": 35565
+    },
+    {
+      "rank": 27,
+      "prev_rank": 27,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "LEMONADE",
+      "artists": [
+        "aespa"
+      ],
+      "track_id": "6vjt2smGK75oc9r2OGFfgp",
+      "track_url": "https://open.spotify.com/track/6vjt2smGK75oc9r2OGFfgp",
+      "peak_rank": 2,
+      "days_on_chart": 203,
+      "streams": 34906
+    },
+    {
+      "rank": 28,
+      "prev_rank": 23,
+      "change": {
+        "status": "down",
+        "delta": -5
       },
       "title": "NO FUCKERY (Feat. YANGHONGWON, ARAHEUN)",
       "artists": [
@@ -401,83 +486,15 @@
       "track_id": "3kMSoC54YsDrFnGq9DyUPW",
       "track_url": "https://open.spotify.com/track/3kMSoC54YsDrFnGq9DyUPW",
       "peak_rank": 5,
-      "days_on_chart": 7,
-      "streams": 37622
+      "days_on_chart": 8,
+      "streams": 34861
     },
     {
-      "rank": 24,
-      "prev_rank": 21,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "0+0",
-      "artists": [
-        "HANRORO"
-      ],
-      "track_id": "3sOAwRg5esaxDcWnUigWPv",
-      "track_url": "https://open.spotify.com/track/3sOAwRg5esaxDcWnUigWPv",
-      "peak_rank": 1,
-      "days_on_chart": 455,
-      "streams": 36630
-    },
-    {
-      "rank": 25,
-      "prev_rank": 26,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Deja Vu",
-      "artists": [
-        "RESCENE"
-      ],
-      "track_id": "1pBUzZE9PoKLoPxo6QxsG6",
-      "track_url": "https://open.spotify.com/track/1pBUzZE9PoKLoPxo6QxsG6",
-      "peak_rank": 4,
-      "days_on_chart": 199,
-      "streams": 35999
-    },
-    {
-      "rank": 26,
-      "prev_rank": 24,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "All I Want for Christmas Is You",
-      "artists": [
-        "Mariah Carey"
-      ],
-      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
-      "track_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-      "peak_rank": 1,
-      "days_on_chart": 333,
-      "streams": 35688
-    },
-    {
-      "rank": 27,
-      "prev_rank": 23,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "LEMONADE",
-      "artists": [
-        "aespa"
-      ],
-      "track_id": "6vjt2smGK75oc9r2OGFfgp",
-      "track_url": "https://open.spotify.com/track/6vjt2smGK75oc9r2OGFfgp",
-      "peak_rank": 2,
-      "days_on_chart": 202,
-      "streams": 35176
-    },
-    {
-      "rank": 28,
+      "rank": 29,
       "prev_rank": 28,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "down",
+        "delta": -1
       },
       "title": "Let Me Love My Youth",
       "artists": [
@@ -486,15 +503,15 @@
       "track_id": "4qdBPJta3BVPXCS0wJZ6yO",
       "track_url": "https://open.spotify.com/track/4qdBPJta3BVPXCS0wJZ6yO",
       "peak_rank": 6,
-      "days_on_chart": 523,
-      "streams": 34226
+      "days_on_chart": 524,
+      "streams": 33191
     },
     {
-      "rank": 29,
-      "prev_rank": 37,
+      "rank": 30,
+      "prev_rank": 29,
       "change": {
-        "status": "up",
-        "delta": 8
+        "status": "down",
+        "delta": -1
       },
       "title": "When it snows(Feat.Heize)",
       "artists": [
@@ -504,15 +521,15 @@
       "track_id": "2vA5M8uXee4amGQajyUMFR",
       "track_url": "https://open.spotify.com/track/2vA5M8uXee4amGQajyUMFR",
       "peak_rank": 29,
-      "days_on_chart": 208,
-      "streams": 33268
+      "days_on_chart": 209,
+      "streams": 33106
     },
     {
-      "rank": 30,
-      "prev_rank": 32,
+      "rank": 31,
+      "prev_rank": 30,
       "change": {
-        "status": "up",
-        "delta": 2
+        "status": "down",
+        "delta": -1
       },
       "title": "Drowning",
       "artists": [
@@ -521,12 +538,29 @@
       "track_id": "4xeugB5MqWh0jwvXZPxahq",
       "track_url": "https://open.spotify.com/track/4xeugB5MqWh0jwvXZPxahq",
       "peak_rank": 7,
-      "days_on_chart": 806,
-      "streams": 32928
+      "days_on_chart": 807,
+      "streams": 32745
     },
     {
-      "rank": 31,
-      "prev_rank": 29,
+      "rank": 32,
+      "prev_rank": 32,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "I’m gonna TOESA",
+      "artists": [
+        "SOYEON"
+      ],
+      "track_id": "6BAnU4WVN9ArEfSi01JwhQ",
+      "track_url": "https://open.spotify.com/track/6BAnU4WVN9ArEfSi01JwhQ",
+      "peak_rank": 2,
+      "days_on_chart": 100,
+      "streams": 32220
+    },
+    {
+      "rank": 33,
+      "prev_rank": 31,
       "change": {
         "status": "down",
         "delta": -2
@@ -538,83 +572,15 @@
       "track_id": "3s761CQaziQ0GEN1yUkIsG",
       "track_url": "https://open.spotify.com/track/3s761CQaziQ0GEN1yUkIsG",
       "peak_rank": 19,
-      "days_on_chart": 912,
-      "streams": 32302
-    },
-    {
-      "rank": 32,
-      "prev_rank": 31,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "I’m gonna TOESA",
-      "artists": [
-        "SOYEON"
-      ],
-      "track_id": "6BAnU4WVN9ArEfSi01JwhQ",
-      "track_url": "https://open.spotify.com/track/6BAnU4WVN9ArEfSi01JwhQ",
-      "peak_rank": 2,
-      "days_on_chart": 99,
-      "streams": 32229
-    },
-    {
-      "rank": 33,
-      "prev_rank": 30,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Pretty Girl",
-      "artists": [
-        "RESCENE"
-      ],
-      "track_id": "26GehcyfHwgzfS0ok9yDYk",
-      "track_url": "https://open.spotify.com/track/26GehcyfHwgzfS0ok9yDYk",
-      "peak_rank": 3,
-      "days_on_chart": 162,
-      "streams": 31324
+      "days_on_chart": 913,
+      "streams": 32206
     },
     {
       "rank": 34,
-      "prev_rank": 33,
+      "prev_rank": 36,
       "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "A Letter For You",
-      "artists": [
-        "Kim Na Young"
-      ],
-      "track_id": "4vfO4uu5VObHhGSrdV6TC5",
-      "track_url": "https://open.spotify.com/track/4vfO4uu5VObHhGSrdV6TC5",
-      "peak_rank": 26,
-      "days_on_chart": 221,
-      "streams": 31244
-    },
-    {
-      "rank": 35,
-      "prev_rank": 34,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Ling Ling",
-      "artists": [
-        "The Black Skirts"
-      ],
-      "track_id": "5BGxDtIEw8zxoP29Fid69a",
-      "track_url": "https://open.spotify.com/track/5BGxDtIEw8zxoP29Fid69a",
-      "peak_rank": 21,
-      "days_on_chart": 406,
-      "streams": 31229
-    },
-    {
-      "rank": 36,
-      "prev_rank": 35,
-      "change": {
-        "status": "down",
-        "delta": -1
+        "status": "up",
+        "delta": 2
       },
       "title": "Snowman",
       "artists": [
@@ -623,15 +589,32 @@
       "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
       "track_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
       "peak_rank": 3,
-      "days_on_chart": 377,
-      "streams": 30822
+      "days_on_chart": 378,
+      "streams": 31485
     },
     {
-      "rank": 37,
-      "prev_rank": 39,
+      "rank": 35,
+      "prev_rank": 33,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "Pretty Girl",
+      "artists": [
+        "RESCENE"
+      ],
+      "track_id": "26GehcyfHwgzfS0ok9yDYk",
+      "track_url": "https://open.spotify.com/track/26GehcyfHwgzfS0ok9yDYk",
+      "peak_rank": 3,
+      "days_on_chart": 163,
+      "streams": 31473
+    },
+    {
+      "rank": 36,
+      "prev_rank": 37,
       "change": {
         "status": "up",
-        "delta": 2
+        "delta": 1
       },
       "title": "Santa Tell Me",
       "artists": [
@@ -640,15 +623,15 @@
       "track_id": "0lizgQ7Qw35od7CYaoMBZb",
       "track_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
       "peak_rank": 2,
-      "days_on_chart": 302,
-      "streams": 30367
+      "days_on_chart": 303,
+      "streams": 31391
     },
     {
-      "rank": 38,
-      "prev_rank": 45,
+      "rank": 37,
+      "prev_rank": 38,
       "change": {
         "status": "up",
-        "delta": 7
+        "delta": 1
       },
       "title": "seesaw (Feat. IU)",
       "artists": [
@@ -658,32 +641,32 @@
       "track_id": "3lTdjfpGVeYLeHfrczXw1a",
       "track_url": "https://open.spotify.com/track/3lTdjfpGVeYLeHfrczXw1a",
       "peak_rank": 10,
-      "days_on_chart": 57,
-      "streams": 30343
+      "days_on_chart": 58,
+      "streams": 30925
+    },
+    {
+      "rank": 38,
+      "prev_rank": 34,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "A Letter For You",
+      "artists": [
+        "Kim Na Young"
+      ],
+      "track_id": "4vfO4uu5VObHhGSrdV6TC5",
+      "track_url": "https://open.spotify.com/track/4vfO4uu5VObHhGSrdV6TC5",
+      "peak_rank": 26,
+      "days_on_chart": 222,
+      "streams": 30752
     },
     {
       "rank": 39,
-      "prev_rank": 44,
+      "prev_rank": 40,
       "change": {
         "status": "up",
-        "delta": 5
-      },
-      "title": "for lovers who hesitate",
-      "artists": [
-        "JANNABI"
-      ],
-      "track_id": "5BqwC9kOBbqYkzdOKeXFFk",
-      "track_url": "https://open.spotify.com/track/5BqwC9kOBbqYkzdOKeXFFk",
-      "peak_rank": 21,
-      "days_on_chart": 1941,
-      "streams": 29623
-    },
-    {
-      "rank": 40,
-      "prev_rank": 38,
-      "change": {
-        "status": "down",
-        "delta": -2
+        "delta": 1
       },
       "title": "404 (New Era)",
       "artists": [
@@ -692,15 +675,32 @@
       "track_id": "24rDDbSlFY9OHrlJb48CRh",
       "track_url": "https://open.spotify.com/track/24rDDbSlFY9OHrlJb48CRh",
       "peak_rank": 1,
-      "days_on_chart": 325,
-      "streams": 29532
+      "days_on_chart": 326,
+      "streams": 30148
+    },
+    {
+      "rank": 40,
+      "prev_rank": 44,
+      "change": {
+        "status": "up",
+        "delta": 4
+      },
+      "title": "Suddenly",
+      "artists": [
+        "I.O.I"
+      ],
+      "track_id": "7u0yW2XPSJozIGdUSRET19",
+      "track_url": "https://open.spotify.com/track/7u0yW2XPSJozIGdUSRET19",
+      "peak_rank": 4,
+      "days_on_chart": 212,
+      "streams": 29629
     },
     {
       "rank": 41,
-      "prev_rank": 47,
+      "prev_rank": 41,
       "change": {
-        "status": "up",
-        "delta": 6
+        "status": "same",
+        "delta": 0
       },
       "title": "We Are",
       "artists": [
@@ -711,32 +711,15 @@
       "track_id": "2SMq0lOqCTHayWa9juoI0d",
       "track_url": "https://open.spotify.com/track/2SMq0lOqCTHayWa9juoI0d",
       "peak_rank": 15,
-      "days_on_chart": 729,
-      "streams": 29153
+      "days_on_chart": 730,
+      "streams": 29263
     },
     {
       "rank": 42,
-      "prev_rank": 36,
+      "prev_rank": 43,
       "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "Every moment of you",
-      "artists": [
-        "Sung Si Kyung"
-      ],
-      "track_id": "6piGysTzX1hCj2l0mygEl9",
-      "track_url": "https://open.spotify.com/track/6piGysTzX1hCj2l0mygEl9",
-      "peak_rank": 32,
-      "days_on_chart": 404,
-      "streams": 29043
-    },
-    {
-      "rank": 43,
-      "prev_rank": 40,
-      "change": {
-        "status": "down",
-        "delta": -3
+        "status": "up",
+        "delta": 1
       },
       "title": "How can I love the heartbreak, you're the one I love",
       "artists": [
@@ -745,32 +728,15 @@
       "track_id": "0hqj5JBnFt1BHEz2UCFwrl",
       "track_url": "https://open.spotify.com/track/0hqj5JBnFt1BHEz2UCFwrl",
       "peak_rank": 18,
-      "days_on_chart": 1195,
-      "streams": 28976
+      "days_on_chart": 1196,
+      "streams": 29031
     },
     {
-      "rank": 44,
-      "prev_rank": 46,
+      "rank": 43,
+      "prev_rank": 45,
       "change": {
         "status": "up",
         "delta": 2
-      },
-      "title": "Suddenly",
-      "artists": [
-        "I.O.I"
-      ],
-      "track_id": "7u0yW2XPSJozIGdUSRET19",
-      "track_url": "https://open.spotify.com/track/7u0yW2XPSJozIGdUSRET19",
-      "peak_rank": 4,
-      "days_on_chart": 211,
-      "streams": 28809
-    },
-    {
-      "rank": 45,
-      "prev_rank": 42,
-      "change": {
-        "status": "down",
-        "delta": -3
       },
       "title": "yours",
       "artists": [
@@ -779,34 +745,32 @@
       "track_id": "7JQH2lBMZ10ztDnpoeq6Ki",
       "track_url": "https://open.spotify.com/track/7JQH2lBMZ10ztDnpoeq6Ki",
       "peak_rank": 6,
-      "days_on_chart": 1511,
-      "streams": 28267
+      "days_on_chart": 1512,
+      "streams": 28910
     },
     {
-      "rank": 46,
-      "prev_rank": 43,
+      "rank": 44,
+      "prev_rank": 39,
       "change": {
         "status": "down",
-        "delta": -3
+        "delta": -5
       },
-      "title": "OK OK OK (Feat. ZICO)",
+      "title": "for lovers who hesitate",
       "artists": [
-        "Sik-K",
-        "Lil Moshpit",
-        "ZICO"
+        "JANNABI"
       ],
-      "track_id": "2fs8LHfmOg1hwkIMiU3Epw",
-      "track_url": "https://open.spotify.com/track/2fs8LHfmOg1hwkIMiU3Epw",
-      "peak_rank": 17,
-      "days_on_chart": 7,
-      "streams": 28007
+      "track_id": "5BqwC9kOBbqYkzdOKeXFFk",
+      "track_url": "https://open.spotify.com/track/5BqwC9kOBbqYkzdOKeXFFk",
+      "peak_rank": 21,
+      "days_on_chart": 1942,
+      "streams": 28640
     },
     {
-      "rank": 47,
-      "prev_rank": 41,
+      "rank": 45,
+      "prev_rank": 47,
       "change": {
-        "status": "down",
-        "delta": -6
+        "status": "up",
+        "delta": 2
       },
       "title": "Catch Catch",
       "artists": [
@@ -815,12 +779,29 @@
       "track_id": "2O9bMJticxbQ8FH3NiQ7Xh",
       "track_url": "https://open.spotify.com/track/2O9bMJticxbQ8FH3NiQ7Xh",
       "peak_rank": 10,
-      "days_on_chart": 275,
-      "streams": 27578
+      "days_on_chart": 276,
+      "streams": 27957
     },
     {
-      "rank": 48,
-      "prev_rank": 49,
+      "rank": 46,
+      "prev_rank": 42,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "Every moment of you",
+      "artists": [
+        "Sung Si Kyung"
+      ],
+      "track_id": "6piGysTzX1hCj2l0mygEl9",
+      "track_url": "https://open.spotify.com/track/6piGysTzX1hCj2l0mygEl9",
+      "peak_rank": 32,
+      "days_on_chart": 405,
+      "streams": 27759
+    },
+    {
+      "rank": 47,
+      "prev_rank": 48,
       "change": {
         "status": "up",
         "delta": 1
@@ -832,12 +813,48 @@
       "track_id": "7IxaMPg9lL86fszI8oHZgr",
       "track_url": "https://open.spotify.com/track/7IxaMPg9lL86fszI8oHZgr",
       "peak_rank": 12,
-      "days_on_chart": 31,
-      "streams": 27380
+      "days_on_chart": 32,
+      "streams": 27320
+    },
+    {
+      "rank": 48,
+      "prev_rank": 46,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "OK OK OK (Feat. ZICO)",
+      "artists": [
+        "Sik-K",
+        "Lil Moshpit",
+        "ZICO"
+      ],
+      "track_id": "2fs8LHfmOg1hwkIMiU3Epw",
+      "track_url": "https://open.spotify.com/track/2fs8LHfmOg1hwkIMiU3Epw",
+      "peak_rank": 17,
+      "days_on_chart": 8,
+      "streams": 26918
     },
     {
       "rank": 49,
-      "prev_rank": 48,
+      "prev_rank": 52,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "Last Christmas",
+      "artists": [
+        "Wham!"
+      ],
+      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
+      "track_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+      "peak_rank": 3,
+      "days_on_chart": 255,
+      "streams": 26481
+    },
+    {
+      "rank": 50,
+      "prev_rank": 49,
       "change": {
         "status": "down",
         "delta": -1
@@ -849,15 +866,15 @@
       "track_id": "4p4yxplNCSmt9xfaAMpcd5",
       "track_url": "https://open.spotify.com/track/4p4yxplNCSmt9xfaAMpcd5",
       "peak_rank": 19,
-      "days_on_chart": 1329,
-      "streams": 25339
+      "days_on_chart": 1330,
+      "streams": 25725
     },
     {
-      "rank": 50,
+      "rank": 51,
       "prev_rank": 50,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "down",
+        "delta": -1
       },
       "title": "Sunflower - Spider-Man: Into the Spider-Verse",
       "artists": [
@@ -867,25 +884,8 @@
       "track_id": "0RiRZpuVRbi7oqRdSMwhQY",
       "track_url": "https://open.spotify.com/track/0RiRZpuVRbi7oqRdSMwhQY",
       "peak_rank": 3,
-      "days_on_chart": 1856,
-      "streams": 25118
-    },
-    {
-      "rank": 51,
-      "prev_rank": 55,
-      "change": {
-        "status": "up",
-        "delta": 4
-      },
-      "title": "Pop Off Pop Off",
-      "artists": [
-        "KiiiKiii"
-      ],
-      "track_id": "0USn5f2VZGbHjHkbjcijzU",
-      "track_url": "https://open.spotify.com/track/0USn5f2VZGbHjHkbjcijzU",
-      "peak_rank": 1,
-      "days_on_chart": 129,
-      "streams": 24584
+      "days_on_chart": 1857,
+      "streams": 25363
     },
     {
       "rank": 52,
@@ -894,39 +894,22 @@
         "status": "down",
         "delta": -1
       },
-      "title": "Last Christmas",
+      "title": "Pop Off Pop Off",
       "artists": [
-        "Wham!"
+        "KiiiKiii"
       ],
-      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
-      "track_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-      "peak_rank": 3,
-      "days_on_chart": 254,
-      "streams": 24573
+      "track_id": "0USn5f2VZGbHjHkbjcijzU",
+      "track_url": "https://open.spotify.com/track/0USn5f2VZGbHjHkbjcijzU",
+      "peak_rank": 1,
+      "days_on_chart": 130,
+      "streams": 25140
     },
     {
       "rank": 53,
-      "prev_rank": 56,
+      "prev_rank": 54,
       "change": {
         "status": "up",
-        "delta": 3
-      },
-      "title": "Sakuranbo",
-      "artists": [
-        "YENA"
-      ],
-      "track_id": "3P0SMqfpyzi9Qbeyq7Dc5R",
-      "track_url": "https://open.spotify.com/track/3P0SMqfpyzi9Qbeyq7Dc5R",
-      "peak_rank": 38,
-      "days_on_chart": 29,
-      "streams": 23077
-    },
-    {
-      "rank": 54,
-      "prev_rank": 122,
-      "change": {
-        "status": "up",
-        "delta": 68
+        "delta": 1
       },
       "title": "The time of walking on remembrance",
       "artists": [
@@ -935,15 +918,32 @@
       "track_id": "0LSmb1eo894EJ7eIWPaAgQ",
       "track_url": "https://open.spotify.com/track/0LSmb1eo894EJ7eIWPaAgQ",
       "peak_rank": 38,
-      "days_on_chart": 183,
-      "streams": 22936
+      "days_on_chart": 184,
+      "streams": 23616
     },
     {
-      "rank": 55,
-      "prev_rank": 54,
+      "rank": 54,
+      "prev_rank": 53,
       "change": {
         "status": "down",
         "delta": -1
+      },
+      "title": "Sakuranbo",
+      "artists": [
+        "YENA"
+      ],
+      "track_id": "3P0SMqfpyzi9Qbeyq7Dc5R",
+      "track_url": "https://open.spotify.com/track/3P0SMqfpyzi9Qbeyq7Dc5R",
+      "peak_rank": 38,
+      "days_on_chart": 30,
+      "streams": 22797
+    },
+    {
+      "rank": 55,
+      "prev_rank": 55,
+      "change": {
+        "status": "same",
+        "delta": 0
       },
       "title": "One-sided love",
       "artists": [
@@ -953,32 +953,49 @@
       "track_id": "4GvlnnM60E0IOpjgAbXFzg",
       "track_url": "https://open.spotify.com/track/4GvlnnM60E0IOpjgAbXFzg",
       "peak_rank": 54,
-      "days_on_chart": 38,
-      "streams": 22830
+      "days_on_chart": 39,
+      "streams": 22629
     },
     {
       "rank": 56,
-      "prev_rank": 58,
+      "prev_rank": 59,
       "change": {
         "status": "up",
-        "delta": 2
+        "delta": 3
       },
-      "title": "Nostalgia",
+      "title": "The Snowman",
       "artists": [
-        "BIG Naughty"
+        "Jung Seung Hwan"
       ],
-      "track_id": "776vLcNy6mHNmPisdejR0I",
-      "track_url": "https://open.spotify.com/track/776vLcNy6mHNmPisdejR0I",
-      "peak_rank": 1,
-      "days_on_chart": 108,
-      "streams": 21980
+      "track_id": "6HgeeiHqVpxxFCB0bjBRT6",
+      "track_url": "https://open.spotify.com/track/6HgeeiHqVpxxFCB0bjBRT6",
+      "peak_rank": 21,
+      "days_on_chart": 363,
+      "streams": 22519
     },
     {
       "rank": 57,
+      "prev_rank": 58,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "Love Love Love",
+      "artists": [
+        "Epik High"
+      ],
+      "track_id": "7hlEhmg5h9XuFtaGfgvqjF",
+      "track_url": "https://open.spotify.com/track/7hlEhmg5h9XuFtaGfgvqjF",
+      "peak_rank": 5,
+      "days_on_chart": 401,
+      "streams": 22419
+    },
+    {
+      "rank": 58,
       "prev_rank": 57,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "down",
+        "delta": -1
       },
       "title": "On the street (Feat. ASH ISLAND)",
       "artists": [
@@ -988,49 +1005,49 @@
       "track_id": "7Mmv4tVcaAAM0M9bn6h6zY",
       "track_url": "https://open.spotify.com/track/7Mmv4tVcaAAM0M9bn6h6zY",
       "peak_rank": 49,
-      "days_on_chart": 151,
-      "streams": 21917
-    },
-    {
-      "rank": 58,
-      "prev_rank": 63,
-      "change": {
-        "status": "up",
-        "delta": 5
-      },
-      "title": "Love Love Love",
-      "artists": [
-        "Epik High"
-      ],
-      "track_id": "7hlEhmg5h9XuFtaGfgvqjF",
-      "track_url": "https://open.spotify.com/track/7hlEhmg5h9XuFtaGfgvqjF",
-      "peak_rank": 5,
-      "days_on_chart": 400,
-      "streams": 21807
+      "days_on_chart": 152,
+      "streams": 22281
     },
     {
       "rank": 59,
-      "prev_rank": 60,
+      "prev_rank": 56,
       "change": {
-        "status": "up",
-        "delta": 1
+        "status": "down",
+        "delta": -3
       },
-      "title": "The Snowman",
+      "title": "Nostalgia",
       "artists": [
-        "Jung Seung Hwan"
+        "BIG Naughty"
       ],
-      "track_id": "6HgeeiHqVpxxFCB0bjBRT6",
-      "track_url": "https://open.spotify.com/track/6HgeeiHqVpxxFCB0bjBRT6",
-      "peak_rank": 21,
-      "days_on_chart": 362,
-      "streams": 21695
+      "track_id": "776vLcNy6mHNmPisdejR0I",
+      "track_url": "https://open.spotify.com/track/776vLcNy6mHNmPisdejR0I",
+      "peak_rank": 1,
+      "days_on_chart": 109,
+      "streams": 22091
     },
     {
       "rank": 60,
-      "prev_rank": 82,
+      "prev_rank": 166,
       "change": {
         "status": "up",
-        "delta": 22
+        "delta": 106
+      },
+      "title": "The End Of The World",
+      "artists": [
+        "SIENNA SPIRO"
+      ],
+      "track_id": "5TD9DWILo3k2FG7GmxyXML",
+      "track_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+      "peak_rank": 60,
+      "days_on_chart": 2,
+      "streams": 21947
+    },
+    {
+      "rank": 61,
+      "prev_rank": 60,
+      "change": {
+        "status": "down",
+        "delta": -1
       },
       "title": "벌써 일년",
       "artists": [
@@ -1039,32 +1056,15 @@
       "track_id": "373fb3tsAbcShtD2RZ8edv",
       "track_url": "https://open.spotify.com/track/373fb3tsAbcShtD2RZ8edv",
       "peak_rank": 34,
-      "days_on_chart": 637,
-      "streams": 21581
-    },
-    {
-      "rank": 61,
-      "prev_rank": 75,
-      "change": {
-        "status": "up",
-        "delta": 14
-      },
-      "title": "Standing Next to You",
-      "artists": [
-        "Jung Kook"
-      ],
-      "track_id": "2KslE17cAJNHTsI2MI0jb2",
-      "track_url": "https://open.spotify.com/track/2KslE17cAJNHTsI2MI0jb2",
-      "peak_rank": 3,
-      "days_on_chart": 1097,
-      "streams": 21125
+      "days_on_chart": 638,
+      "streams": 21262
     },
     {
       "rank": 62,
-      "prev_rank": 53,
+      "prev_rank": 62,
       "change": {
-        "status": "down",
-        "delta": -9
+        "status": "same",
+        "delta": 0
       },
       "title": "Ditto",
       "artists": [
@@ -1073,15 +1073,32 @@
       "track_id": "3r8RuvgbX9s7ammBn07D3W",
       "track_url": "https://open.spotify.com/track/3r8RuvgbX9s7ammBn07D3W",
       "peak_rank": 1,
-      "days_on_chart": 1459,
-      "streams": 20843
+      "days_on_chart": 1460,
+      "streams": 20914
     },
     {
       "rank": 63,
-      "prev_rank": 59,
+      "prev_rank": 69,
+      "change": {
+        "status": "up",
+        "delta": 6
+      },
+      "title": "하지하지마",
+      "artists": [
+        "GOT7"
+      ],
+      "track_id": "5HxO67kcc4rs1H3HYBpaSF",
+      "track_url": "https://open.spotify.com/track/5HxO67kcc4rs1H3HYBpaSF",
+      "peak_rank": 63,
+      "days_on_chart": 30,
+      "streams": 20489
+    },
+    {
+      "rank": 64,
+      "prev_rank": 63,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -1
       },
       "title": "The First Snow",
       "artists": [
@@ -1090,32 +1107,15 @@
       "track_id": "2VNpT9fRk1kyksT0S4coZR",
       "track_url": "https://open.spotify.com/track/2VNpT9fRk1kyksT0S4coZR",
       "peak_rank": 8,
-      "days_on_chart": 286,
-      "streams": 20283
-    },
-    {
-      "rank": 64,
-      "prev_rank": 72,
-      "change": {
-        "status": "up",
-        "delta": 8
-      },
-      "title": "Forest",
-      "artists": [
-        "Choi Yu Ree"
-      ],
-      "track_id": "33xRp6ZX1DKraRFHR9ZDck",
-      "track_url": "https://open.spotify.com/track/33xRp6ZX1DKraRFHR9ZDck",
-      "peak_rank": 47,
-      "days_on_chart": 441,
-      "streams": 20249
+      "days_on_chart": 287,
+      "streams": 20448
     },
     {
       "rank": 65,
-      "prev_rank": 87,
+      "prev_rank": 65,
       "change": {
-        "status": "up",
-        "delta": 22
+        "status": "same",
+        "delta": 0
       },
       "title": "Closely Far Away",
       "artists": [
@@ -1124,117 +1124,15 @@
       "track_id": "7wLJ4xzxNss5abZ1kXs242",
       "track_url": "https://open.spotify.com/track/7wLJ4xzxNss5abZ1kXs242",
       "peak_rank": 11,
-      "days_on_chart": 830,
-      "streams": 19991
+      "days_on_chart": 831,
+      "streams": 20408
     },
     {
       "rank": 66,
-      "prev_rank": 69,
+      "prev_rank": 72,
       "change": {
         "status": "up",
-        "delta": 3
-      },
-      "title": "Blue Valentine",
-      "artists": [
-        "NMIXX"
-      ],
-      "track_id": "4i0HNuFEH6P6K4UnsY5uUh",
-      "track_url": "https://open.spotify.com/track/4i0HNuFEH6P6K4UnsY5uUh",
-      "peak_rank": 3,
-      "days_on_chart": 430,
-      "streams": 19966
-    },
-    {
-      "rank": 67,
-      "prev_rank": 61,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "Michide -On The Road-",
-      "artists": [
-        "Sung Si Kyung"
-      ],
-      "track_id": "3om54iJe5sfQiUvSRQXyPZ",
-      "track_url": "https://open.spotify.com/track/3om54iJe5sfQiUvSRQXyPZ",
-      "peak_rank": 39,
-      "days_on_chart": 388,
-      "streams": 19957
-    },
-    {
-      "rank": 68,
-      "prev_rank": 52,
-      "change": {
-        "status": "down",
-        "delta": -16
-      },
-      "title": "Magnetic",
-      "artists": [
-        "ILLIT"
-      ],
-      "track_id": "1aKvZDoLGkNMxoRYgkckZG",
-      "track_url": "https://open.spotify.com/track/1aKvZDoLGkNMxoRYgkckZG",
-      "peak_rank": 1,
-      "days_on_chart": 997,
-      "streams": 19816
-    },
-    {
-      "rank": 69,
-      "prev_rank": 94,
-      "change": {
-        "status": "up",
-        "delta": 25
-      },
-      "title": "하지하지마",
-      "artists": [
-        "GOT7"
-      ],
-      "track_id": "5HxO67kcc4rs1H3HYBpaSF",
-      "track_url": "https://open.spotify.com/track/5HxO67kcc4rs1H3HYBpaSF",
-      "peak_rank": 69,
-      "days_on_chart": 29,
-      "streams": 19645
-    },
-    {
-      "rank": 70,
-      "prev_rank": 68,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "사랑의 바보",
-      "artists": [
-        "The NuTs"
-      ],
-      "track_id": "3wYDgvDi82GUU1NPy2roYp",
-      "track_url": "https://open.spotify.com/track/3wYDgvDi82GUU1NPy2roYp",
-      "peak_rank": 46,
-      "days_on_chart": 719,
-      "streams": 19546
-    },
-    {
-      "rank": 71,
-      "prev_rank": 65,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "晩餐歌",
-      "artists": [
-        "tuki."
-      ],
-      "track_id": "2cxcqKwQtfKq7giphxjzOu",
-      "track_url": "https://open.spotify.com/track/2cxcqKwQtfKq7giphxjzOu",
-      "peak_rank": 30,
-      "days_on_chart": 917,
-      "streams": 19501
-    },
-    {
-      "rank": 72,
-      "prev_rank": 83,
-      "change": {
-        "status": "up",
-        "delta": 11
+        "delta": 6
       },
       "title": "IWALY (Remain in Love)",
       "artists": [
@@ -1243,15 +1141,15 @@
       "track_id": "0iAZdy59iXDC6D5RDKCDxY",
       "track_url": "https://open.spotify.com/track/0iAZdy59iXDC6D5RDKCDxY",
       "peak_rank": 60,
-      "days_on_chart": 16,
-      "streams": 19450
+      "days_on_chart": 17,
+      "streams": 20128
     },
     {
-      "rank": 73,
-      "prev_rank": 67,
+      "rank": 67,
+      "prev_rank": 73,
       "change": {
-        "status": "down",
-        "delta": -6
+        "status": "up",
+        "delta": 6
       },
       "title": "사랑한 만큼",
       "artists": [
@@ -1260,32 +1158,32 @@
       "track_id": "3pBp4v7diDxa2zjeAnyMBO",
       "track_url": "https://open.spotify.com/track/3pBp4v7diDxa2zjeAnyMBO",
       "peak_rank": 56,
-      "days_on_chart": 50,
-      "streams": 19323
+      "days_on_chart": 51,
+      "streams": 20020
     },
     {
-      "rank": 74,
-      "prev_rank": 70,
+      "rank": 68,
+      "prev_rank": 66,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -2
       },
-      "title": "SIGN",
+      "title": "Blue Valentine",
       "artists": [
-        "izna"
+        "NMIXX"
       ],
-      "track_id": "3yoNPRG7fYlOu7Mgwoc6WQ",
-      "track_url": "https://open.spotify.com/track/3yoNPRG7fYlOu7Mgwoc6WQ",
-      "peak_rank": 49,
-      "days_on_chart": 195,
-      "streams": 19022
+      "track_id": "4i0HNuFEH6P6K4UnsY5uUh",
+      "track_url": "https://open.spotify.com/track/4i0HNuFEH6P6K4UnsY5uUh",
+      "peak_rank": 3,
+      "days_on_chart": 431,
+      "streams": 19853
     },
     {
-      "rank": 75,
-      "prev_rank": 74,
+      "rank": 69,
+      "prev_rank": 75,
       "change": {
-        "status": "down",
-        "delta": -1
+        "status": "up",
+        "delta": 6
       },
       "title": "FOCUS",
       "artists": [
@@ -1294,50 +1192,15 @@
       "track_id": "6jYiHr12NVKLzn0X7K8aSK",
       "track_url": "https://open.spotify.com/track/6jYiHr12NVKLzn0X7K8aSK",
       "peak_rank": 6,
-      "days_on_chart": 423,
-      "streams": 18968
+      "days_on_chart": 424,
+      "streams": 19813
     },
     {
-      "rank": 76,
-      "prev_rank": 93,
+      "rank": 70,
+      "prev_rank": 78,
       "change": {
         "status": "up",
-        "delta": 17
-      },
-      "title": "OHAYO MY NIGHT",
-      "artists": [
-        "D-Hack",
-        "PATEKO"
-      ],
-      "track_id": "4iJprGt1rt5iy0sxXXaRWn",
-      "track_url": "https://open.spotify.com/track/4iJprGt1rt5iy0sxXXaRWn",
-      "peak_rank": 14,
-      "days_on_chart": 752,
-      "streams": 18874
-    },
-    {
-      "rank": 77,
-      "prev_rank": 73,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "Joy, Sorrow, A Beautiful Heart",
-      "artists": [
-        "AKMU"
-      ],
-      "track_id": "3yKUJbZjAWlteUSjnNv3UK",
-      "track_url": "https://open.spotify.com/track/3yKUJbZjAWlteUSjnNv3UK",
-      "peak_rank": 3,
-      "days_on_chart": 254,
-      "streams": 18778
-    },
-    {
-      "rank": 78,
-      "prev_rank": 66,
-      "change": {
-        "status": "down",
-        "delta": -12
+        "delta": 8
       },
       "title": "Lemon Tang",
       "artists": [
@@ -1346,135 +1209,83 @@
       "track_id": "4vaC50FUEn6H8pPalM6jVA",
       "track_url": "https://open.spotify.com/track/4vaC50FUEn6H8pPalM6jVA",
       "peak_rank": 2,
-      "days_on_chart": 178,
-      "streams": 18660
+      "days_on_chart": 179,
+      "streams": 19733
     },
     {
-      "rank": 79,
-      "prev_rank": 81,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "ToTo",
-      "artists": [
-        "Lim Young Woong"
-      ],
-      "track_id": "0sRcVXli6eqbPASpVXTWB2",
-      "track_url": "https://open.spotify.com/track/0sRcVXli6eqbPASpVXTWB2",
-      "peak_rank": 27,
-      "days_on_chart": 99,
-      "streams": 18590
-    },
-    {
-      "rank": 80,
-      "prev_rank": 102,
-      "change": {
-        "status": "up",
-        "delta": 22
-      },
-      "title": "사랑합니다...",
-      "artists": [
-        "Tim"
-      ],
-      "track_id": "4t1DWpmfKVCv4ValVniwfc",
-      "track_url": "https://open.spotify.com/track/4t1DWpmfKVCv4ValVniwfc",
-      "peak_rank": 59,
-      "days_on_chart": 267,
-      "streams": 18564
-    },
-    {
-      "rank": 81,
-      "prev_rank": 62,
+      "rank": 71,
+      "prev_rank": 61,
       "change": {
         "status": "down",
-        "delta": -19
+        "delta": -10
       },
-      "title": "나였으면",
+      "title": "Standing Next to You",
       "artists": [
-        "Na Yoon Kwon"
+        "Jung Kook"
       ],
-      "track_id": "7sp5iTQjB7GHXX4TKrhOaO",
-      "track_url": "https://open.spotify.com/track/7sp5iTQjB7GHXX4TKrhOaO",
-      "peak_rank": 61,
-      "days_on_chart": 286,
-      "streams": 18314
+      "track_id": "2KslE17cAJNHTsI2MI0jb2",
+      "track_url": "https://open.spotify.com/track/2KslE17cAJNHTsI2MI0jb2",
+      "peak_rank": 3,
+      "days_on_chart": 1098,
+      "streams": 19537
     },
     {
-      "rank": 82,
-      "prev_rank": 64,
+      "rank": 72,
+      "prev_rank": 68,
       "change": {
         "status": "down",
-        "delta": -18
+        "delta": -4
       },
-      "title": "STYLE",
+      "title": "Magnetic",
       "artists": [
-        "Hearts2Hearts"
+        "ILLIT"
       ],
-      "track_id": "5EoV2HmAlkqN1XvsIjOBZZ",
-      "track_url": "https://open.spotify.com/track/5EoV2HmAlkqN1XvsIjOBZZ",
-      "peak_rank": 8,
-      "days_on_chart": 547,
-      "streams": 18116
+      "track_id": "1aKvZDoLGkNMxoRYgkckZG",
+      "track_url": "https://open.spotify.com/track/1aKvZDoLGkNMxoRYgkckZG",
+      "peak_rank": 1,
+      "days_on_chart": 998,
+      "streams": 19233
     },
     {
-      "rank": 83,
-      "prev_rank": 77,
+      "rank": 73,
+      "prev_rank": 70,
       "change": {
         "status": "down",
-        "delta": -6
+        "delta": -3
       },
-      "title": "Runaway",
+      "title": "사랑의 바보",
       "artists": [
-        "RESCENE"
+        "The NuTs"
       ],
-      "track_id": "1x0mG2CyQW5mjBX17ZfTUG",
-      "track_url": "https://open.spotify.com/track/1x0mG2CyQW5mjBX17ZfTUG",
-      "peak_rank": 17,
-      "days_on_chart": 201,
-      "streams": 17950
+      "track_id": "3wYDgvDi82GUU1NPy2roYp",
+      "track_url": "https://open.spotify.com/track/3wYDgvDi82GUU1NPy2roYp",
+      "peak_rank": 46,
+      "days_on_chart": 720,
+      "streams": 19131
     },
     {
-      "rank": 84,
+      "rank": 74,
+      "prev_rank": 74,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "SIGN",
+      "artists": [
+        "izna"
+      ],
+      "track_id": "3yoNPRG7fYlOu7Mgwoc6WQ",
+      "track_url": "https://open.spotify.com/track/3yoNPRG7fYlOu7Mgwoc6WQ",
+      "peak_rank": 49,
+      "days_on_chart": 196,
+      "streams": 19100
+    },
+    {
+      "rank": 75,
       "prev_rank": 86,
       "change": {
         "status": "up",
-        "delta": 2
-      },
-      "title": "Heavenly fate",
-      "artists": [
-        "LEECHANGSUB"
-      ],
-      "track_id": "4mqfe9XrgEOSsofvq5MyjR",
-      "track_url": "https://open.spotify.com/track/4mqfe9XrgEOSsofvq5MyjR",
-      "peak_rank": 56,
-      "days_on_chart": 877,
-      "streams": 17877
-    },
-    {
-      "rank": 85,
-      "prev_rank": 76,
-      "change": {
-        "status": "down",
-        "delta": -9
-      },
-      "title": "Prankstar (Feat. DPR IAN)",
-      "artists": [
-        "CODE KUNST",
-        "DPR IAN"
-      ],
-      "track_id": "5zj7K5LxPfxBcbtag0rOzP",
-      "track_url": "https://open.spotify.com/track/5zj7K5LxPfxBcbtag0rOzP",
-      "peak_rank": 50,
-      "days_on_chart": 13,
-      "streams": 17769
-    },
-    {
-      "rank": 86,
-      "prev_rank": 95,
-      "change": {
-        "status": "up",
-        "delta": 9
+        "delta": 11
       },
       "title": "1:05",
       "artists": [
@@ -1483,15 +1294,151 @@
       "track_id": "4bjNOhOMvqFPflwHIaS7Fw",
       "track_url": "https://open.spotify.com/track/4bjNOhOMvqFPflwHIaS7Fw",
       "peak_rank": 45,
-      "days_on_chart": 609,
-      "streams": 17566
+      "days_on_chart": 610,
+      "streams": 18843
     },
     {
-      "rank": 87,
-      "prev_rank": 85,
+      "rank": 76,
+      "prev_rank": 79,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "ToTo",
+      "artists": [
+        "Lim Young Woong"
+      ],
+      "track_id": "0sRcVXli6eqbPASpVXTWB2",
+      "track_url": "https://open.spotify.com/track/0sRcVXli6eqbPASpVXTWB2",
+      "peak_rank": 27,
+      "days_on_chart": 100,
+      "streams": 18771
+    },
+    {
+      "rank": 77,
+      "prev_rank": 77,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "Joy, Sorrow, A Beautiful Heart",
+      "artists": [
+        "AKMU"
+      ],
+      "track_id": "3yKUJbZjAWlteUSjnNv3UK",
+      "track_url": "https://open.spotify.com/track/3yKUJbZjAWlteUSjnNv3UK",
+      "peak_rank": 3,
+      "days_on_chart": 255,
+      "streams": 18620
+    },
+    {
+      "rank": 78,
+      "prev_rank": 71,
       "change": {
         "status": "down",
-        "delta": -2
+        "delta": -7
+      },
+      "title": "晩餐歌",
+      "artists": [
+        "tuki."
+      ],
+      "track_id": "2cxcqKwQtfKq7giphxjzOu",
+      "track_url": "https://open.spotify.com/track/2cxcqKwQtfKq7giphxjzOu",
+      "peak_rank": 30,
+      "days_on_chart": 918,
+      "streams": 18588
+    },
+    {
+      "rank": 79,
+      "prev_rank": 89,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "Underneath the Tree",
+      "artists": [
+        "Kelly Clarkson"
+      ],
+      "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
+      "track_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+      "peak_rank": 6,
+      "days_on_chart": 219,
+      "streams": 18473
+    },
+    {
+      "rank": 80,
+      "prev_rank": 67,
+      "change": {
+        "status": "down",
+        "delta": -13
+      },
+      "title": "Michide -On The Road-",
+      "artists": [
+        "Sung Si Kyung"
+      ],
+      "track_id": "3om54iJe5sfQiUvSRQXyPZ",
+      "track_url": "https://open.spotify.com/track/3om54iJe5sfQiUvSRQXyPZ",
+      "peak_rank": 39,
+      "days_on_chart": 389,
+      "streams": 18185
+    },
+    {
+      "rank": 81,
+      "prev_rank": 80,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "사랑합니다...",
+      "artists": [
+        "Tim"
+      ],
+      "track_id": "4t1DWpmfKVCv4ValVniwfc",
+      "track_url": "https://open.spotify.com/track/4t1DWpmfKVCv4ValVniwfc",
+      "peak_rank": 59,
+      "days_on_chart": 268,
+      "streams": 18170
+    },
+    {
+      "rank": 82,
+      "prev_rank": 82,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "STYLE",
+      "artists": [
+        "Hearts2Hearts"
+      ],
+      "track_id": "5EoV2HmAlkqN1XvsIjOBZZ",
+      "track_url": "https://open.spotify.com/track/5EoV2HmAlkqN1XvsIjOBZZ",
+      "peak_rank": 8,
+      "days_on_chart": 548,
+      "streams": 18121
+    },
+    {
+      "rank": 83,
+      "prev_rank": 83,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "Runaway",
+      "artists": [
+        "RESCENE"
+      ],
+      "track_id": "1x0mG2CyQW5mjBX17ZfTUG",
+      "track_url": "https://open.spotify.com/track/1x0mG2CyQW5mjBX17ZfTUG",
+      "peak_rank": 17,
+      "days_on_chart": 202,
+      "streams": 18081
+    },
+    {
+      "rank": 84,
+      "prev_rank": 87,
+      "change": {
+        "status": "up",
+        "delta": 3
       },
       "title": "Die With A Smile",
       "artists": [
@@ -1501,67 +1448,49 @@
       "track_id": "7so0lgd0zP2Sbgs2d7a1SZ",
       "track_url": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ",
       "peak_rank": 5,
-      "days_on_chart": 853,
-      "streams": 17521
+      "days_on_chart": 854,
+      "streams": 17950
     },
     {
-      "rank": 88,
-      "prev_rank": 108,
-      "change": {
-        "status": "up",
-        "delta": 20
-      },
-      "title": "우산",
-      "artists": [
-        "Epik High",
-        "Younha"
-      ],
-      "track_id": "1VnjByC7TUx5A73A4qtgoo",
-      "track_url": "https://open.spotify.com/track/1VnjByC7TUx5A73A4qtgoo",
-      "peak_rank": 50,
-      "days_on_chart": 316,
-      "streams": 17399
-    },
-    {
-      "rank": 89,
-      "prev_rank": 80,
+      "rank": 85,
+      "prev_rank": 64,
       "change": {
         "status": "down",
-        "delta": -9
+        "delta": -21
       },
-      "title": "Underneath the Tree",
+      "title": "Forest",
       "artists": [
-        "Kelly Clarkson"
+        "Choi Yu Ree"
       ],
-      "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
-      "track_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
-      "peak_rank": 6,
-      "days_on_chart": 218,
-      "streams": 17234
+      "track_id": "33xRp6ZX1DKraRFHR9ZDck",
+      "track_url": "https://open.spotify.com/track/33xRp6ZX1DKraRFHR9ZDck",
+      "peak_rank": 47,
+      "days_on_chart": 442,
+      "streams": 17848
     },
     {
-      "rank": 90,
-      "prev_rank": 89,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Whiplash",
-      "artists": [
-        "aespa"
-      ],
-      "track_id": "7Cnpb1vBbC46RgVyyKLH7p",
-      "track_url": "https://open.spotify.com/track/7Cnpb1vBbC46RgVyyKLH7p",
-      "peak_rank": 3,
-      "days_on_chart": 773,
-      "streams": 17033
-    },
-    {
-      "rank": 91,
-      "prev_rank": 104,
+      "rank": 86,
+      "prev_rank": 114,
       "change": {
         "status": "up",
-        "delta": 13
+        "delta": 28
+      },
+      "title": "Antifreeze",
+      "artists": [
+        "The Black Skirts"
+      ],
+      "track_id": "745W6tNeXVKjskHoCsMJvV",
+      "track_url": "https://open.spotify.com/track/745W6tNeXVKjskHoCsMJvV",
+      "peak_rank": 83,
+      "days_on_chart": 347,
+      "streams": 17822
+    },
+    {
+      "rank": 87,
+      "prev_rank": 91,
+      "change": {
+        "status": "up",
+        "delta": 4
       },
       "title": "ヒロイン",
       "artists": [
@@ -1570,151 +1499,102 @@
       "track_id": "3hBAYbAECEix9raaTq8S3H",
       "track_url": "https://open.spotify.com/track/3hBAYbAECEix9raaTq8S3H",
       "peak_rank": 7,
-      "days_on_chart": 221,
-      "streams": 16951
+      "days_on_chart": 222,
+      "streams": 17686
     },
     {
-      "rank": 92,
-      "prev_rank": 88,
+      "rank": 88,
+      "prev_rank": 85,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -3
       },
-      "title": "Pinball",
+      "title": "Prankstar (Feat. DPR IAN)",
       "artists": [
-        "RESCENE"
+        "CODE KUNST",
+        "DPR IAN"
       ],
-      "track_id": "7FzDMnwPhj6qdTT2PRaSYi",
-      "track_url": "https://open.spotify.com/track/7FzDMnwPhj6qdTT2PRaSYi",
-      "peak_rank": 24,
-      "days_on_chart": 165,
-      "streams": 16798
-    },
-    {
-      "rank": 93,
-      "prev_rank": 105,
-      "change": {
-        "status": "up",
-        "delta": 12
-      },
-      "title": "SWIM",
-      "artists": [
-        "BTS"
-      ],
-      "track_id": "68lbSrXDORS51pmyjZv712",
-      "track_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
-      "peak_rank": 1,
-      "days_on_chart": 272,
-      "streams": 16708
-    },
-    {
-      "rank": 94,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Lovesick",
-      "artists": [
-        "CHAERYEONG"
-      ],
-      "track_id": "6FqNHQcZ1Ezt2t4DA3pT0K",
-      "track_url": "https://open.spotify.com/track/6FqNHQcZ1Ezt2t4DA3pT0K",
-      "peak_rank": 76,
+      "track_id": "5zj7K5LxPfxBcbtag0rOzP",
+      "track_url": "https://open.spotify.com/track/5zj7K5LxPfxBcbtag0rOzP",
+      "peak_rank": 50,
       "days_on_chart": 14,
-      "streams": 16636
+      "streams": 17601
     },
     {
-      "rank": 95,
-      "prev_rank": 96,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Coming Of Age Story",
-      "artists": [
-        "LEE MU JIN"
-      ],
-      "track_id": "2ZTU8atPwouhoQSvxv9aQj",
-      "track_url": "https://open.spotify.com/track/2ZTU8atPwouhoQSvxv9aQj",
-      "peak_rank": 55,
-      "days_on_chart": 564,
-      "streams": 16580
-    },
-    {
-      "rank": 96,
-      "prev_rank": 110,
-      "change": {
-        "status": "up",
-        "delta": 14
-      },
-      "title": "No Make Up",
-      "artists": [
-        "Zion.T"
-      ],
-      "track_id": "4ppKRxity3jJd2hGoVyD4u",
-      "track_url": "https://open.spotify.com/track/4ppKRxity3jJd2hGoVyD4u",
-      "peak_rank": 65,
-      "days_on_chart": 608,
-      "streams": 16572
-    },
-    {
-      "rank": 97,
-      "prev_rank": 173,
-      "change": {
-        "status": "up",
-        "delta": 76
-      },
-      "title": "A Letter",
-      "artists": [
-        "BUMJIN"
-      ],
-      "track_id": "0VdwOoAKPe9aGahkpllfkH",
-      "track_url": "https://open.spotify.com/track/0VdwOoAKPe9aGahkpllfkH",
-      "peak_rank": 33,
-      "days_on_chart": 1048,
-      "streams": 16532
-    },
-    {
-      "rank": 98,
-      "prev_rank": 97,
+      "rank": 89,
+      "prev_rank": 84,
       "change": {
         "status": "down",
-        "delta": -1
+        "delta": -5
       },
-      "title": "사랑은 왜 해",
+      "title": "Heavenly fate",
       "artists": [
-        "Choi Jung Chul"
+        "LEECHANGSUB"
       ],
-      "track_id": "31xUsFlB9nXZoQQT7RihBo",
-      "track_url": "https://open.spotify.com/track/31xUsFlB9nXZoQQT7RihBo",
-      "peak_rank": 92,
-      "days_on_chart": 18,
-      "streams": 16510
+      "track_id": "4mqfe9XrgEOSsofvq5MyjR",
+      "track_url": "https://open.spotify.com/track/4mqfe9XrgEOSsofvq5MyjR",
+      "peak_rank": 56,
+      "days_on_chart": 878,
+      "streams": 17500
     },
     {
-      "rank": 99,
-      "prev_rank": 99,
+      "rank": 90,
+      "prev_rank": 90,
       "change": {
         "status": "same",
         "delta": 0
       },
-      "title": "Drip",
+      "title": "Whiplash",
       "artists": [
-        "ATEEZ"
+        "aespa"
       ],
-      "track_id": "5JaMKAodzzLdFM2ARRTXb9",
-      "track_url": "https://open.spotify.com/track/5JaMKAodzzLdFM2ARRTXb9",
-      "peak_rank": 49,
-      "days_on_chart": 54,
-      "streams": 16473
+      "track_id": "7Cnpb1vBbC46RgVyyKLH7p",
+      "track_url": "https://open.spotify.com/track/7Cnpb1vBbC46RgVyyKLH7p",
+      "peak_rank": 3,
+      "days_on_chart": 774,
+      "streams": 17215
     },
     {
-      "rank": 100,
-      "prev_rank": 130,
+      "rank": 91,
+      "prev_rank": 76,
+      "change": {
+        "status": "down",
+        "delta": -15
+      },
+      "title": "OHAYO MY NIGHT",
+      "artists": [
+        "D-Hack",
+        "PATEKO"
+      ],
+      "track_id": "4iJprGt1rt5iy0sxXXaRWn",
+      "track_url": "https://open.spotify.com/track/4iJprGt1rt5iy0sxXXaRWn",
+      "peak_rank": 14,
+      "days_on_chart": 753,
+      "streams": 17160
+    },
+    {
+      "rank": 92,
+      "prev_rank": 81,
+      "change": {
+        "status": "down",
+        "delta": -11
+      },
+      "title": "나였으면",
+      "artists": [
+        "Na Yoon Kwon"
+      ],
+      "track_id": "7sp5iTQjB7GHXX4TKrhOaO",
+      "track_url": "https://open.spotify.com/track/7sp5iTQjB7GHXX4TKrhOaO",
+      "peak_rank": 61,
+      "days_on_chart": 287,
+      "streams": 16997
+    },
+    {
+      "rank": 93,
+      "prev_rank": 100,
       "change": {
         "status": "up",
-        "delta": 30
+        "delta": 7
       },
       "title": "Sadder Than Yesterday",
       "artists": [
@@ -1723,49 +1603,119 @@
       "track_id": "4PBtSN6dNFXA9RUkx5e3W9",
       "track_url": "https://open.spotify.com/track/4PBtSN6dNFXA9RUkx5e3W9",
       "peak_rank": 69,
-      "days_on_chart": 385,
-      "streams": 16400
+      "days_on_chart": 386,
+      "streams": 16764
     },
     {
-      "rank": 101,
-      "prev_rank": 142,
+      "rank": 94,
+      "prev_rank": 94,
       "change": {
-        "status": "up",
-        "delta": 41
+        "status": "same",
+        "delta": 0
       },
-      "title": "Miniskirt",
+      "title": "Lovesick",
       "artists": [
-        "AOA"
+        "CHAERYEONG"
       ],
-      "track_id": "6Yj8kVuVR3UPxx9r5eFEoV",
-      "track_url": "https://open.spotify.com/track/6Yj8kVuVR3UPxx9r5eFEoV",
-      "peak_rank": 98,
-      "days_on_chart": 118,
-      "streams": 16366
+      "track_id": "6FqNHQcZ1Ezt2t4DA3pT0K",
+      "track_url": "https://open.spotify.com/track/6FqNHQcZ1Ezt2t4DA3pT0K",
+      "peak_rank": 76,
+      "days_on_chart": 15,
+      "streams": 16757
     },
     {
-      "rank": 102,
-      "prev_rank": 111,
+      "rank": 95,
+      "prev_rank": 104,
       "change": {
         "status": "up",
         "delta": 9
       },
-      "title": "Bansanka",
+      "title": "Unspecial",
       "artists": [
         "TAEYEON"
       ],
-      "track_id": "0KgetoSLg8qfJWIwoAQxBf",
-      "track_url": "https://open.spotify.com/track/0KgetoSLg8qfJWIwoAQxBf",
-      "peak_rank": 10,
-      "days_on_chart": 171,
-      "streams": 16276
+      "track_id": "7dvxFnqujilfkzyHkfht5b",
+      "track_url": "https://open.spotify.com/track/7dvxFnqujilfkzyHkfht5b",
+      "peak_rank": 52,
+      "days_on_chart": 16,
+      "streams": 16701
     },
     {
-      "rank": 103,
-      "prev_rank": 91,
+      "rank": 96,
+      "prev_rank": 96,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "No Make Up",
+      "artists": [
+        "Zion.T"
+      ],
+      "track_id": "4ppKRxity3jJd2hGoVyD4u",
+      "track_url": "https://open.spotify.com/track/4ppKRxity3jJd2hGoVyD4u",
+      "peak_rank": 65,
+      "days_on_chart": 609,
+      "streams": 16689
+    },
+    {
+      "rank": 97,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "XOXO",
+      "artists": [
+        "DEAN",
+        "Tabber",
+        "Rad Museum"
+      ],
+      "track_id": "3wPCnAgIyrks8PgsSPCSnS",
+      "track_url": "https://open.spotify.com/track/3wPCnAgIyrks8PgsSPCSnS",
+      "peak_rank": 97,
+      "days_on_chart": 1,
+      "streams": 16656
+    },
+    {
+      "rank": 98,
+      "prev_rank": 99,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "Drip",
+      "artists": [
+        "ATEEZ"
+      ],
+      "track_id": "5JaMKAodzzLdFM2ARRTXb9",
+      "track_url": "https://open.spotify.com/track/5JaMKAodzzLdFM2ARRTXb9",
+      "peak_rank": 49,
+      "days_on_chart": 55,
+      "streams": 16630
+    },
+    {
+      "rank": 99,
+      "prev_rank": 95,
       "change": {
         "status": "down",
-        "delta": -12
+        "delta": -4
+      },
+      "title": "Coming Of Age Story",
+      "artists": [
+        "LEE MU JIN"
+      ],
+      "track_id": "2ZTU8atPwouhoQSvxv9aQj",
+      "track_url": "https://open.spotify.com/track/2ZTU8atPwouhoQSvxv9aQj",
+      "peak_rank": 55,
+      "days_on_chart": 565,
+      "streams": 16615
+    },
+    {
+      "rank": 100,
+      "prev_rank": 103,
+      "change": {
+        "status": "up",
+        "delta": 3
       },
       "title": "And July",
       "artists": [
@@ -1776,220 +1726,66 @@
       "track_id": "0Yz3F0UGDibDe8uU69zmjn",
       "track_url": "https://open.spotify.com/track/0Yz3F0UGDibDe8uU69zmjn",
       "peak_rank": 52,
-      "days_on_chart": 211,
-      "streams": 16192
+      "days_on_chart": 212,
+      "streams": 16566
     },
     {
-      "rank": 104,
-      "prev_rank": 100,
+      "rank": 101,
+      "prev_rank": 144,
+      "change": {
+        "status": "up",
+        "delta": 43
+      },
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "artists": [
+        "Michael Bublé"
+      ],
+      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
+      "track_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
+      "peak_rank": 8,
+      "days_on_chart": 150,
+      "streams": 16469
+    },
+    {
+      "rank": 102,
+      "prev_rank": 97,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -5
       },
-      "title": "Unspecial",
+      "title": "A Letter",
       "artists": [
-        "TAEYEON"
+        "BUMJIN"
       ],
-      "track_id": "7dvxFnqujilfkzyHkfht5b",
-      "track_url": "https://open.spotify.com/track/7dvxFnqujilfkzyHkfht5b",
-      "peak_rank": 52,
-      "days_on_chart": 15,
-      "streams": 16149
+      "track_id": "0VdwOoAKPe9aGahkpllfkH",
+      "track_url": "https://open.spotify.com/track/0VdwOoAKPe9aGahkpllfkH",
+      "peak_rank": 33,
+      "days_on_chart": 1049,
+      "streams": 16382
     },
     {
-      "rank": 105,
-      "prev_rank": 90,
-      "change": {
-        "status": "down",
-        "delta": -15
-      },
-      "title": "CRASH",
-      "artists": [
-        "ALLDAY PROJECT"
-      ],
-      "track_id": "1hXVB56zx5oM7KUJsFRTxy",
-      "track_url": "https://open.spotify.com/track/1hXVB56zx5oM7KUJsFRTxy",
-      "peak_rank": 3,
-      "days_on_chart": 80,
-      "streams": 15991
-    },
-    {
-      "rank": 106,
-      "prev_rank": 128,
-      "change": {
-        "status": "up",
-        "delta": 22
-      },
-      "title": "HARU HARU - KR Ver.",
-      "artists": [
-        "BIGBANG"
-      ],
-      "track_id": "5Jz2gbiZ4CL1MmNEPsqmY5",
-      "track_url": "https://open.spotify.com/track/5Jz2gbiZ4CL1MmNEPsqmY5",
-      "peak_rank": 54,
-      "days_on_chart": 364,
-      "streams": 15949
-    },
-    {
-      "rank": 107,
-      "prev_rank": 179,
-      "change": {
-        "status": "up",
-        "delta": 72
-      },
-      "title": "Can't Have You",
-      "artists": [
-        "Bank"
-      ],
-      "track_id": "5b6dITYpnJlneZgDDA01a0",
-      "track_url": "https://open.spotify.com/track/5b6dITYpnJlneZgDDA01a0",
-      "peak_rank": 64,
-      "days_on_chart": 145,
-      "streams": 15925
-    },
-    {
-      "rank": 108,
-      "prev_rank": 114,
-      "change": {
-        "status": "up",
-        "delta": 6
-      },
-      "title": "I Guess I Loved You",
-      "artists": [
-        "Yoon Do Hyun"
-      ],
-      "track_id": "1w2hClDL1xH4FPZIipZ1FJ",
-      "track_url": "https://open.spotify.com/track/1w2hClDL1xH4FPZIipZ1FJ",
-      "peak_rank": 48,
-      "days_on_chart": 1237,
-      "streams": 15863
-    },
-    {
-      "rank": 109,
+      "rank": 103,
       "prev_rank": 101,
       "change": {
         "status": "down",
-        "delta": -8
+        "delta": -2
       },
-      "title": "Pretender",
+      "title": "Miniskirt",
       "artists": [
-        "OFFICIAL HIGE DANDISM"
+        "AOA"
       ],
-      "track_id": "15HNdxGKNCIO9pgaY4n7FU",
-      "track_url": "https://open.spotify.com/track/15HNdxGKNCIO9pgaY4n7FU",
-      "peak_rank": 19,
-      "days_on_chart": 906,
-      "streams": 15856
+      "track_id": "6Yj8kVuVR3UPxx9r5eFEoV",
+      "track_url": "https://open.spotify.com/track/6Yj8kVuVR3UPxx9r5eFEoV",
+      "peak_rank": 98,
+      "days_on_chart": 119,
+      "streams": 16266
     },
     {
-      "rank": 110,
-      "prev_rank": 78,
-      "change": {
-        "status": "down",
-        "delta": -32
-      },
-      "title": "Every day, Every Moment",
-      "artists": [
-        "Paul Kim"
-      ],
-      "track_id": "3Ml2s37uS9jqRM2R3bfDiB",
-      "track_url": "https://open.spotify.com/track/3Ml2s37uS9jqRM2R3bfDiB",
-      "peak_rank": 62,
-      "days_on_chart": 673,
-      "streams": 15807
-    },
-    {
-      "rank": 111,
-      "prev_rank": 174,
+      "rank": 104,
+      "prev_rank": 116,
       "change": {
         "status": "up",
-        "delta": 63
-      },
-      "title": "What Would Have Been? (Feat. Lena Park)",
-      "artists": [
-        "PSY",
-        "Lena Park"
-      ],
-      "track_id": "5Kbpcd3hOqu4ZRAJNAjIcg",
-      "track_url": "https://open.spotify.com/track/5Kbpcd3hOqu4ZRAJNAjIcg",
-      "peak_rank": 49,
-      "days_on_chart": 590,
-      "streams": 15738
-    },
-    {
-      "rank": 112,
-      "prev_rank": 113,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Endangered Love",
-      "artists": [
-        "LEE CHANHYUK"
-      ],
-      "track_id": "06o2o3TpyR8eGU2ANK21Lp",
-      "track_url": "https://open.spotify.com/track/06o2o3TpyR8eGU2ANK21Lp",
-      "peak_rank": 11,
-      "days_on_chart": 510,
-      "streams": 15714
-    },
-    {
-      "rank": 113,
-      "prev_rank": 71,
-      "change": {
-        "status": "down",
-        "delta": -42
-      },
-      "title": "NOT CUTE ANYMORE",
-      "artists": [
-        "ILLIT"
-      ],
-      "track_id": "1k0JAiH11gHL9dc5dfQjQr",
-      "track_url": "https://open.spotify.com/track/1k0JAiH11gHL9dc5dfQjQr",
-      "peak_rank": 2,
-      "days_on_chart": 388,
-      "streams": 15634
-    },
-    {
-      "rank": 114,
-      "prev_rank": 146,
-      "change": {
-        "status": "up",
-        "delta": 32
-      },
-      "title": "Antifreeze",
-      "artists": [
-        "The Black Skirts"
-      ],
-      "track_id": "745W6tNeXVKjskHoCsMJvV",
-      "track_url": "https://open.spotify.com/track/745W6tNeXVKjskHoCsMJvV",
-      "peak_rank": 83,
-      "days_on_chart": 346,
-      "streams": 15598
-    },
-    {
-      "rank": 115,
-      "prev_rank": 161,
-      "change": {
-        "status": "up",
-        "delta": 46
-      },
-      "title": "응급실",
-      "artists": [
-        "Izi"
-      ],
-      "track_id": "5XVEx1pTUR4T7ABtXoGGxx",
-      "track_url": "https://open.spotify.com/track/5XVEx1pTUR4T7ABtXoGGxx",
-      "peak_rank": 49,
-      "days_on_chart": 626,
-      "streams": 15512
-    },
-    {
-      "rank": 116,
-      "prev_rank": 121,
-      "change": {
-        "status": "up",
-        "delta": 5
+        "delta": 12
       },
       "title": "Star Trace",
       "artists": [
@@ -1998,32 +1794,119 @@
       "track_id": "1fI7jgWKJ41xELohFnVFp7",
       "track_url": "https://open.spotify.com/track/1fI7jgWKJ41xELohFnVFp7",
       "peak_rank": 5,
-      "days_on_chart": 65,
-      "streams": 15461
+      "days_on_chart": 66,
+      "streams": 16212
     },
     {
-      "rank": 117,
-      "prev_rank": 125,
-      "change": {
-        "status": "up",
-        "delta": 8
-      },
-      "title": "Antifreeze",
-      "artists": [
-        "Yerin Baek"
-      ],
-      "track_id": "1osW08ygBwopWmjWzqWbfJ",
-      "track_url": "https://open.spotify.com/track/1osW08ygBwopWmjWzqWbfJ",
-      "peak_rank": 5,
-      "days_on_chart": 797,
-      "streams": 15456
-    },
-    {
-      "rank": 118,
-      "prev_rank": 106,
+      "rank": 105,
+      "prev_rank": 98,
       "change": {
         "status": "down",
-        "delta": -12
+        "delta": -7
+      },
+      "title": "사랑은 왜 해",
+      "artists": [
+        "Choi Jung Chul"
+      ],
+      "track_id": "31xUsFlB9nXZoQQT7RihBo",
+      "track_url": "https://open.spotify.com/track/31xUsFlB9nXZoQQT7RihBo",
+      "peak_rank": 92,
+      "days_on_chart": 19,
+      "streams": 16177
+    },
+    {
+      "rank": 106,
+      "prev_rank": 92,
+      "change": {
+        "status": "down",
+        "delta": -14
+      },
+      "title": "Pinball",
+      "artists": [
+        "RESCENE"
+      ],
+      "track_id": "7FzDMnwPhj6qdTT2PRaSYi",
+      "track_url": "https://open.spotify.com/track/7FzDMnwPhj6qdTT2PRaSYi",
+      "peak_rank": 24,
+      "days_on_chart": 166,
+      "streams": 16153
+    },
+    {
+      "rank": 107,
+      "prev_rank": 93,
+      "change": {
+        "status": "down",
+        "delta": -14
+      },
+      "title": "SWIM",
+      "artists": [
+        "BTS"
+      ],
+      "track_id": "68lbSrXDORS51pmyjZv712",
+      "track_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
+      "peak_rank": 1,
+      "days_on_chart": 273,
+      "streams": 16049
+    },
+    {
+      "rank": 108,
+      "prev_rank": 126,
+      "change": {
+        "status": "up",
+        "delta": 18
+      },
+      "title": "ROSE",
+      "artists": [
+        "YANGHONGWON",
+        "Skinny Brown",
+        "Homeboy"
+      ],
+      "track_id": "1CB7xt4rCsyh0RY2eKA2oH",
+      "track_url": "https://open.spotify.com/track/1CB7xt4rCsyh0RY2eKA2oH",
+      "peak_rank": 42,
+      "days_on_chart": 123,
+      "streams": 16026
+    },
+    {
+      "rank": 109,
+      "prev_rank": 102,
+      "change": {
+        "status": "down",
+        "delta": -7
+      },
+      "title": "Bansanka",
+      "artists": [
+        "TAEYEON"
+      ],
+      "track_id": "0KgetoSLg8qfJWIwoAQxBf",
+      "track_url": "https://open.spotify.com/track/0KgetoSLg8qfJWIwoAQxBf",
+      "peak_rank": 10,
+      "days_on_chart": 172,
+      "streams": 16014
+    },
+    {
+      "rank": 110,
+      "prev_rank": 107,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "Can't Have You",
+      "artists": [
+        "Bank"
+      ],
+      "track_id": "5b6dITYpnJlneZgDDA01a0",
+      "track_url": "https://open.spotify.com/track/5b6dITYpnJlneZgDDA01a0",
+      "peak_rank": 64,
+      "days_on_chart": 146,
+      "streams": 16003
+    },
+    {
+      "rank": 111,
+      "prev_rank": 118,
+      "change": {
+        "status": "up",
+        "delta": 7
       },
       "title": "Lowkey",
       "artists": [
@@ -2033,15 +1916,119 @@
       "track_id": "2ZX6VotvUHnLoQtM5nSBxC",
       "track_url": "https://open.spotify.com/track/2ZX6VotvUHnLoQtM5nSBxC",
       "peak_rank": 58,
-      "days_on_chart": 17,
-      "streams": 15428
+      "days_on_chart": 18,
+      "streams": 15887
     },
     {
-      "rank": 119,
-      "prev_rank": 116,
+      "rank": 112,
+      "prev_rank": 117,
+      "change": {
+        "status": "up",
+        "delta": 5
+      },
+      "title": "Antifreeze",
+      "artists": [
+        "Yerin Baek"
+      ],
+      "track_id": "1osW08ygBwopWmjWzqWbfJ",
+      "track_url": "https://open.spotify.com/track/1osW08ygBwopWmjWzqWbfJ",
+      "peak_rank": 5,
+      "days_on_chart": 798,
+      "streams": 15841
+    },
+    {
+      "rank": 113,
+      "prev_rank": 112,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "Endangered Love",
+      "artists": [
+        "LEE CHANHYUK"
+      ],
+      "track_id": "06o2o3TpyR8eGU2ANK21Lp",
+      "track_url": "https://open.spotify.com/track/06o2o3TpyR8eGU2ANK21Lp",
+      "peak_rank": 11,
+      "days_on_chart": 511,
+      "streams": 15812
+    },
+    {
+      "rank": 114,
+      "prev_rank": 111,
       "change": {
         "status": "down",
         "delta": -3
+      },
+      "title": "What Would Have Been? (Feat. Lena Park)",
+      "artists": [
+        "PSY",
+        "Lena Park"
+      ],
+      "track_id": "5Kbpcd3hOqu4ZRAJNAjIcg",
+      "track_url": "https://open.spotify.com/track/5Kbpcd3hOqu4ZRAJNAjIcg",
+      "peak_rank": 49,
+      "days_on_chart": 591,
+      "streams": 15648
+    },
+    {
+      "rank": 115,
+      "prev_rank": 105,
+      "change": {
+        "status": "down",
+        "delta": -10
+      },
+      "title": "CRASH",
+      "artists": [
+        "ALLDAY PROJECT"
+      ],
+      "track_id": "1hXVB56zx5oM7KUJsFRTxy",
+      "track_url": "https://open.spotify.com/track/1hXVB56zx5oM7KUJsFRTxy",
+      "peak_rank": 3,
+      "days_on_chart": 81,
+      "streams": 15641
+    },
+    {
+      "rank": 116,
+      "prev_rank": 109,
+      "change": {
+        "status": "down",
+        "delta": -7
+      },
+      "title": "Pretender",
+      "artists": [
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "track_id": "15HNdxGKNCIO9pgaY4n7FU",
+      "track_url": "https://open.spotify.com/track/15HNdxGKNCIO9pgaY4n7FU",
+      "peak_rank": 19,
+      "days_on_chart": 907,
+      "streams": 15588
+    },
+    {
+      "rank": 117,
+      "prev_rank": 88,
+      "change": {
+        "status": "down",
+        "delta": -29
+      },
+      "title": "우산",
+      "artists": [
+        "Epik High",
+        "Younha"
+      ],
+      "track_id": "1VnjByC7TUx5A73A4qtgoo",
+      "track_url": "https://open.spotify.com/track/1VnjByC7TUx5A73A4qtgoo",
+      "peak_rank": 50,
+      "days_on_chart": 317,
+      "streams": 15481
+    },
+    {
+      "rank": 118,
+      "prev_rank": 119,
+      "change": {
+        "status": "up",
+        "delta": 1
       },
       "title": "Trip",
       "artists": [
@@ -2051,32 +2038,15 @@
       "track_id": "11fB0pRXSdxOgoM8ity2D4",
       "track_url": "https://open.spotify.com/track/11fB0pRXSdxOgoM8ity2D4",
       "peak_rank": 90,
-      "days_on_chart": 464,
-      "streams": 15416
+      "days_on_chart": 465,
+      "streams": 15396
     },
     {
-      "rank": 120,
-      "prev_rank": 79,
-      "change": {
-        "status": "down",
-        "delta": -41
-      },
-      "title": "Boat",
-      "artists": [
-        "george"
-      ],
-      "track_id": "34HSEUn4YGAFBW9OHGIkU7",
-      "track_url": "https://open.spotify.com/track/34HSEUn4YGAFBW9OHGIkU7",
-      "peak_rank": 49,
-      "days_on_chart": 657,
-      "streams": 15413
-    },
-    {
-      "rank": 121,
-      "prev_rank": 157,
+      "rank": 119,
+      "prev_rank": 121,
       "change": {
         "status": "up",
-        "delta": 36
+        "delta": 2
       },
       "title": "Please Be Happy",
       "artists": [
@@ -2085,66 +2055,134 @@
       "track_id": "05m8pjsNyv5A2IYf5rndNt",
       "track_url": "https://open.spotify.com/track/05m8pjsNyv5A2IYf5rndNt",
       "peak_rank": 48,
-      "days_on_chart": 99,
-      "streams": 15377
+      "days_on_chart": 100,
+      "streams": 15311
+    },
+    {
+      "rank": 120,
+      "prev_rank": 106,
+      "change": {
+        "status": "down",
+        "delta": -14
+      },
+      "title": "HARU HARU - KR Ver.",
+      "artists": [
+        "BIGBANG"
+      ],
+      "track_id": "5Jz2gbiZ4CL1MmNEPsqmY5",
+      "track_url": "https://open.spotify.com/track/5Jz2gbiZ4CL1MmNEPsqmY5",
+      "peak_rank": 54,
+      "days_on_chart": 365,
+      "streams": 15275
+    },
+    {
+      "rank": 121,
+      "prev_rank": 113,
+      "change": {
+        "status": "down",
+        "delta": -8
+      },
+      "title": "NOT CUTE ANYMORE",
+      "artists": [
+        "ILLIT"
+      ],
+      "track_id": "1k0JAiH11gHL9dc5dfQjQr",
+      "track_url": "https://open.spotify.com/track/1k0JAiH11gHL9dc5dfQjQr",
+      "peak_rank": 2,
+      "days_on_chart": 389,
+      "streams": 15274
     },
     {
       "rank": 122,
-      "prev_rank": 138,
+      "prev_rank": 141,
       "change": {
         "status": "up",
-        "delta": 16
+        "delta": 19
       },
-      "title": "Fije",
+      "title": "Till The End of Time",
       "artists": [
-        "Sung Si Kyung"
+        "The Black Skirts"
       ],
-      "track_id": "3XhrGcoWqzCryMzGS7TJ7M",
-      "track_url": "https://open.spotify.com/track/3XhrGcoWqzCryMzGS7TJ7M",
-      "peak_rank": 51,
-      "days_on_chart": 85,
-      "streams": 15365
+      "track_id": "03YtYSkpHqqY3EBmHJkTjP",
+      "track_url": "https://open.spotify.com/track/03YtYSkpHqqY3EBmHJkTjP",
+      "peak_rank": 67,
+      "days_on_chart": 386,
+      "streams": 15238
     },
     {
       "rank": 123,
-      "prev_rank": 124,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Hype Boy",
-      "artists": [
-        "NewJeans"
-      ],
-      "track_id": "0a4MMyCrzT0En247IhqZbD",
-      "track_url": "https://open.spotify.com/track/0a4MMyCrzT0En247IhqZbD",
-      "peak_rank": 1,
-      "days_on_chart": 1599,
-      "streams": 15291
-    },
-    {
-      "rank": 124,
-      "prev_rank": 136,
+      "prev_rank": 135,
       "change": {
         "status": "up",
         "delta": 12
       },
-      "title": "love.",
+      "title": "EVERYTHING",
       "artists": [
-        "wave to earth"
+        "The Black Skirts"
       ],
-      "track_id": "5mtTAScDytxMMqZj14NmlN",
-      "track_url": "https://open.spotify.com/track/5mtTAScDytxMMqZj14NmlN",
-      "peak_rank": 90,
-      "days_on_chart": 411,
-      "streams": 15208
+      "track_id": "19Hg1UCZaCdpHB37L7x63X",
+      "track_url": "https://open.spotify.com/track/19Hg1UCZaCdpHB37L7x63X",
+      "peak_rank": 70,
+      "days_on_chart": 1382,
+      "streams": 15126
+    },
+    {
+      "rank": 124,
+      "prev_rank": 115,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "응급실",
+      "artists": [
+        "Izi"
+      ],
+      "track_id": "5XVEx1pTUR4T7ABtXoGGxx",
+      "track_url": "https://open.spotify.com/track/5XVEx1pTUR4T7ABtXoGGxx",
+      "peak_rank": 49,
+      "days_on_chart": 627,
+      "streams": 15123
     },
     {
       "rank": 125,
-      "prev_rank": 129,
+      "prev_rank": 148,
       "change": {
         "status": "up",
-        "delta": 4
+        "delta": 23
+      },
+      "title": "Moonride",
+      "artists": [
+        "Hearts2Hearts"
+      ],
+      "track_id": "318Irz9qyCcwS0teqsaNcg",
+      "track_url": "https://open.spotify.com/track/318Irz9qyCcwS0teqsaNcg",
+      "peak_rank": 44,
+      "days_on_chart": 75,
+      "streams": 15071
+    },
+    {
+      "rank": 126,
+      "prev_rank": 139,
+      "change": {
+        "status": "up",
+        "delta": 13
+      },
+      "title": "Guilty",
+      "artists": [
+        "Dynamicduo"
+      ],
+      "track_id": "0SPZ7y0fJiozsuWLSAocOl",
+      "track_url": "https://open.spotify.com/track/0SPZ7y0fJiozsuWLSAocOl",
+      "peak_rank": 67,
+      "days_on_chart": 441,
+      "streams": 15051
+    },
+    {
+      "rank": 127,
+      "prev_rank": 125,
+      "change": {
+        "status": "down",
+        "delta": -2
       },
       "title": "VOGUE",
       "artists": [
@@ -2155,85 +2193,15 @@
       "track_id": "3QfpOyHrXIma6x7Im5n0MF",
       "track_url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
       "peak_rank": 69,
-      "days_on_chart": 13,
-      "streams": 15200
-    },
-    {
-      "rank": 126,
-      "prev_rank": 170,
-      "change": {
-        "status": "up",
-        "delta": 44
-      },
-      "title": "ROSE",
-      "artists": [
-        "YANGHONGWON",
-        "Skinny Brown",
-        "Homeboy"
-      ],
-      "track_id": "1CB7xt4rCsyh0RY2eKA2oH",
-      "track_url": "https://open.spotify.com/track/1CB7xt4rCsyh0RY2eKA2oH",
-      "peak_rank": 42,
-      "days_on_chart": 122,
-      "streams": 15185
-    },
-    {
-      "rank": 127,
-      "prev_rank": 115,
-      "change": {
-        "status": "down",
-        "delta": -12
-      },
-      "title": "Die For You",
-      "artists": [
-        "The Weeknd"
-      ],
-      "track_id": "2LBqCSwhJGcFQeTHMVGwy3",
-      "track_url": "https://open.spotify.com/track/2LBqCSwhJGcFQeTHMVGwy3",
-      "peak_rank": 26,
-      "days_on_chart": 1398,
-      "streams": 15091
+      "days_on_chart": 14,
+      "streams": 15038
     },
     {
       "rank": 128,
-      "prev_rank": 156,
+      "prev_rank": 130,
       "change": {
         "status": "up",
-        "delta": 28
-      },
-      "title": "Eternal love",
-      "artists": [
-        "BOL4"
-      ],
-      "track_id": "0jYN8yREKgmXjKkVBfB198",
-      "track_url": "https://open.spotify.com/track/0jYN8yREKgmXjKkVBfB198",
-      "peak_rank": 68,
-      "days_on_chart": 190,
-      "streams": 15091
-    },
-    {
-      "rank": 129,
-      "prev_rank": 123,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "Amor",
-      "artists": [
-        "Baek A"
-      ],
-      "track_id": "3scRk3rUGIwpCg9kMNrtEQ",
-      "track_url": "https://open.spotify.com/track/3scRk3rUGIwpCg9kMNrtEQ",
-      "peak_rank": 16,
-      "days_on_chart": 1244,
-      "streams": 15076
-    },
-    {
-      "rank": 130,
-      "prev_rank": 118,
-      "change": {
-        "status": "down",
-        "delta": -12
+        "delta": 2
       },
       "title": "toxic till the end",
       "artists": [
@@ -2242,15 +2210,15 @@
       "track_id": "1z5ebC9238uGoBgzYyvGpQ",
       "track_url": "https://open.spotify.com/track/1z5ebC9238uGoBgzYyvGpQ",
       "peak_rank": 2,
-      "days_on_chart": 742,
-      "streams": 15052
+      "days_on_chart": 743,
+      "streams": 15037
     },
     {
-      "rank": 131,
-      "prev_rank": 139,
+      "rank": 129,
+      "prev_rank": 131,
       "change": {
         "status": "up",
-        "delta": 8
+        "delta": 2
       },
       "title": "Birthday Wish",
       "artists": [
@@ -2259,50 +2227,66 @@
       "track_id": "4EpUJbdObAoylk1004aMG3",
       "track_url": "https://open.spotify.com/track/4EpUJbdObAoylk1004aMG3",
       "peak_rank": 21,
-      "days_on_chart": 42,
-      "streams": 15047
+      "days_on_chart": 43,
+      "streams": 15036
+    },
+    {
+      "rank": 130,
+      "prev_rank": 157,
+      "change": {
+        "status": "up",
+        "delta": 27
+      },
+      "title": "Mistletoe",
+      "artists": [
+        "Justin Bieber"
+      ],
+      "track_id": "7xapw9Oy21WpfEcib2ErSA",
+      "track_url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
+      "peak_rank": 14,
+      "days_on_chart": 158,
+      "streams": 14983
+    },
+    {
+      "rank": 131,
+      "prev_rank": 122,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "Fije",
+      "artists": [
+        "Sung Si Kyung"
+      ],
+      "track_id": "3XhrGcoWqzCryMzGS7TJ7M",
+      "track_url": "https://open.spotify.com/track/3XhrGcoWqzCryMzGS7TJ7M",
+      "peak_rank": 51,
+      "days_on_chart": 86,
+      "streams": 14958
     },
     {
       "rank": 132,
-      "prev_rank": 155,
+      "prev_rank": 123,
       "change": {
-        "status": "up",
-        "delta": 23
+        "status": "down",
+        "delta": -9
       },
-      "title": "FLYING HIGH WITH U",
+      "title": "Hype Boy",
       "artists": [
-        "VINXEN"
+        "NewJeans"
       ],
-      "track_id": "4iZIvaus7v4wSjFvdF83NA",
-      "track_url": "https://open.spotify.com/track/4iZIvaus7v4wSjFvdF83NA",
-      "peak_rank": 21,
-      "days_on_chart": 304,
-      "streams": 14997
+      "track_id": "0a4MMyCrzT0En247IhqZbD",
+      "track_url": "https://open.spotify.com/track/0a4MMyCrzT0En247IhqZbD",
+      "peak_rank": 1,
+      "days_on_chart": 1600,
+      "streams": 14884
     },
     {
       "rank": 133,
-      "prev_rank": 167,
+      "prev_rank": 134,
       "change": {
         "status": "up",
-        "delta": 34
-      },
-      "title": "3D",
-      "artists": [
-        "Jung Kook",
-        "Jack Harlow"
-      ],
-      "track_id": "01qFKNWq73UfEslI0GvumE",
-      "track_url": "https://open.spotify.com/track/01qFKNWq73UfEslI0GvumE",
-      "peak_rank": 2,
-      "days_on_chart": 1068,
-      "streams": 14940
-    },
-    {
-      "rank": 134,
-      "prev_rank": 140,
-      "change": {
-        "status": "up",
-        "delta": 6
+        "delta": 1
       },
       "title": "행복하지 말아요",
       "artists": [
@@ -2311,66 +2295,15 @@
       "track_id": "2fIiY0jV9YUBYLNAw2h9BJ",
       "track_url": "https://open.spotify.com/track/2fIiY0jV9YUBYLNAw2h9BJ",
       "peak_rank": 72,
-      "days_on_chart": 120,
-      "streams": 14908
+      "days_on_chart": 121,
+      "streams": 14869
     },
     {
-      "rank": 135,
-      "prev_rank": 127,
-      "change": {
-        "status": "down",
-        "delta": -8
-      },
-      "title": "EVERYTHING",
-      "artists": [
-        "The Black Skirts"
-      ],
-      "track_id": "19Hg1UCZaCdpHB37L7x63X",
-      "track_url": "https://open.spotify.com/track/19Hg1UCZaCdpHB37L7x63X",
-      "peak_rank": 70,
-      "days_on_chart": 1381,
-      "streams": 14879
-    },
-    {
-      "rank": 136,
-      "prev_rank": 153,
+      "rank": 134,
+      "prev_rank": 138,
       "change": {
         "status": "up",
-        "delta": 17
-      },
-      "title": "Be Mine",
-      "artists": [
-        "Jimin"
-      ],
-      "track_id": "3LWVXp636uLT356Rj08Jaz",
-      "track_url": "https://open.spotify.com/track/3LWVXp636uLT356Rj08Jaz",
-      "peak_rank": 2,
-      "days_on_chart": 855,
-      "streams": 14855
-    },
-    {
-      "rank": 137,
-      "prev_rank": 135,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "Never Ending Story",
-      "artists": [
-        "BOOHWAL"
-      ],
-      "track_id": "0yamqkAFAmpdLNVcmJLSo8",
-      "track_url": "https://open.spotify.com/track/0yamqkAFAmpdLNVcmJLSo8",
-      "peak_rank": 58,
-      "days_on_chart": 440,
-      "streams": 14845
-    },
-    {
-      "rank": 138,
-      "prev_rank": 120,
-      "change": {
-        "status": "down",
-        "delta": -18
+        "delta": 4
       },
       "title": "가시",
       "artists": [
@@ -2379,185 +2312,32 @@
       "track_id": "7csMuPqdOPaFKby0AoRYL5",
       "track_url": "https://open.spotify.com/track/7csMuPqdOPaFKby0AoRYL5",
       "peak_rank": 50,
-      "days_on_chart": 555,
+      "days_on_chart": 556,
       "streams": 14843
     },
     {
-      "rank": 139,
-      "prev_rank": 119,
+      "rank": 135,
+      "prev_rank": 127,
       "change": {
         "status": "down",
-        "delta": -20
+        "delta": -8
       },
-      "title": "Guilty",
+      "title": "Die For You",
       "artists": [
-        "Dynamicduo"
+        "The Weeknd"
       ],
-      "track_id": "0SPZ7y0fJiozsuWLSAocOl",
-      "track_url": "https://open.spotify.com/track/0SPZ7y0fJiozsuWLSAocOl",
-      "peak_rank": 67,
-      "days_on_chart": 440,
-      "streams": 14812
+      "track_id": "2LBqCSwhJGcFQeTHMVGwy3",
+      "track_url": "https://open.spotify.com/track/2LBqCSwhJGcFQeTHMVGwy3",
+      "peak_rank": 26,
+      "days_on_chart": 1399,
+      "streams": 14822
     },
     {
-      "rank": 140,
-      "prev_rank": 189,
-      "change": {
-        "status": "up",
-        "delta": 49
-      },
-      "title": "Still With You",
-      "artists": [
-        "Jung Kook"
-      ],
-      "track_id": "0eFMbKCRw8KByXyWBw8WO7",
-      "track_url": "https://open.spotify.com/track/0eFMbKCRw8KByXyWBw8WO7",
-      "peak_rank": 8,
-      "days_on_chart": 704,
-      "streams": 14689
-    },
-    {
-      "rank": 141,
-      "prev_rank": 131,
-      "change": {
-        "status": "down",
-        "delta": -10
-      },
-      "title": "Till The End of Time",
-      "artists": [
-        "The Black Skirts"
-      ],
-      "track_id": "03YtYSkpHqqY3EBmHJkTjP",
-      "track_url": "https://open.spotify.com/track/03YtYSkpHqqY3EBmHJkTjP",
-      "peak_rank": 67,
-      "days_on_chart": 385,
-      "streams": 14678
-    },
-    {
-      "rank": 142,
-      "prev_rank": 109,
-      "change": {
-        "status": "down",
-        "delta": -33
-      },
-      "title": "If You Ask Me What Love Is",
-      "artists": [
-        "Roy Kim"
-      ],
-      "track_id": "5zsMOF3yWT4U1Vw5eaMQFH",
-      "track_url": "https://open.spotify.com/track/5zsMOF3yWT4U1Vw5eaMQFH",
-      "peak_rank": 81,
-      "days_on_chart": 261,
-      "streams": 14677
-    },
-    {
-      "rank": 143,
-      "prev_rank": 103,
-      "change": {
-        "status": "down",
-        "delta": -40
-      },
-      "title": "Paradise of Rumors",
-      "artists": [
-        "AKMU"
-      ],
-      "track_id": "5dxiriLgC9mu2FbSNqudld",
-      "track_url": "https://open.spotify.com/track/5dxiriLgC9mu2FbSNqudld",
-      "peak_rank": 1,
-      "days_on_chart": 254,
-      "streams": 14676
-    },
-    {
-      "rank": 144,
-      "prev_rank": 98,
-      "change": {
-        "status": "down",
-        "delta": -46
-      },
-      "title": "It's Beginning to Look a Lot like Christmas",
-      "artists": [
-        "Michael Bublé"
-      ],
-      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
-      "track_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
-      "peak_rank": 8,
-      "days_on_chart": 149,
-      "streams": 14621
-    },
-    {
-      "rank": 145,
-      "prev_rank": 126,
-      "change": {
-        "status": "down",
-        "delta": -19
-      },
-      "title": "No matter where",
-      "artists": [
-        "M.C the Max"
-      ],
-      "track_id": "7oT5JOWwxnwcZRI6NLzhWs",
-      "track_url": "https://open.spotify.com/track/7oT5JOWwxnwcZRI6NLzhWs",
-      "peak_rank": 66,
-      "days_on_chart": 97,
-      "streams": 14583
-    },
-    {
-      "rank": 146,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "I Hate You RE",
-      "artists": [
-        "Lim Young Woong"
-      ],
-      "track_id": "1KXh1wk1SncHxBYhglT5I1",
-      "track_url": "https://open.spotify.com/track/1KXh1wk1SncHxBYhglT5I1",
-      "peak_rank": 66,
-      "days_on_chart": 88,
-      "streams": 14581
-    },
-    {
-      "rank": 147,
-      "prev_rank": 184,
-      "change": {
-        "status": "up",
-        "delta": 37
-      },
-      "title": "Baila",
-      "artists": [
-        "Lim Young Woong"
-      ],
-      "track_id": "2A4rVwAcshN397FH3DVKNu",
-      "track_url": "https://open.spotify.com/track/2A4rVwAcshN397FH3DVKNu",
-      "peak_rank": 49,
-      "days_on_chart": 99,
-      "streams": 14445
-    },
-    {
-      "rank": 148,
-      "prev_rank": 192,
-      "change": {
-        "status": "up",
-        "delta": 44
-      },
-      "title": "Moonride",
-      "artists": [
-        "Hearts2Hearts"
-      ],
-      "track_id": "318Irz9qyCcwS0teqsaNcg",
-      "track_url": "https://open.spotify.com/track/318Irz9qyCcwS0teqsaNcg",
-      "peak_rank": 44,
-      "days_on_chart": 74,
-      "streams": 14388
-    },
-    {
-      "rank": 149,
+      "rank": 136,
       "prev_rank": 149,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "up",
+        "delta": 13
       },
       "title": "Jasmine",
       "artists": [
@@ -2566,15 +2346,49 @@
       "track_id": "2IgbYlOlFpiSFYnsqB39lM",
       "track_url": "https://open.spotify.com/track/2IgbYlOlFpiSFYnsqB39lM",
       "peak_rank": 98,
-      "days_on_chart": 567,
-      "streams": 14309
+      "days_on_chart": 568,
+      "streams": 14659
     },
     {
-      "rank": 150,
-      "prev_rank": 117,
+      "rank": 137,
+      "prev_rank": 124,
       "change": {
         "status": "down",
-        "delta": -33
+        "delta": -13
+      },
+      "title": "love.",
+      "artists": [
+        "wave to earth"
+      ],
+      "track_id": "5mtTAScDytxMMqZj14NmlN",
+      "track_url": "https://open.spotify.com/track/5mtTAScDytxMMqZj14NmlN",
+      "peak_rank": 90,
+      "days_on_chart": 412,
+      "streams": 14624
+    },
+    {
+      "rank": 138,
+      "prev_rank": 128,
+      "change": {
+        "status": "down",
+        "delta": -10
+      },
+      "title": "Eternal love",
+      "artists": [
+        "BOL4"
+      ],
+      "track_id": "0jYN8yREKgmXjKkVBfB198",
+      "track_url": "https://open.spotify.com/track/0jYN8yREKgmXjKkVBfB198",
+      "peak_rank": 68,
+      "days_on_chart": 191,
+      "streams": 14622
+    },
+    {
+      "rank": 139,
+      "prev_rank": 150,
+      "change": {
+        "status": "up",
+        "delta": 11
       },
       "title": "Billyeoon Goyangi (Do the Dance)",
       "artists": [
@@ -2583,66 +2397,117 @@
       "track_id": "4p0uVFAXKUISu8yp9gNtWE",
       "track_url": "https://open.spotify.com/track/4p0uVFAXKUISu8yp9gNtWE",
       "peak_rank": 4,
-      "days_on_chart": 538,
-      "streams": 14220
+      "days_on_chart": 539,
+      "streams": 14564
     },
     {
-      "rank": 151,
-      "prev_rank": 194,
+      "rank": 140,
+      "prev_rank": 162,
       "change": {
         "status": "up",
-        "delta": 43
+        "delta": 22
       },
-      "title": "Moise",
+      "title": "Make It To Christmas",
       "artists": [
-        "Lim Young Woong"
+        "Alessia Cara"
       ],
-      "track_id": "1XP3q0p7HL1SKIXiHJ7TRI",
-      "track_url": "https://open.spotify.com/track/1XP3q0p7HL1SKIXiHJ7TRI",
-      "peak_rank": 51,
-      "days_on_chart": 99,
-      "streams": 14186
+      "track_id": "6RS6rcjnWrdfVuu2U2W2dj",
+      "track_url": "https://open.spotify.com/track/6RS6rcjnWrdfVuu2U2W2dj",
+      "peak_rank": 24,
+      "days_on_chart": 137,
+      "streams": 14498
     },
     {
-      "rank": 152,
-      "prev_rank": 107,
+      "rank": 141,
+      "prev_rank": 178,
+      "change": {
+        "status": "up",
+        "delta": 37
+      },
+      "title": "Must Have Love",
+      "artists": [
+        "Brown Eyed Girls"
+      ],
+      "track_id": "3rjkAbJY6OLWCmSE0f8k3f",
+      "track_url": "https://open.spotify.com/track/3rjkAbJY6OLWCmSE0f8k3f",
+      "peak_rank": 65,
+      "days_on_chart": 18,
+      "streams": 14490
+    },
+    {
+      "rank": 142,
+      "prev_rank": 170,
+      "change": {
+        "status": "up",
+        "delta": 28
+      },
+      "title": "눈의 꽃 - 미안하다, 사랑한다 (Original Television Soundtrack)",
+      "artists": [
+        "Park Hyo Shin"
+      ],
+      "track_id": "2KLL68vmqVDdhL7J9lquMb",
+      "track_url": "https://open.spotify.com/track/2KLL68vmqVDdhL7J9lquMb",
+      "peak_rank": 91,
+      "days_on_chart": 49,
+      "streams": 14479
+    },
+    {
+      "rank": 143,
+      "prev_rank": 108,
       "change": {
         "status": "down",
-        "delta": -45
+        "delta": -35
       },
-      "title": "Grown Ups",
+      "title": "I Guess I Loved You",
       "artists": [
-        "Sondia"
+        "Yoon Do Hyun"
       ],
-      "track_id": "3JKv5rt1H6o3TomGYdSsai",
-      "track_url": "https://open.spotify.com/track/3JKv5rt1H6o3TomGYdSsai",
-      "peak_rank": 99,
-      "days_on_chart": 88,
-      "streams": 14141
+      "track_id": "1w2hClDL1xH4FPZIipZ1FJ",
+      "track_url": "https://open.spotify.com/track/1w2hClDL1xH4FPZIipZ1FJ",
+      "peak_rank": 48,
+      "days_on_chart": 1238,
+      "streams": 14463
     },
     {
-      "rank": 153,
-      "prev_rank": 171,
+      "rank": 144,
+      "prev_rank": 132,
       "change": {
-        "status": "up",
-        "delta": 18
+        "status": "down",
+        "delta": -12
       },
-      "title": "To Reach You",
+      "title": "FLYING HIGH WITH U",
       "artists": [
-        "10CM"
+        "VINXEN"
       ],
-      "track_id": "20QI1DhCFz7pN8rATkNguv",
-      "track_url": "https://open.spotify.com/track/20QI1DhCFz7pN8rATkNguv",
-      "peak_rank": 8,
-      "days_on_chart": 422,
-      "streams": 14097
+      "track_id": "4iZIvaus7v4wSjFvdF83NA",
+      "track_url": "https://open.spotify.com/track/4iZIvaus7v4wSjFvdF83NA",
+      "peak_rank": 21,
+      "days_on_chart": 305,
+      "streams": 14376
     },
     {
-      "rank": 154,
-      "prev_rank": 166,
+      "rank": 145,
+      "prev_rank": 120,
+      "change": {
+        "status": "down",
+        "delta": -25
+      },
+      "title": "Boat",
+      "artists": [
+        "george"
+      ],
+      "track_id": "34HSEUn4YGAFBW9OHGIkU7",
+      "track_url": "https://open.spotify.com/track/34HSEUn4YGAFBW9OHGIkU7",
+      "peak_rank": 49,
+      "days_on_chart": 658,
+      "streams": 14291
+    },
+    {
+      "rank": 146,
+      "prev_rank": 154,
       "change": {
         "status": "up",
-        "delta": 12
+        "delta": 8
       },
       "title": "Johnny",
       "artists": [
@@ -2652,237 +2517,100 @@
       "track_id": "4OHq2ao4pXmGq9OOuP3lxb",
       "track_url": "https://open.spotify.com/track/4OHq2ao4pXmGq9OOuP3lxb",
       "peak_rank": 60,
-      "days_on_chart": 562,
-      "streams": 14075
+      "days_on_chart": 563,
+      "streams": 14288
     },
     {
-      "rank": 155,
-      "prev_rank": 112,
+      "rank": 147,
+      "prev_rank": 110,
       "change": {
         "status": "down",
-        "delta": -43
+        "delta": -37
       },
-      "title": "Let's Say Goodbye",
+      "title": "Every day, Every Moment",
       "artists": [
-        "Parc Jae Jung"
+        "Paul Kim"
       ],
-      "track_id": "2KNEK9rGKQKKNE6FTt8PvQ",
-      "track_url": "https://open.spotify.com/track/2KNEK9rGKQKKNE6FTt8PvQ",
-      "peak_rank": 30,
-      "days_on_chart": 423,
-      "streams": 14000
+      "track_id": "3Ml2s37uS9jqRM2R3bfDiB",
+      "track_url": "https://open.spotify.com/track/3Ml2s37uS9jqRM2R3bfDiB",
+      "peak_rank": 62,
+      "days_on_chart": 674,
+      "streams": 14281
     },
     {
-      "rank": 156,
-      "prev_rank": 154,
+      "rank": 148,
+      "prev_rank": 140,
+      "change": {
+        "status": "down",
+        "delta": -8
+      },
+      "title": "Still With You",
+      "artists": [
+        "Jung Kook"
+      ],
+      "track_id": "0eFMbKCRw8KByXyWBw8WO7",
+      "track_url": "https://open.spotify.com/track/0eFMbKCRw8KByXyWBw8WO7",
+      "peak_rank": 8,
+      "days_on_chart": 705,
+      "streams": 14261
+    },
+    {
+      "rank": 149,
+      "prev_rank": 147,
       "change": {
         "status": "down",
         "delta": -2
       },
-      "title": "나무",
+      "title": "Baila",
       "artists": [
-        "Car, the garden"
+        "Lim Young Woong"
       ],
-      "track_id": "30tYWTkLIQtZWnRIOqcHnJ",
-      "track_url": "https://open.spotify.com/track/30tYWTkLIQtZWnRIOqcHnJ",
-      "peak_rank": 47,
-      "days_on_chart": 609,
-      "streams": 13965
+      "track_id": "2A4rVwAcshN397FH3DVKNu",
+      "track_url": "https://open.spotify.com/track/2A4rVwAcshN397FH3DVKNu",
+      "peak_rank": 49,
+      "days_on_chart": 100,
+      "streams": 14178
     },
     {
-      "rank": 157,
-      "prev_rank": 165,
-      "change": {
-        "status": "up",
-        "delta": 8
-      },
-      "title": "Mistletoe",
-      "artists": [
-        "Justin Bieber"
-      ],
-      "track_id": "7xapw9Oy21WpfEcib2ErSA",
-      "track_url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
-      "peak_rank": 14,
-      "days_on_chart": 157,
-      "streams": 13932
-    },
-    {
-      "rank": 158,
+      "rank": 150,
       "prev_rank": 143,
       "change": {
         "status": "down",
-        "delta": -15
+        "delta": -7
       },
-      "title": "TIME CAPSULE",
-      "artists": [
-        "DAVICHI"
-      ],
-      "track_id": "3CQw6HqsBu12wUj89vUQ5M",
-      "track_url": "https://open.spotify.com/track/3CQw6HqsBu12wUj89vUQ5M",
-      "peak_rank": 71,
-      "days_on_chart": 295,
-      "streams": 13925
-    },
-    {
-      "rank": 159,
-      "prev_rank": 141,
-      "change": {
-        "status": "down",
-        "delta": -18
-      },
-      "title": "BANG BANG",
-      "artists": [
-        "IVE"
-      ],
-      "track_id": "7pBE8YpFoZ9ankC2Ci5z9X",
-      "track_url": "https://open.spotify.com/track/7pBE8YpFoZ9ankC2Ci5z9X",
-      "peak_rank": 3,
-      "days_on_chart": 255,
-      "streams": 13883
-    },
-    {
-      "rank": 160,
-      "prev_rank": 133,
-      "change": {
-        "status": "down",
-        "delta": -27
-      },
-      "title": "The Chase",
-      "artists": [
-        "Hearts2Hearts"
-      ],
-      "track_id": "68UrZQUuO3O6eUiD226xHg",
-      "track_url": "https://open.spotify.com/track/68UrZQUuO3O6eUiD226xHg",
-      "peak_rank": 6,
-      "days_on_chart": 631,
-      "streams": 13776
-    },
-    {
-      "rank": 161,
-      "prev_rank": 137,
-      "change": {
-        "status": "down",
-        "delta": -24
-      },
-      "title": "My whole world",
-      "artists": [
-        "Car, the garden"
-      ],
-      "track_id": "55pCe0UgAeaeWKKSQqdiWh",
-      "track_url": "https://open.spotify.com/track/55pCe0UgAeaeWKKSQqdiWh",
-      "peak_rank": 3,
-      "days_on_chart": 348,
-      "streams": 13776
-    },
-    {
-      "rank": 162,
-      "prev_rank": 159,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Make It To Christmas",
-      "artists": [
-        "Alessia Cara"
-      ],
-      "track_id": "6RS6rcjnWrdfVuu2U2W2dj",
-      "track_url": "https://open.spotify.com/track/6RS6rcjnWrdfVuu2U2W2dj",
-      "peak_rank": 24,
-      "days_on_chart": 136,
-      "streams": 13705
-    },
-    {
-      "rank": 163,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Sick Enough to Die (Feat. Mellow)",
-      "artists": [
-        "MC MONG",
-        "Mellow"
-      ],
-      "track_id": "7v6Xw1GwTb1m9y7xyXwLhf",
-      "track_url": "https://open.spotify.com/track/7v6Xw1GwTb1m9y7xyXwLhf",
-      "peak_rank": 163,
-      "days_on_chart": 5,
-      "streams": 13685
-    },
-    {
-      "rank": 164,
-      "prev_rank": 160,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "actually",
-      "artists": [
-        "ZICO"
-      ],
-      "track_id": "7u2fcMmCUvboH1G2nYQFRP",
-      "track_url": "https://open.spotify.com/track/7u2fcMmCUvboH1G2nYQFRP",
-      "peak_rank": 96,
-      "days_on_chart": 152,
-      "streams": 13651
-    },
-    {
-      "rank": 165,
-      "prev_rank": 172,
-      "change": {
-        "status": "up",
-        "delta": 7
-      },
-      "title": "Last Goodbye",
+      "title": "Paradise of Rumors",
       "artists": [
         "AKMU"
       ],
-      "track_id": "0x50cQ1pZeV4xl737GhKBk",
-      "track_url": "https://open.spotify.com/track/0x50cQ1pZeV4xl737GhKBk",
-      "peak_rank": 62,
-      "days_on_chart": 174,
-      "streams": 13604
+      "track_id": "5dxiriLgC9mu2FbSNqudld",
+      "track_url": "https://open.spotify.com/track/5dxiriLgC9mu2FbSNqudld",
+      "peak_rank": 1,
+      "days_on_chart": 255,
+      "streams": 14145
     },
     {
-      "rank": 166,
-      "prev_rank": null,
-      "change": {
-        "status": "new",
-        "delta": null
-      },
-      "title": "The End Of The World",
-      "artists": [
-        "SIENNA SPIRO"
-      ],
-      "track_id": "5TD9DWILo3k2FG7GmxyXML",
-      "track_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-      "peak_rank": 166,
-      "days_on_chart": 1,
-      "streams": 13593
-    },
-    {
-      "rank": 167,
-      "prev_rank": 158,
+      "rank": 151,
+      "prev_rank": 145,
       "change": {
         "status": "down",
-        "delta": -9
+        "delta": -6
       },
-      "title": "Lemon",
+      "title": "No matter where",
       "artists": [
-        "Kenshi Yonezu"
+        "M.C the Max"
       ],
-      "track_id": "04TshWXkhV1qkqHzf31Hn6",
-      "track_url": "https://open.spotify.com/track/04TshWXkhV1qkqHzf31Hn6",
-      "peak_rank": 25,
-      "days_on_chart": 1507,
-      "streams": 13593
+      "track_id": "7oT5JOWwxnwcZRI6NLzhWs",
+      "track_url": "https://open.spotify.com/track/7oT5JOWwxnwcZRI6NLzhWs",
+      "peak_rank": 66,
+      "days_on_chart": 98,
+      "streams": 14136
     },
     {
-      "rank": 168,
-      "prev_rank": null,
+      "rank": 152,
+      "prev_rank": 168,
       "change": {
-        "status": "re-entry",
-        "delta": null
+        "status": "up",
+        "delta": 16
       },
       "title": "If you lovingly call my name",
       "artists": [
@@ -2892,100 +2620,32 @@
       "track_id": "0tgxvf4rqBBeEB54h0nnRD",
       "track_url": "https://open.spotify.com/track/0tgxvf4rqBBeEB54h0nnRD",
       "peak_rank": 67,
-      "days_on_chart": 550,
-      "streams": 13588
+      "days_on_chart": 551,
+      "streams": 14127
     },
     {
-      "rank": 169,
-      "prev_rank": 168,
+      "rank": 153,
+      "prev_rank": 142,
       "change": {
         "status": "down",
-        "delta": -1
+        "delta": -11
       },
-      "title": "Don’t Say You Love Me",
+      "title": "If You Ask Me What Love Is",
       "artists": [
-        "Jin"
+        "Roy Kim"
       ],
-      "track_id": "27xkOIER6uDLKALIelHylZ",
-      "track_url": "https://open.spotify.com/track/27xkOIER6uDLKALIelHylZ",
-      "peak_rank": 1,
-      "days_on_chart": 569,
-      "streams": 13570
+      "track_id": "5zsMOF3yWT4U1Vw5eaMQFH",
+      "track_url": "https://open.spotify.com/track/5zsMOF3yWT4U1Vw5eaMQFH",
+      "peak_rank": 81,
+      "days_on_chart": 262,
+      "streams": 14119
     },
     {
-      "rank": 170,
-      "prev_rank": null,
+      "rank": 154,
+      "prev_rank": 174,
       "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "눈의 꽃 - 미안하다, 사랑한다 (Original Television Soundtrack)",
-      "artists": [
-        "Park Hyo Shin"
-      ],
-      "track_id": "2KLL68vmqVDdhL7J9lquMb",
-      "track_url": "https://open.spotify.com/track/2KLL68vmqVDdhL7J9lquMb",
-      "peak_rank": 91,
-      "days_on_chart": 48,
-      "streams": 13563
-    },
-    {
-      "rank": 171,
-      "prev_rank": 92,
-      "change": {
-        "status": "down",
-        "delta": -79
-      },
-      "title": "Like it",
-      "artists": [
-        "Yoon Jong Shin"
-      ],
-      "track_id": "23PT32JYvOlXt37SGQnwGB",
-      "track_url": "https://open.spotify.com/track/23PT32JYvOlXt37SGQnwGB",
-      "peak_rank": 79,
-      "days_on_chart": 78,
-      "streams": 13544
-    },
-    {
-      "rank": 172,
-      "prev_rank": 145,
-      "change": {
-        "status": "down",
-        "delta": -27
-      },
-      "title": "고백",
-      "artists": [
-        "DELISPICE"
-      ],
-      "track_id": "20tWEsVsKU6FfzXGt4IOuV",
-      "track_url": "https://open.spotify.com/track/20tWEsVsKU6FfzXGt4IOuV",
-      "peak_rank": 77,
-      "days_on_chart": 267,
-      "streams": 13527
-    },
-    {
-      "rank": 173,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "New York",
-      "artists": [
-        "Lim Young Woong"
-      ],
-      "track_id": "6reXH16jrp0gq5dpV8dV31",
-      "track_url": "https://open.spotify.com/track/6reXH16jrp0gq5dpV8dV31",
-      "peak_rank": 59,
-      "days_on_chart": 97,
-      "streams": 13503
-    },
-    {
-      "rank": 174,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
+        "status": "up",
+        "delta": 20
       },
       "title": "For Us",
       "artists": [
@@ -2994,32 +2654,185 @@
       "track_id": "0ln7N1GKt6zKzO2sdRVnnd",
       "track_url": "https://open.spotify.com/track/0ln7N1GKt6zKzO2sdRVnnd",
       "peak_rank": 54,
-      "days_on_chart": 97,
-      "streams": 13496
+      "days_on_chart": 98,
+      "streams": 14044
     },
     {
-      "rank": 175,
-      "prev_rank": null,
+      "rank": 155,
+      "prev_rank": 129,
       "change": {
-        "status": "re-entry",
-        "delta": null
+        "status": "down",
+        "delta": -26
       },
-      "title": "Good Goodbye",
+      "title": "Amor",
       "artists": [
-        "HWASA"
+        "Baek A"
       ],
-      "track_id": "3cLXrotzCjYCkN73PewALM",
-      "track_url": "https://open.spotify.com/track/3cLXrotzCjYCkN73PewALM",
-      "peak_rank": 4,
-      "days_on_chart": 321,
-      "streams": 13485
+      "track_id": "3scRk3rUGIwpCg9kMNrtEQ",
+      "track_url": "https://open.spotify.com/track/3scRk3rUGIwpCg9kMNrtEQ",
+      "peak_rank": 16,
+      "days_on_chart": 1245,
+      "streams": 13978
     },
     {
-      "rank": 176,
-      "prev_rank": null,
+      "rank": 156,
+      "prev_rank": 137,
       "change": {
-        "status": "re-entry",
-        "delta": null
+        "status": "down",
+        "delta": -19
+      },
+      "title": "Never Ending Story",
+      "artists": [
+        "BOOHWAL"
+      ],
+      "track_id": "0yamqkAFAmpdLNVcmJLSo8",
+      "track_url": "https://open.spotify.com/track/0yamqkAFAmpdLNVcmJLSo8",
+      "peak_rank": 58,
+      "days_on_chart": 441,
+      "streams": 13970
+    },
+    {
+      "rank": 157,
+      "prev_rank": 158,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "TIME CAPSULE",
+      "artists": [
+        "DAVICHI"
+      ],
+      "track_id": "3CQw6HqsBu12wUj89vUQ5M",
+      "track_url": "https://open.spotify.com/track/3CQw6HqsBu12wUj89vUQ5M",
+      "peak_rank": 71,
+      "days_on_chart": 296,
+      "streams": 13925
+    },
+    {
+      "rank": 158,
+      "prev_rank": 160,
+      "change": {
+        "status": "up",
+        "delta": 2
+      },
+      "title": "The Chase",
+      "artists": [
+        "Hearts2Hearts"
+      ],
+      "track_id": "68UrZQUuO3O6eUiD226xHg",
+      "track_url": "https://open.spotify.com/track/68UrZQUuO3O6eUiD226xHg",
+      "peak_rank": 6,
+      "days_on_chart": 632,
+      "streams": 13869
+    },
+    {
+      "rank": 159,
+      "prev_rank": 172,
+      "change": {
+        "status": "up",
+        "delta": 13
+      },
+      "title": "고백",
+      "artists": [
+        "DELISPICE"
+      ],
+      "track_id": "20tWEsVsKU6FfzXGt4IOuV",
+      "track_url": "https://open.spotify.com/track/20tWEsVsKU6FfzXGt4IOuV",
+      "peak_rank": 77,
+      "days_on_chart": 268,
+      "streams": 13801
+    },
+    {
+      "rank": 160,
+      "prev_rank": 151,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "Moise",
+      "artists": [
+        "Lim Young Woong"
+      ],
+      "track_id": "1XP3q0p7HL1SKIXiHJ7TRI",
+      "track_url": "https://open.spotify.com/track/1XP3q0p7HL1SKIXiHJ7TRI",
+      "peak_rank": 51,
+      "days_on_chart": 100,
+      "streams": 13800
+    },
+    {
+      "rank": 161,
+      "prev_rank": 153,
+      "change": {
+        "status": "down",
+        "delta": -8
+      },
+      "title": "To Reach You",
+      "artists": [
+        "10CM"
+      ],
+      "track_id": "20QI1DhCFz7pN8rATkNguv",
+      "track_url": "https://open.spotify.com/track/20QI1DhCFz7pN8rATkNguv",
+      "peak_rank": 8,
+      "days_on_chart": 423,
+      "streams": 13645
+    },
+    {
+      "rank": 162,
+      "prev_rank": 159,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "BANG BANG",
+      "artists": [
+        "IVE"
+      ],
+      "track_id": "7pBE8YpFoZ9ankC2Ci5z9X",
+      "track_url": "https://open.spotify.com/track/7pBE8YpFoZ9ankC2Ci5z9X",
+      "peak_rank": 3,
+      "days_on_chart": 256,
+      "streams": 13629
+    },
+    {
+      "rank": 163,
+      "prev_rank": 191,
+      "change": {
+        "status": "up",
+        "delta": 28
+      },
+      "title": "Don`t you know(PROD.ROCOBERRY)",
+      "artists": [
+        "ZO ZAZZ"
+      ],
+      "track_id": "5jviSlh6YAznFM8JtMBEqV",
+      "track_url": "https://open.spotify.com/track/5jviSlh6YAznFM8JtMBEqV",
+      "peak_rank": 64,
+      "days_on_chart": 163,
+      "streams": 13611
+    },
+    {
+      "rank": 164,
+      "prev_rank": 161,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "My whole world",
+      "artists": [
+        "Car, the garden"
+      ],
+      "track_id": "55pCe0UgAeaeWKKSQqdiWh",
+      "track_url": "https://open.spotify.com/track/55pCe0UgAeaeWKKSQqdiWh",
+      "peak_rank": 3,
+      "days_on_chart": 349,
+      "streams": 13604
+    },
+    {
+      "rank": 165,
+      "prev_rank": 176,
+      "change": {
+        "status": "up",
+        "delta": 11
       },
       "title": "You Were Beautiful",
       "artists": [
@@ -3028,66 +2841,119 @@
       "track_id": "3FR2yqZsG07NhXz7uPyUyC",
       "track_url": "https://open.spotify.com/track/3FR2yqZsG07NhXz7uPyUyC",
       "peak_rank": 24,
-      "days_on_chart": 1198,
-      "streams": 13478
+      "days_on_chart": 1199,
+      "streams": 13585
     },
     {
-      "rank": 177,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Y (Please Tell Me Why)",
-      "artists": [
-        "freestyle"
-      ],
-      "track_id": "1nk9moKBnrWMsXoHxnaeJd",
-      "track_url": "https://open.spotify.com/track/1nk9moKBnrWMsXoHxnaeJd",
-      "peak_rank": 91,
-      "days_on_chart": 166,
-      "streams": 13440
-    },
-    {
-      "rank": 178,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Must Have Love",
-      "artists": [
-        "Brown Eyed Girls"
-      ],
-      "track_id": "3rjkAbJY6OLWCmSE0f8k3f",
-      "track_url": "https://open.spotify.com/track/3rjkAbJY6OLWCmSE0f8k3f",
-      "peak_rank": 65,
-      "days_on_chart": 17,
-      "streams": 13312
-    },
-    {
-      "rank": 179,
-      "prev_rank": 150,
+      "rank": 166,
+      "prev_rank": 164,
       "change": {
         "status": "down",
-        "delta": -29
+        "delta": -2
       },
-      "title": "Shape of You",
+      "title": "actually",
       "artists": [
-        "Ed Sheeran"
+        "ZICO"
       ],
-      "track_id": "7qiZfU4dY1lWllzX7mPBI3",
-      "track_url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
-      "peak_rank": 75,
-      "days_on_chart": 1078,
-      "streams": 13291
+      "track_id": "7u2fcMmCUvboH1G2nYQFRP",
+      "track_url": "https://open.spotify.com/track/7u2fcMmCUvboH1G2nYQFRP",
+      "peak_rank": 96,
+      "days_on_chart": 153,
+      "streams": 13560
     },
     {
-      "rank": 180,
-      "prev_rank": 134,
+      "rank": 167,
+      "prev_rank": 175,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "Good Goodbye",
+      "artists": [
+        "HWASA"
+      ],
+      "track_id": "3cLXrotzCjYCkN73PewALM",
+      "track_url": "https://open.spotify.com/track/3cLXrotzCjYCkN73PewALM",
+      "peak_rank": 4,
+      "days_on_chart": 322,
+      "streams": 13536
+    },
+    {
+      "rank": 168,
+      "prev_rank": 156,
       "change": {
         "status": "down",
-        "delta": -46
+        "delta": -12
+      },
+      "title": "나무",
+      "artists": [
+        "Car, the garden"
+      ],
+      "track_id": "30tYWTkLIQtZWnRIOqcHnJ",
+      "track_url": "https://open.spotify.com/track/30tYWTkLIQtZWnRIOqcHnJ",
+      "peak_rank": 47,
+      "days_on_chart": 610,
+      "streams": 13484
+    },
+    {
+      "rank": 169,
+      "prev_rank": 163,
+      "change": {
+        "status": "down",
+        "delta": -6
+      },
+      "title": "Sick Enough to Die (Feat. Mellow)",
+      "artists": [
+        "MC MONG",
+        "Mellow"
+      ],
+      "track_id": "7v6Xw1GwTb1m9y7xyXwLhf",
+      "track_url": "https://open.spotify.com/track/7v6Xw1GwTb1m9y7xyXwLhf",
+      "peak_rank": 163,
+      "days_on_chart": 6,
+      "streams": 13468
+    },
+    {
+      "rank": 170,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "90s Cristal",
+      "artists": [
+        "DEAN",
+        "Sik-K"
+      ],
+      "track_id": "6owefmJVo7lXo7plwSGt1N",
+      "track_url": "https://open.spotify.com/track/6owefmJVo7lXo7plwSGt1N",
+      "peak_rank": 170,
+      "days_on_chart": 1,
+      "streams": 13461
+    },
+    {
+      "rank": 171,
+      "prev_rank": 167,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "Lemon",
+      "artists": [
+        "Kenshi Yonezu"
+      ],
+      "track_id": "04TshWXkhV1qkqHzf31Hn6",
+      "track_url": "https://open.spotify.com/track/04TshWXkhV1qkqHzf31Hn6",
+      "peak_rank": 25,
+      "days_on_chart": 1508,
+      "streams": 13419
+    },
+    {
+      "rank": 172,
+      "prev_rank": 180,
+      "change": {
+        "status": "up",
+        "delta": 8
       },
       "title": "instagram",
       "artists": [
@@ -3096,32 +2962,208 @@
       "track_id": "6z1kLsntE7FuzKZHZWrXYN",
       "track_url": "https://open.spotify.com/track/6z1kLsntE7FuzKZHZWrXYN",
       "peak_rank": 60,
-      "days_on_chart": 1392,
-      "streams": 13285
+      "days_on_chart": 1393,
+      "streams": 13376
     },
     {
-      "rank": 181,
-      "prev_rank": 177,
+      "rank": 173,
+      "prev_rank": 195,
       "change": {
-        "status": "down",
-        "delta": -4
+        "status": "up",
+        "delta": 22
       },
-      "title": "Rhapsody of Sadness",
+      "title": "Spring Is Gone by chance",
       "artists": [
-        "Lim Jae Hyun"
+        "Loco",
+        "YUJU"
       ],
-      "track_id": "3HIDWyZGwSe5MhrSP890nc",
-      "track_url": "https://open.spotify.com/track/3HIDWyZGwSe5MhrSP890nc",
-      "peak_rank": 48,
-      "days_on_chart": 698,
-      "streams": 13282
+      "track_id": "5rZN0PP6xZsf5SWxkpMm7k",
+      "track_url": "https://open.spotify.com/track/5rZN0PP6xZsf5SWxkpMm7k",
+      "peak_rank": 31,
+      "days_on_chart": 226,
+      "streams": 13281
     },
     {
-      "rank": 182,
-      "prev_rank": 187,
+      "rank": 174,
+      "prev_rank": 179,
       "change": {
         "status": "up",
         "delta": 5
+      },
+      "title": "Shape of You",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "track_id": "7qiZfU4dY1lWllzX7mPBI3",
+      "track_url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
+      "peak_rank": 75,
+      "days_on_chart": 1079,
+      "streams": 13242
+    },
+    {
+      "rank": 175,
+      "prev_rank": 184,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "Romantic winter",
+      "artists": [
+        "Kim Jin Pyo",
+        "Kim Jin Ho"
+      ],
+      "track_id": "7vnec3moFU8rMbHFUq9Ue7",
+      "track_url": "https://open.spotify.com/track/7vnec3moFU8rMbHFUq9Ue7",
+      "peak_rank": 142,
+      "days_on_chart": 7,
+      "streams": 13240
+    },
+    {
+      "rank": 176,
+      "prev_rank": 165,
+      "change": {
+        "status": "down",
+        "delta": -11
+      },
+      "title": "Last Goodbye",
+      "artists": [
+        "AKMU"
+      ],
+      "track_id": "0x50cQ1pZeV4xl737GhKBk",
+      "track_url": "https://open.spotify.com/track/0x50cQ1pZeV4xl737GhKBk",
+      "peak_rank": 62,
+      "days_on_chart": 175,
+      "streams": 13173
+    },
+    {
+      "rank": 177,
+      "prev_rank": 133,
+      "change": {
+        "status": "down",
+        "delta": -44
+      },
+      "title": "3D",
+      "artists": [
+        "Jung Kook",
+        "Jack Harlow"
+      ],
+      "track_id": "01qFKNWq73UfEslI0GvumE",
+      "track_url": "https://open.spotify.com/track/01qFKNWq73UfEslI0GvumE",
+      "peak_rank": 2,
+      "days_on_chart": 1069,
+      "streams": 13155
+    },
+    {
+      "rank": 178,
+      "prev_rank": 136,
+      "change": {
+        "status": "down",
+        "delta": -42
+      },
+      "title": "Be Mine",
+      "artists": [
+        "Jimin"
+      ],
+      "track_id": "3LWVXp636uLT356Rj08Jaz",
+      "track_url": "https://open.spotify.com/track/3LWVXp636uLT356Rj08Jaz",
+      "peak_rank": 2,
+      "days_on_chart": 856,
+      "streams": 13117
+    },
+    {
+      "rank": 179,
+      "prev_rank": 186,
+      "change": {
+        "status": "up",
+        "delta": 7
+      },
+      "title": "Kaylee (Feat. DIMO REX)",
+      "artists": [
+        "CODE KUNST",
+        "DIMO REX"
+      ],
+      "track_id": "53GjzLinszy10olK2ecdPY",
+      "track_url": "https://open.spotify.com/track/53GjzLinszy10olK2ecdPY",
+      "peak_rank": 75,
+      "days_on_chart": 14,
+      "streams": 13089
+    },
+    {
+      "rank": 180,
+      "prev_rank": 183,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "Beauty And A Beat",
+      "artists": [
+        "Justin Bieber",
+        "Nicki Minaj"
+      ],
+      "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
+      "track_url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
+      "peak_rank": 14,
+      "days_on_chart": 249,
+      "streams": 13043
+    },
+    {
+      "rank": 181,
+      "prev_rank": 187,
+      "change": {
+        "status": "up",
+        "delta": 6
+      },
+      "title": "Nicole Kidman",
+      "artists": [
+        "ADÉLA"
+      ],
+      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
+      "track_url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
+      "peak_rank": 62,
+      "days_on_chart": 72,
+      "streams": 13030
+    },
+    {
+      "rank": 182,
+      "prev_rank": 185,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "헤어지지 못하는 여자, 떠나가지 못하는 남자 Can't Breakup Girl, Can't Breakaway Boy",
+      "artists": [
+        "Leessang",
+        "Jung In"
+      ],
+      "track_id": "3Gpdzw72aBVJSrm5J1leVK",
+      "track_url": "https://open.spotify.com/track/3Gpdzw72aBVJSrm5J1leVK",
+      "peak_rank": 98,
+      "days_on_chart": 62,
+      "streams": 13019
+    },
+    {
+      "rank": 183,
+      "prev_rank": 173,
+      "change": {
+        "status": "down",
+        "delta": -10
+      },
+      "title": "New York",
+      "artists": [
+        "Lim Young Woong"
+      ],
+      "track_id": "6reXH16jrp0gq5dpV8dV31",
+      "track_url": "https://open.spotify.com/track/6reXH16jrp0gq5dpV8dV31",
+      "peak_rank": 59,
+      "days_on_chart": 98,
+      "streams": 13001
+    },
+    {
+      "rank": 184,
+      "prev_rank": 182,
+      "change": {
+        "status": "down",
+        "delta": -2
       },
       "title": "question mark (Feat. CHOIZA Of Dynamicduo, Zion.T)",
       "artists": [
@@ -3132,121 +3174,185 @@
       "track_id": "3y1Aq9UzyzhMGuVaS8i2oA",
       "track_url": "https://open.spotify.com/track/3y1Aq9UzyzhMGuVaS8i2oA",
       "peak_rank": 76,
-      "days_on_chart": 390,
-      "streams": 13245
+      "days_on_chart": 391,
+      "streams": 12941
     },
     {
-      "rank": 183,
+      "rank": 185,
       "prev_rank": 152,
+      "change": {
+        "status": "down",
+        "delta": -33
+      },
+      "title": "Grown Ups",
+      "artists": [
+        "Sondia"
+      ],
+      "track_id": "3JKv5rt1H6o3TomGYdSsai",
+      "track_url": "https://open.spotify.com/track/3JKv5rt1H6o3TomGYdSsai",
+      "peak_rank": 99,
+      "days_on_chart": 89,
+      "streams": 12927
+    },
+    {
+      "rank": 186,
+      "prev_rank": 155,
       "change": {
         "status": "down",
         "delta": -31
       },
-      "title": "Beauty And A Beat",
+      "title": "Let's Say Goodbye",
       "artists": [
-        "Justin Bieber",
-        "Nicki Minaj"
+        "Parc Jae Jung"
       ],
-      "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "track_url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
-      "peak_rank": 14,
-      "days_on_chart": 248,
-      "streams": 13179
+      "track_id": "2KNEK9rGKQKKNE6FTt8PvQ",
+      "track_url": "https://open.spotify.com/track/2KNEK9rGKQKKNE6FTt8PvQ",
+      "peak_rank": 30,
+      "days_on_chart": 424,
+      "streams": 12857
     },
     {
-      "rank": 184,
-      "prev_rank": 190,
+      "rank": 187,
+      "prev_rank": 177,
       "change": {
-        "status": "up",
-        "delta": 6
+        "status": "down",
+        "delta": -10
       },
-      "title": "Romantic winter",
+      "title": "Y (Please Tell Me Why)",
       "artists": [
-        "Kim Jin Pyo",
-        "Kim Jin Ho"
+        "freestyle"
       ],
-      "track_id": "7vnec3moFU8rMbHFUq9Ue7",
-      "track_url": "https://open.spotify.com/track/7vnec3moFU8rMbHFUq9Ue7",
-      "peak_rank": 142,
-      "days_on_chart": 6,
-      "streams": 13116
+      "track_id": "1nk9moKBnrWMsXoHxnaeJd",
+      "track_url": "https://open.spotify.com/track/1nk9moKBnrWMsXoHxnaeJd",
+      "peak_rank": 91,
+      "days_on_chart": 167,
+      "streams": 12741
     },
     {
-      "rank": 185,
+      "rank": 188,
       "prev_rank": null,
       "change": {
         "status": "re-entry",
         "delta": null
       },
-      "title": "헤어지지 못하는 여자, 떠나가지 못하는 남자 Can't Breakup Girl, Can't Breakaway Boy",
+      "title": "잘 지내자, 우리",
       "artists": [
-        "Leessang",
-        "Jung In"
+        "Choi Yu Ree"
       ],
-      "track_id": "3Gpdzw72aBVJSrm5J1leVK",
-      "track_url": "https://open.spotify.com/track/3Gpdzw72aBVJSrm5J1leVK",
-      "peak_rank": 98,
-      "days_on_chart": 61,
-      "streams": 13063
-    },
-    {
-      "rank": 186,
-      "prev_rank": 162,
-      "change": {
-        "status": "down",
-        "delta": -24
-      },
-      "title": "Kaylee (Feat. DIMO REX)",
-      "artists": [
-        "CODE KUNST",
-        "DIMO REX"
-      ],
-      "track_id": "53GjzLinszy10olK2ecdPY",
-      "track_url": "https://open.spotify.com/track/53GjzLinszy10olK2ecdPY",
-      "peak_rank": 75,
-      "days_on_chart": 13,
-      "streams": 13062
-    },
-    {
-      "rank": 187,
-      "prev_rank": 163,
-      "change": {
-        "status": "down",
-        "delta": -24
-      },
-      "title": "Nicole Kidman",
-      "artists": [
-        "ADÉLA"
-      ],
-      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
-      "track_url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
-      "peak_rank": 62,
-      "days_on_chart": 71,
-      "streams": 12950
-    },
-    {
-      "rank": 188,
-      "prev_rank": 181,
-      "change": {
-        "status": "down",
-        "delta": -7
-      },
-      "title": "Eternal Moment",
-      "artists": [
-        "Lim Young Woong"
-      ],
-      "track_id": "2aSfmbpproCPOe2j01WT2a",
-      "track_url": "https://open.spotify.com/track/2aSfmbpproCPOe2j01WT2a",
-      "peak_rank": 16,
-      "days_on_chart": 461,
-      "streams": 12874
+      "track_id": "20s4CVeJ9VgW2jdNLKr1EL",
+      "track_url": "https://open.spotify.com/track/20s4CVeJ9VgW2jdNLKr1EL",
+      "peak_rank": 97,
+      "days_on_chart": 30,
+      "streams": 12711
     },
     {
       "rank": 189,
-      "prev_rank": 151,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Like It's Christmas",
+      "artists": [
+        "Jonas Brothers"
+      ],
+      "track_id": "1OjmlSFuzYflWjSMTCyTJv",
+      "track_url": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv",
+      "peak_rank": 26,
+      "days_on_chart": 53,
+      "streams": 12707
+    },
+    {
+      "rank": 190,
+      "prev_rank": 190,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "OMG",
+      "artists": [
+        "NewJeans"
+      ],
+      "track_id": "65FftemJ1DbbZ45DUfHJXE",
+      "track_url": "https://open.spotify.com/track/65FftemJ1DbbZ45DUfHJXE",
+      "peak_rank": 1,
+      "days_on_chart": 1386,
+      "streams": 12659
+    },
+    {
+      "rank": 191,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Aqua Man",
+      "artists": [
+        "Beenzino"
+      ],
+      "track_id": "5tEouf2s1SPwAIkOHnvWtQ",
+      "track_url": "https://open.spotify.com/track/5tEouf2s1SPwAIkOHnvWtQ",
+      "peak_rank": 61,
+      "days_on_chart": 195,
+      "streams": 12653
+    },
+    {
+      "rank": 192,
+      "prev_rank": 192,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "이미 슬픈 사랑",
+      "artists": [
+        "야다"
+      ],
+      "track_id": "4OKJVnIyO8KRq182dstNOI",
+      "track_url": "https://open.spotify.com/track/4OKJVnIyO8KRq182dstNOI",
+      "peak_rank": 120,
+      "days_on_chart": 23,
+      "streams": 12648
+    },
+    {
+      "rank": 193,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "남자를 몰라",
+      "artists": [
+        "BUZZ"
+      ],
+      "track_id": "14X8vgIFfedRp3Yh8ocLYw",
+      "track_url": "https://open.spotify.com/track/14X8vgIFfedRp3Yh8ocLYw",
+      "peak_rank": 167,
+      "days_on_chart": 3,
+      "streams": 12642
+    },
+    {
+      "rank": 194,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Goodbye, My Summer",
+      "artists": [
+        "HANRORO"
+      ],
+      "track_id": "2aicRlZiaAEteaPsti8Hls",
+      "track_url": "https://open.spotify.com/track/2aicRlZiaAEteaPsti8Hls",
+      "peak_rank": 79,
+      "days_on_chart": 187,
+      "streams": 12484
+    },
+    {
+      "rank": 195,
+      "prev_rank": 189,
       "change": {
         "status": "down",
-        "delta": -38
+        "delta": -6
       },
       "title": "Say Yes",
       "artists": [
@@ -3256,32 +3362,294 @@
       "track_id": "27zrFrtUtWl2urlvjOn5xc",
       "track_url": "https://open.spotify.com/track/27zrFrtUtWl2urlvjOn5xc",
       "peak_rank": 61,
-      "days_on_chart": 541,
-      "streams": 12804
+      "days_on_chart": 542,
+      "streams": 12467
     },
     {
-      "rank": 190,
-      "prev_rank": 147,
-      "change": {
-        "status": "down",
-        "delta": -43
-      },
-      "title": "OMG",
-      "artists": [
-        "NewJeans"
-      ],
-      "track_id": "65FftemJ1DbbZ45DUfHJXE",
-      "track_url": "https://open.spotify.com/track/65FftemJ1DbbZ45DUfHJXE",
-      "peak_rank": 1,
-      "days_on_chart": 1385,
-      "streams": 12743
-    },
-    {
-      "rank": 191,
+      "rank": 196,
       "prev_rank": null,
       "change": {
         "status": "re-entry",
         "delta": null
+      },
+      "title": "If there was practice in love",
+      "artists": [
+        "Lim Jae Hyun"
+      ],
+      "track_id": "4eyBiwsaGBRCjACGZKZsf7",
+      "track_url": "https://open.spotify.com/track/4eyBiwsaGBRCjACGZKZsf7",
+      "peak_rank": 93,
+      "days_on_chart": 263,
+      "streams": 12397
+    },
+    {
+      "rank": 197,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "She's laughing",
+      "artists": [
+        "Kim Hyung Joong"
+      ],
+      "track_id": "5QhjsYOIg41VxSTJnI3mag",
+      "track_url": "https://open.spotify.com/track/5QhjsYOIg41VxSTJnI3mag",
+      "peak_rank": 106,
+      "days_on_chart": 45,
+      "streams": 12391
+    },
+    {
+      "rank": 198,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "사랑 안해",
+      "artists": [
+        "Baek Z Young"
+      ],
+      "track_id": "4wztk2LQD75UzN5UTnFK0E",
+      "track_url": "https://open.spotify.com/track/4wztk2LQD75UzN5UTnFK0E",
+      "peak_rank": 198,
+      "days_on_chart": 1,
+      "streams": 12391
+    },
+    {
+      "rank": 199,
+      "prev_rank": 196,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "Babydoll",
+      "artists": [
+        "Dominic Fike"
+      ],
+      "track_id": "7yNf9YjeO5JXUE3JEBgnYc",
+      "track_url": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc",
+      "peak_rank": 51,
+      "days_on_chart": 248,
+      "streams": 12356
+    },
+    {
+      "rank": 200,
+      "prev_rank": 199,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "I'll Like You",
+      "artists": [
+        "ILLIT"
+      ],
+      "track_id": "2v7aUMUc1kerJyaRmIx9zd",
+      "track_url": "https://open.spotify.com/track/2v7aUMUc1kerJyaRmIx9zd",
+      "peak_rank": 54,
+      "days_on_chart": 23,
+      "streams": 12291
+    }
+  ],
+  "new_entries": [
+    {
+      "rank": 97,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "XOXO",
+      "artists": [
+        "DEAN",
+        "Tabber",
+        "Rad Museum"
+      ],
+      "track_id": "3wPCnAgIyrks8PgsSPCSnS",
+      "track_url": "https://open.spotify.com/track/3wPCnAgIyrks8PgsSPCSnS",
+      "peak_rank": 97,
+      "days_on_chart": 1,
+      "streams": 16656
+    },
+    {
+      "rank": 170,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "90s Cristal",
+      "artists": [
+        "DEAN",
+        "Sik-K"
+      ],
+      "track_id": "6owefmJVo7lXo7plwSGt1N",
+      "track_url": "https://open.spotify.com/track/6owefmJVo7lXo7plwSGt1N",
+      "peak_rank": 170,
+      "days_on_chart": 1,
+      "streams": 13461
+    },
+    {
+      "rank": 198,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "사랑 안해",
+      "artists": [
+        "Baek Z Young"
+      ],
+      "track_id": "4wztk2LQD75UzN5UTnFK0E",
+      "track_url": "https://open.spotify.com/track/4wztk2LQD75UzN5UTnFK0E",
+      "peak_rank": 198,
+      "days_on_chart": 1,
+      "streams": 12391
+    }
+  ],
+  "top_climbers": [
+    {
+      "rank": 60,
+      "prev_rank": 166,
+      "change": {
+        "status": "up",
+        "delta": 106
+      },
+      "title": "The End Of The World",
+      "artists": [
+        "SIENNA SPIRO"
+      ],
+      "track_id": "5TD9DWILo3k2FG7GmxyXML",
+      "track_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+      "peak_rank": 60,
+      "days_on_chart": 2,
+      "streams": 21947
+    },
+    {
+      "rank": 86,
+      "prev_rank": 114,
+      "change": {
+        "status": "up",
+        "delta": 28
+      },
+      "title": "Antifreeze",
+      "artists": [
+        "The Black Skirts"
+      ],
+      "track_id": "745W6tNeXVKjskHoCsMJvV",
+      "track_url": "https://open.spotify.com/track/745W6tNeXVKjskHoCsMJvV",
+      "peak_rank": 83,
+      "days_on_chart": 347,
+      "streams": 17822
+    },
+    {
+      "rank": 101,
+      "prev_rank": 144,
+      "change": {
+        "status": "up",
+        "delta": 43
+      },
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "artists": [
+        "Michael Bublé"
+      ],
+      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
+      "track_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
+      "peak_rank": 8,
+      "days_on_chart": 150,
+      "streams": 16469
+    },
+    {
+      "rank": 125,
+      "prev_rank": 148,
+      "change": {
+        "status": "up",
+        "delta": 23
+      },
+      "title": "Moonride",
+      "artists": [
+        "Hearts2Hearts"
+      ],
+      "track_id": "318Irz9qyCcwS0teqsaNcg",
+      "track_url": "https://open.spotify.com/track/318Irz9qyCcwS0teqsaNcg",
+      "peak_rank": 44,
+      "days_on_chart": 75,
+      "streams": 15071
+    },
+    {
+      "rank": 130,
+      "prev_rank": 157,
+      "change": {
+        "status": "up",
+        "delta": 27
+      },
+      "title": "Mistletoe",
+      "artists": [
+        "Justin Bieber"
+      ],
+      "track_id": "7xapw9Oy21WpfEcib2ErSA",
+      "track_url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
+      "peak_rank": 14,
+      "days_on_chart": 158,
+      "streams": 14983
+    },
+    {
+      "rank": 140,
+      "prev_rank": 162,
+      "change": {
+        "status": "up",
+        "delta": 22
+      },
+      "title": "Make It To Christmas",
+      "artists": [
+        "Alessia Cara"
+      ],
+      "track_id": "6RS6rcjnWrdfVuu2U2W2dj",
+      "track_url": "https://open.spotify.com/track/6RS6rcjnWrdfVuu2U2W2dj",
+      "peak_rank": 24,
+      "days_on_chart": 137,
+      "streams": 14498
+    },
+    {
+      "rank": 141,
+      "prev_rank": 178,
+      "change": {
+        "status": "up",
+        "delta": 37
+      },
+      "title": "Must Have Love",
+      "artists": [
+        "Brown Eyed Girls"
+      ],
+      "track_id": "3rjkAbJY6OLWCmSE0f8k3f",
+      "track_url": "https://open.spotify.com/track/3rjkAbJY6OLWCmSE0f8k3f",
+      "peak_rank": 65,
+      "days_on_chart": 18,
+      "streams": 14490
+    },
+    {
+      "rank": 142,
+      "prev_rank": 170,
+      "change": {
+        "status": "up",
+        "delta": 28
+      },
+      "title": "눈의 꽃 - 미안하다, 사랑한다 (Original Television Soundtrack)",
+      "artists": [
+        "Park Hyo Shin"
+      ],
+      "track_id": "2KLL68vmqVDdhL7J9lquMb",
+      "track_url": "https://open.spotify.com/track/2KLL68vmqVDdhL7J9lquMb",
+      "peak_rank": 91,
+      "days_on_chart": 49,
+      "streams": 14479
+    },
+    {
+      "rank": 163,
+      "prev_rank": 191,
+      "change": {
+        "status": "up",
+        "delta": 28
       },
       "title": "Don`t you know(PROD.ROCOBERRY)",
       "artists": [
@@ -3290,66 +3658,15 @@
       "track_id": "5jviSlh6YAznFM8JtMBEqV",
       "track_url": "https://open.spotify.com/track/5jviSlh6YAznFM8JtMBEqV",
       "peak_rank": 64,
-      "days_on_chart": 162,
-      "streams": 12729
+      "days_on_chart": 163,
+      "streams": 13611
     },
     {
-      "rank": 192,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "이미 슬픈 사랑",
-      "artists": [
-        "야다"
-      ],
-      "track_id": "4OKJVnIyO8KRq182dstNOI",
-      "track_url": "https://open.spotify.com/track/4OKJVnIyO8KRq182dstNOI",
-      "peak_rank": 120,
-      "days_on_chart": 22,
-      "streams": 12701
-    },
-    {
-      "rank": 193,
-      "prev_rank": 199,
+      "rank": 173,
+      "prev_rank": 195,
       "change": {
         "status": "up",
-        "delta": 6
-      },
-      "title": "O rae dwaen no lae",
-      "artists": [
-        "Standing Egg"
-      ],
-      "track_id": "22HU7JLsrH52tANI9T78Gj",
-      "track_url": "https://open.spotify.com/track/22HU7JLsrH52tANI9T78Gj",
-      "peak_rank": 105,
-      "days_on_chart": 43,
-      "streams": 12676
-    },
-    {
-      "rank": 194,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Slightly Tipsy (She is My Type♡ X SANDEUL)",
-      "artists": [
-        "Sandeul"
-      ],
-      "track_id": "1xWVYPdaLm909DbFmuPGOR",
-      "track_url": "https://open.spotify.com/track/1xWVYPdaLm909DbFmuPGOR",
-      "peak_rank": 109,
-      "days_on_chart": 238,
-      "streams": 12619
-    },
-    {
-      "rank": 195,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
+        "delta": 22
       },
       "title": "Spring Is Gone by chance",
       "artists": [
@@ -3359,287 +3676,8 @@
       "track_id": "5rZN0PP6xZsf5SWxkpMm7k",
       "track_url": "https://open.spotify.com/track/5rZN0PP6xZsf5SWxkpMm7k",
       "peak_rank": 31,
-      "days_on_chart": 225,
-      "streams": 12600
-    },
-    {
-      "rank": 196,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Babydoll",
-      "artists": [
-        "Dominic Fike"
-      ],
-      "track_id": "7yNf9YjeO5JXUE3JEBgnYc",
-      "track_url": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc",
-      "peak_rank": 51,
-      "days_on_chart": 247,
-      "streams": 12572
-    },
-    {
-      "rank": 197,
-      "prev_rank": 169,
-      "change": {
-        "status": "down",
-        "delta": -28
-      },
-      "title": "ベテルギウス",
-      "artists": [
-        "Yuuri"
-      ],
-      "track_id": "4JK1kDUdH9RTBQrrSO1QfR",
-      "track_url": "https://open.spotify.com/track/4JK1kDUdH9RTBQrrSO1QfR",
-      "peak_rank": 18,
-      "days_on_chart": 1312,
-      "streams": 12500
-    },
-    {
-      "rank": 198,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Fall in Fall",
-      "artists": [
-        "VIBE"
-      ],
-      "track_id": "4gLxuogLnPIMytvG3vw3Bq",
-      "track_url": "https://open.spotify.com/track/4gLxuogLnPIMytvG3vw3Bq",
-      "peak_rank": 62,
-      "days_on_chart": 116,
-      "streams": 12482
-    },
-    {
-      "rank": 199,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "I'll Like You",
-      "artists": [
-        "ILLIT"
-      ],
-      "track_id": "2v7aUMUc1kerJyaRmIx9zd",
-      "track_url": "https://open.spotify.com/track/2v7aUMUc1kerJyaRmIx9zd",
-      "peak_rank": 54,
-      "days_on_chart": 22,
-      "streams": 12396
-    },
-    {
-      "rank": 200,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "A Bientot RE",
-      "artists": [
-        "Lim Young Woong"
-      ],
-      "track_id": "5fpJ94BYW7USgFOM1K2Gwi",
-      "track_url": "https://open.spotify.com/track/5fpJ94BYW7USgFOM1K2Gwi",
-      "peak_rank": 66,
-      "days_on_chart": 92,
-      "streams": 12383
-    }
-  ],
-  "new_entries": [
-    {
-      "rank": 166,
-      "prev_rank": null,
-      "change": {
-        "status": "new",
-        "delta": null
-      },
-      "title": "The End Of The World",
-      "artists": [
-        "SIENNA SPIRO"
-      ],
-      "track_id": "5TD9DWILo3k2FG7GmxyXML",
-      "track_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-      "peak_rank": 166,
-      "days_on_chart": 1,
-      "streams": 13593
-    }
-  ],
-  "top_climbers": [
-    {
-      "rank": 54,
-      "prev_rank": 122,
-      "change": {
-        "status": "up",
-        "delta": 68
-      },
-      "title": "The time of walking on remembrance",
-      "artists": [
-        "NELL"
-      ],
-      "track_id": "0LSmb1eo894EJ7eIWPaAgQ",
-      "track_url": "https://open.spotify.com/track/0LSmb1eo894EJ7eIWPaAgQ",
-      "peak_rank": 38,
-      "days_on_chart": 183,
-      "streams": 22936
-    },
-    {
-      "rank": 97,
-      "prev_rank": 173,
-      "change": {
-        "status": "up",
-        "delta": 76
-      },
-      "title": "A Letter",
-      "artists": [
-        "BUMJIN"
-      ],
-      "track_id": "0VdwOoAKPe9aGahkpllfkH",
-      "track_url": "https://open.spotify.com/track/0VdwOoAKPe9aGahkpllfkH",
-      "peak_rank": 33,
-      "days_on_chart": 1048,
-      "streams": 16532
-    },
-    {
-      "rank": 101,
-      "prev_rank": 142,
-      "change": {
-        "status": "up",
-        "delta": 41
-      },
-      "title": "Miniskirt",
-      "artists": [
-        "AOA"
-      ],
-      "track_id": "6Yj8kVuVR3UPxx9r5eFEoV",
-      "track_url": "https://open.spotify.com/track/6Yj8kVuVR3UPxx9r5eFEoV",
-      "peak_rank": 98,
-      "days_on_chart": 118,
-      "streams": 16366
-    },
-    {
-      "rank": 107,
-      "prev_rank": 179,
-      "change": {
-        "status": "up",
-        "delta": 72
-      },
-      "title": "Can't Have You",
-      "artists": [
-        "Bank"
-      ],
-      "track_id": "5b6dITYpnJlneZgDDA01a0",
-      "track_url": "https://open.spotify.com/track/5b6dITYpnJlneZgDDA01a0",
-      "peak_rank": 64,
-      "days_on_chart": 145,
-      "streams": 15925
-    },
-    {
-      "rank": 111,
-      "prev_rank": 174,
-      "change": {
-        "status": "up",
-        "delta": 63
-      },
-      "title": "What Would Have Been? (Feat. Lena Park)",
-      "artists": [
-        "PSY",
-        "Lena Park"
-      ],
-      "track_id": "5Kbpcd3hOqu4ZRAJNAjIcg",
-      "track_url": "https://open.spotify.com/track/5Kbpcd3hOqu4ZRAJNAjIcg",
-      "peak_rank": 49,
-      "days_on_chart": 590,
-      "streams": 15738
-    },
-    {
-      "rank": 115,
-      "prev_rank": 161,
-      "change": {
-        "status": "up",
-        "delta": 46
-      },
-      "title": "응급실",
-      "artists": [
-        "Izi"
-      ],
-      "track_id": "5XVEx1pTUR4T7ABtXoGGxx",
-      "track_url": "https://open.spotify.com/track/5XVEx1pTUR4T7ABtXoGGxx",
-      "peak_rank": 49,
-      "days_on_chart": 626,
-      "streams": 15512
-    },
-    {
-      "rank": 126,
-      "prev_rank": 170,
-      "change": {
-        "status": "up",
-        "delta": 44
-      },
-      "title": "ROSE",
-      "artists": [
-        "YANGHONGWON",
-        "Skinny Brown",
-        "Homeboy"
-      ],
-      "track_id": "1CB7xt4rCsyh0RY2eKA2oH",
-      "track_url": "https://open.spotify.com/track/1CB7xt4rCsyh0RY2eKA2oH",
-      "peak_rank": 42,
-      "days_on_chart": 122,
-      "streams": 15185
-    },
-    {
-      "rank": 140,
-      "prev_rank": 189,
-      "change": {
-        "status": "up",
-        "delta": 49
-      },
-      "title": "Still With You",
-      "artists": [
-        "Jung Kook"
-      ],
-      "track_id": "0eFMbKCRw8KByXyWBw8WO7",
-      "track_url": "https://open.spotify.com/track/0eFMbKCRw8KByXyWBw8WO7",
-      "peak_rank": 8,
-      "days_on_chart": 704,
-      "streams": 14689
-    },
-    {
-      "rank": 148,
-      "prev_rank": 192,
-      "change": {
-        "status": "up",
-        "delta": 44
-      },
-      "title": "Moonride",
-      "artists": [
-        "Hearts2Hearts"
-      ],
-      "track_id": "318Irz9qyCcwS0teqsaNcg",
-      "track_url": "https://open.spotify.com/track/318Irz9qyCcwS0teqsaNcg",
-      "peak_rank": 44,
-      "days_on_chart": 74,
-      "streams": 14388
-    },
-    {
-      "rank": 151,
-      "prev_rank": 194,
-      "change": {
-        "status": "up",
-        "delta": 43
-      },
-      "title": "Moise",
-      "artists": [
-        "Lim Young Woong"
-      ],
-      "track_id": "1XP3q0p7HL1SKIXiHJ7TRI",
-      "track_url": "https://open.spotify.com/track/1XP3q0p7HL1SKIXiHJ7TRI",
-      "peak_rank": 51,
-      "days_on_chart": 99,
-      "streams": 14186
+      "days_on_chart": 226,
+      "streams": 13281
     }
   ]
 }

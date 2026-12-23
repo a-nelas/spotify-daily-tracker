@@ -1,8 +1,8 @@
 {
   "region": "global",
   "label": "Global",
-  "chart_date": "2026-12-20",
-  "generated_at": "2026-12-22T02:59:57.106840+00:00",
+  "chart_date": "2026-12-21",
+  "generated_at": "2026-12-23T01:57:05.072256+00:00",
   "source_mode": "kworb.net daily chart",
   "source_url": "https://kworb.net/spotify/country/global_daily.html",
   "entry_count": 200,
@@ -21,8 +21,8 @@
       "track_id": "2FRnf9qhLbvw8fu4IBXx78",
       "track_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
       "peak_rank": 1,
-      "days_on_chart": 613,
-      "streams": 8467105
+      "days_on_chart": 614,
+      "streams": 7867130
     },
     {
       "rank": 2,
@@ -38,8 +38,8 @@
       "track_id": "0bYg9bo50gSsH3LtXe2SQn",
       "track_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
       "peak_rank": 1,
-      "days_on_chart": 672,
-      "streams": 8218730
+      "days_on_chart": 673,
+      "streams": 7577484
     },
     {
       "rank": 3,
@@ -55,8 +55,8 @@
       "track_id": "2EjXfH91m7f8HiJN1yQg97",
       "track_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
       "peak_rank": 2,
-      "days_on_chart": 461,
-      "streams": 6392067
+      "days_on_chart": 462,
+      "streams": 5848015
     },
     {
       "rank": 4,
@@ -72,8 +72,8 @@
       "track_id": "7vQbuQcyTflfCIOu3Uzzya",
       "track_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
       "peak_rank": 3,
-      "days_on_chart": 466,
-      "streams": 6140005
+      "days_on_chart": 467,
+      "streams": 5610226
     },
     {
       "rank": 5,
@@ -89,8 +89,8 @@
       "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
       "track_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
       "peak_rank": 5,
-      "days_on_chart": 379,
-      "streams": 5846562
+      "days_on_chart": 380,
+      "streams": 5433457
     },
     {
       "rank": 6,
@@ -106,8 +106,8 @@
       "track_id": "0lizgQ7Qw35od7CYaoMBZb",
       "track_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
       "peak_rank": 3,
-      "days_on_chart": 536,
-      "streams": 5524060
+      "days_on_chart": 537,
+      "streams": 5244253
     },
     {
       "rank": 7,
@@ -123,32 +123,15 @@
       "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
       "track_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
       "peak_rank": 5,
-      "days_on_chart": 355,
-      "streams": 5361780
+      "days_on_chart": 356,
+      "streams": 4946831
     },
     {
       "rank": 8,
-      "prev_rank": 8,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "Feliz Navidad",
-      "artists": [
-        "José Feliciano"
-      ],
-      "track_id": "3qCeq0rWK67SoBDgFd2sId",
-      "track_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
-      "peak_rank": 7,
-      "days_on_chart": 367,
-      "streams": 5009957
-    },
-    {
-      "rank": 9,
       "prev_rank": 9,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "up",
+        "delta": 1
       },
       "title": "It's the Most Wonderful Time of the Year",
       "artists": [
@@ -157,8 +140,25 @@
       "track_id": "1IcR6RlgvDczfvoWJSSY2A",
       "track_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
       "peak_rank": 5,
-      "days_on_chart": 449,
-      "streams": 4572752
+      "days_on_chart": 450,
+      "streams": 4808690
+    },
+    {
+      "rank": 9,
+      "prev_rank": 8,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "Feliz Navidad",
+      "artists": [
+        "José Feliciano"
+      ],
+      "track_id": "3qCeq0rWK67SoBDgFd2sId",
+      "track_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
+      "peak_rank": 7,
+      "days_on_chart": 368,
+      "streams": 4431432
     },
     {
       "rank": 10,
@@ -174,15 +174,15 @@
       "track_id": "2uFaJJtFpPDc5Pa95XzTvg",
       "track_url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
       "peak_rank": 5,
-      "days_on_chart": 329,
-      "streams": 4540311
+      "days_on_chart": 330,
+      "streams": 4086552
     },
     {
       "rank": 11,
-      "prev_rank": 12,
+      "prev_rank": 11,
       "change": {
-        "status": "up",
-        "delta": 1
+        "status": "same",
+        "delta": 0
       },
       "title": "Sleigh Ride",
       "artists": [
@@ -191,12 +191,29 @@
       "track_id": "7fUYUcWy853HS8YJn0b3Sr",
       "track_url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
       "peak_rank": 9,
-      "days_on_chart": 314,
-      "streams": 4458426
+      "days_on_chart": 315,
+      "streams": 4069120
     },
     {
       "rank": 12,
-      "prev_rank": 11,
+      "prev_rank": 15,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "Stop The Wedding!",
+      "artists": [
+        "Ashe"
+      ],
+      "track_id": "7MOO89Qv9AV7VZkt5mcqA8",
+      "track_url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
+      "peak_rank": 1,
+      "days_on_chart": 105,
+      "streams": 4024226
+    },
+    {
+      "rank": 13,
+      "prev_rank": 12,
       "change": {
         "status": "down",
         "delta": -1
@@ -208,15 +225,32 @@
       "track_id": "1rv46mRwDqMEhOBZ7vODg3",
       "track_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
       "peak_rank": 3,
-      "days_on_chart": 499,
-      "streams": 4435779
+      "days_on_chart": 500,
+      "streams": 4019058
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "prev_rank": 21,
+      "change": {
+        "status": "up",
+        "delta": 7
+      },
+      "title": "The End Of The World",
+      "artists": [
+        "SIENNA SPIRO"
+      ],
+      "track_id": "5TD9DWILo3k2FG7GmxyXML",
+      "track_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+      "peak_rank": 14,
+      "days_on_chart": 14,
+      "streams": 3757092
+    },
+    {
+      "rank": 15,
       "prev_rank": 13,
       "change": {
-        "status": "same",
-        "delta": 0
+        "status": "down",
+        "delta": -2
       },
       "title": "Holly Jolly Christmas",
       "artists": [
@@ -225,60 +259,27 @@
       "track_id": "6tjituizSxwSmBB5vtgHZE",
       "track_url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
       "peak_rank": 10,
-      "days_on_chart": 395,
-      "streams": 4065741
-    },
-    {
-      "rank": 14,
-      "prev_rank": 16,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Happy Xmas (War Is Over) - Remastered 2010",
-      "artists": [
-        "John Lennon",
-        "Yoko Ono"
-      ],
-      "track_id": "27RYrbL6S02LNVhDWVl38b",
-      "track_url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
-      "peak_rank": 12,
-      "days_on_chart": 208,
-      "streams": 3673738
-    },
-    {
-      "rank": 15,
-      "prev_rank": 14,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Stop The Wedding!",
-      "artists": [
-        "Ashe"
-      ],
-      "track_id": "7MOO89Qv9AV7VZkt5mcqA8",
-      "track_url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
-      "peak_rank": 1,
-      "days_on_chart": 104,
-      "streams": 3670898
+      "days_on_chart": 396,
+      "streams": 3711626
     },
     {
       "rank": 16,
-      "prev_rank": 18,
+      "prev_rank": 19,
       "change": {
         "status": "up",
-        "delta": 2
+        "delta": 3
       },
-      "title": "Christmas (Baby Please Come Home)",
+      "title": "BbY WOW",
       "artists": [
-        "Darlene Love"
+        "KAROL G",
+        "Judeline",
+        "rusowsky"
       ],
-      "track_id": "47ohYW8e7dxCYn9qbUMBCI",
-      "track_url": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
-      "peak_rank": 16,
-      "days_on_chart": 222,
-      "streams": 3611813
+      "track_id": "3h5T5JypYU7huFiVYhv1dr",
+      "track_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
+      "peak_rank": 1,
+      "days_on_chart": 132,
+      "streams": 3660612
     },
     {
       "rank": 17,
@@ -294,85 +295,32 @@
       "track_id": "7xapw9Oy21WpfEcib2ErSA",
       "track_url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
       "peak_rank": 11,
-      "days_on_chart": 430,
-      "streams": 3552222
+      "days_on_chart": 431,
+      "streams": 3470077
     },
     {
       "rank": 18,
-      "prev_rank": 19,
+      "prev_rank": 16,
       "change": {
-        "status": "up",
-        "delta": 1
+        "status": "down",
+        "delta": -2
       },
-      "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "title": "Christmas (Baby Please Come Home)",
       "artists": [
-        "Nat King Cole"
+        "Darlene Love"
       ],
-      "track_id": "1fzIMn5fBCUIQuSYqc7VCw",
-      "track_url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
-      "peak_rank": 17,
-      "days_on_chart": 58,
-      "streams": 3499305
+      "track_id": "47ohYW8e7dxCYn9qbUMBCI",
+      "track_url": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
+      "peak_rank": 16,
+      "days_on_chart": 223,
+      "streams": 3429532
     },
     {
       "rank": 19,
-      "prev_rank": 15,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "BbY WOW",
-      "artists": [
-        "KAROL G",
-        "Judeline",
-        "rusowsky"
-      ],
-      "track_id": "3h5T5JypYU7huFiVYhv1dr",
-      "track_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
-      "peak_rank": 1,
-      "days_on_chart": 131,
-      "streams": 3479172
-    },
-    {
-      "rank": 20,
-      "prev_rank": 20,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "Merry Christmas Everyone",
-      "artists": [
-        "Shakin' Stevens"
-      ],
-      "track_id": "2TE4xW3ImvpltVU0cPcKUn",
-      "track_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
-      "peak_rank": 16,
-      "days_on_chart": 267,
-      "streams": 3192347
-    },
-    {
-      "rank": 21,
-      "prev_rank": 27,
+      "prev_rank": 22,
       "change": {
         "status": "up",
-        "delta": 6
-      },
-      "title": "The End Of The World",
-      "artists": [
-        "SIENNA SPIRO"
-      ],
-      "track_id": "5TD9DWILo3k2FG7GmxyXML",
-      "track_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-      "peak_rank": 21,
-      "days_on_chart": 13,
-      "streams": 3117214
-    },
-    {
-      "rank": 22,
-      "prev_rank": 23,
-      "change": {
-        "status": "up",
-        "delta": 1
+        "delta": 3
       },
       "title": "the cure",
       "artists": [
@@ -381,8 +329,60 @@
       "track_id": "55pBIZO1cqoldeqpp5WR7H",
       "track_url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
       "peak_rank": 1,
-      "days_on_chart": 213,
-      "streams": 3026708
+      "days_on_chart": 214,
+      "streams": 3271573
+    },
+    {
+      "rank": 20,
+      "prev_rank": 14,
+      "change": {
+        "status": "down",
+        "delta": -6
+      },
+      "title": "Happy Xmas (War Is Over) - Remastered 2010",
+      "artists": [
+        "John Lennon",
+        "Yoko Ono"
+      ],
+      "track_id": "27RYrbL6S02LNVhDWVl38b",
+      "track_url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
+      "peak_rank": 12,
+      "days_on_chart": 209,
+      "streams": 3241996
+    },
+    {
+      "rank": 21,
+      "prev_rank": 18,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "artists": [
+        "Nat King Cole"
+      ],
+      "track_id": "1fzIMn5fBCUIQuSYqc7VCw",
+      "track_url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
+      "peak_rank": 17,
+      "days_on_chart": 59,
+      "streams": 3179817
+    },
+    {
+      "rank": 22,
+      "prev_rank": 25,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "Babydoll",
+      "artists": [
+        "Jamie Miller"
+      ],
+      "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
+      "track_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+      "peak_rank": 6,
+      "days_on_chart": 79,
+      "streams": 3061970
     },
     {
       "rank": 23,
@@ -390,23 +390,6 @@
       "change": {
         "status": "up",
         "delta": 1
-      },
-      "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
-      "artists": [
-        "Paul McCartney"
-      ],
-      "track_id": "1SV1fxF65n9NhRHp3KlBuu",
-      "track_url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
-      "peak_rank": 14,
-      "days_on_chart": 194,
-      "streams": 2982999
-    },
-    {
-      "rank": 24,
-      "prev_rank": 21,
-      "change": {
-        "status": "down",
-        "delta": -3
       },
       "title": "Flower In A Hurricane",
       "artists": [
@@ -419,32 +402,118 @@
       "track_id": "4HCOHRCSQelz2GPX8iTamO",
       "track_url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
       "peak_rank": 1,
-      "days_on_chart": 52,
-      "streams": 2740513
+      "days_on_chart": 53,
+      "streams": 3060196
+    },
+    {
+      "rank": 24,
+      "prev_rank": 30,
+      "change": {
+        "status": "up",
+        "delta": 6
+      },
+      "title": "Housewife",
+      "artists": [
+        "Tate McRae"
+      ],
+      "track_id": "2sFepQNyl1WjpROruP8bJ0",
+      "track_url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
+      "peak_rank": 1,
+      "days_on_chart": 67,
+      "streams": 3012938
     },
     {
       "rank": 25,
-      "prev_rank": 22,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Babydoll",
-      "artists": [
-        "Jamie Miller"
-      ],
-      "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
-      "track_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
-      "peak_rank": 6,
-      "days_on_chart": 78,
-      "streams": 2739197
-    },
-    {
-      "rank": 26,
       "prev_rank": 28,
       "change": {
         "status": "up",
-        "delta": 2
+        "delta": 3
+      },
+      "title": "Ain't In LA",
+      "artists": [
+        "ADÉLA"
+      ],
+      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
+      "track_url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+      "peak_rank": 2,
+      "days_on_chart": 146,
+      "streams": 2933793
+    },
+    {
+      "rank": 26,
+      "prev_rank": 20,
+      "change": {
+        "status": "down",
+        "delta": -6
+      },
+      "title": "Merry Christmas Everyone",
+      "artists": [
+        "Shakin' Stevens"
+      ],
+      "track_id": "2TE4xW3ImvpltVU0cPcKUn",
+      "track_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+      "peak_rank": 16,
+      "days_on_chart": 268,
+      "streams": 2847796
+    },
+    {
+      "rank": 27,
+      "prev_rank": 23,
+      "change": {
+        "status": "down",
+        "delta": -4
+      },
+      "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "artists": [
+        "Paul McCartney"
+      ],
+      "track_id": "1SV1fxF65n9NhRHp3KlBuu",
+      "track_url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
+      "peak_rank": 14,
+      "days_on_chart": 195,
+      "streams": 2708190
+    },
+    {
+      "rank": 28,
+      "prev_rank": 38,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "back to friends",
+      "artists": [
+        "sombr"
+      ],
+      "track_id": "7qjZnBKE73H4Oxkopwulqe",
+      "track_url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
+      "peak_rank": 1,
+      "days_on_chart": 644,
+      "streams": 2615768
+    },
+    {
+      "rank": 29,
+      "prev_rank": 27,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "Santa, Can’t You Hear Me",
+      "artists": [
+        "Kelly Clarkson",
+        "Ariana Grande"
+      ],
+      "track_id": "2O3MQ6H3gjrIWDcpeTrikT",
+      "track_url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
+      "peak_rank": 27,
+      "days_on_chart": 113,
+      "streams": 2566781
+    },
+    {
+      "rank": 30,
+      "prev_rank": 26,
+      "change": {
+        "status": "down",
+        "delta": -4
       },
       "title": "Resenha 011",
       "artists": [
@@ -464,84 +533,49 @@
       "track_id": "5pgi3SjJBTZWKBZ7wj0ZCc",
       "track_url": "https://open.spotify.com/track/5pgi3SjJBTZWKBZ7wj0ZCc",
       "peak_rank": 24,
-      "days_on_chart": 20,
-      "streams": 2712147
-    },
-    {
-      "rank": 27,
-      "prev_rank": 29,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Santa, Can’t You Hear Me",
-      "artists": [
-        "Kelly Clarkson",
-        "Ariana Grande"
-      ],
-      "track_id": "2O3MQ6H3gjrIWDcpeTrikT",
-      "track_url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
-      "peak_rank": 27,
-      "days_on_chart": 112,
-      "streams": 2687090
-    },
-    {
-      "rank": 28,
-      "prev_rank": 26,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "Ain't In LA",
-      "artists": [
-        "ADÉLA"
-      ],
-      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
-      "track_url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
-      "peak_rank": 2,
-      "days_on_chart": 145,
-      "streams": 2686423
-    },
-    {
-      "rank": 29,
-      "prev_rank": 31,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Driving Home for Christmas - 2019 Remaster",
-      "artists": [
-        "Chris Rea"
-      ],
-      "track_id": "27qAMKrDdKEs8HDXcvR24R",
-      "track_url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
-      "peak_rank": 9,
-      "days_on_chart": 229,
-      "streams": 2674390
-    },
-    {
-      "rank": 30,
-      "prev_rank": 25,
-      "change": {
-        "status": "down",
-        "delta": -5
-      },
-      "title": "Housewife",
-      "artists": [
-        "Tate McRae"
-      ],
-      "track_id": "2sFepQNyl1WjpROruP8bJ0",
-      "track_url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
-      "peak_rank": 1,
-      "days_on_chart": 66,
-      "streams": 2658138
+      "days_on_chart": 21,
+      "streams": 2447442
     },
     {
       "rank": 31,
-      "prev_rank": 32,
+      "prev_rank": 39,
       "change": {
         "status": "up",
-        "delta": 1
+        "delta": 8
+      },
+      "title": "Earrings",
+      "artists": [
+        "Malcolm Todd"
+      ],
+      "track_id": "0eAuGrXyGFYwur9ARUe7LJ",
+      "track_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+      "peak_rank": 1,
+      "days_on_chart": 267,
+      "streams": 2431112
+    },
+    {
+      "rank": 32,
+      "prev_rank": 32,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "Deck The Hall - Remastered 1999",
+      "artists": [
+        "Nat King Cole"
+      ],
+      "track_id": "0gEB9vrVVCyXInp9BTY5Bf",
+      "track_url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
+      "peak_rank": 32,
+      "days_on_chart": 26,
+      "streams": 2416070
+    },
+    {
+      "rank": 33,
+      "prev_rank": 31,
+      "change": {
+        "status": "down",
+        "delta": -2
       },
       "title": "It's Beginning to Look a Lot Like Christmas",
       "artists": [
@@ -552,240 +586,15 @@
       "track_id": "2pXpURmn6zC5ZYDMms6fwa",
       "track_url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
       "peak_rank": 17,
-      "days_on_chart": 262,
-      "streams": 2582584
-    },
-    {
-      "rank": 32,
-      "prev_rank": 34,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Deck The Hall - Remastered 1999",
-      "artists": [
-        "Nat King Cole"
-      ],
-      "track_id": "0gEB9vrVVCyXInp9BTY5Bf",
-      "track_url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
-      "peak_rank": 32,
-      "days_on_chart": 25,
-      "streams": 2553265
-    },
-    {
-      "rank": 33,
-      "prev_rank": 36,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "Carol of the Bells",
-      "artists": [
-        "Mykola Dmytrovych Leontovych",
-        "John Williams"
-      ],
-      "track_id": "4tHqQMWSqmL6YjXwsqthDI",
-      "track_url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
-      "peak_rank": 22,
-      "days_on_chart": 147,
-      "streams": 2477265
+      "days_on_chart": 263,
+      "streams": 2405188
     },
     {
       "rank": 34,
-      "prev_rank": 35,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Do They Know It's Christmas? - 1984 Version",
-      "artists": [
-        "Band Aid"
-      ],
-      "track_id": "4Yg2w0P29BBBMixyeNjDtj",
-      "track_url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
-      "peak_rank": 3,
-      "days_on_chart": 346,
-      "streams": 2469876
-    },
-    {
-      "rank": 35,
-      "prev_rank": 37,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
-      "artists": [
-        "Eagles"
-      ],
-      "track_id": "3QIoEi8Enr9uHffwInGIsC",
-      "track_url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
-      "peak_rank": 19,
-      "days_on_chart": 109,
-      "streams": 2455134
-    },
-    {
-      "rank": 36,
-      "prev_rank": 30,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "Run Rudolph Run - Single Version",
-      "artists": [
-        "Chuck Berry"
-      ],
-      "track_id": "2pnPe4pJtq7689i5ydzvJJ",
-      "track_url": "https://open.spotify.com/track/2pnPe4pJtq7689i5ydzvJJ",
-      "peak_rank": 22,
-      "days_on_chart": 200,
-      "streams": 2420936
-    },
-    {
-      "rank": 37,
-      "prev_rank": 33,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "Step Into Christmas",
-      "artists": [
-        "Elton John"
-      ],
-      "track_id": "6sBWmE23q6xQHlnEZ8jYPT",
-      "track_url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
-      "peak_rank": 19,
-      "days_on_chart": 194,
-      "streams": 2377623
-    },
-    {
-      "rank": 38,
-      "prev_rank": 38,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "back to friends",
-      "artists": [
-        "sombr"
-      ],
-      "track_id": "7qjZnBKE73H4Oxkopwulqe",
-      "track_url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
-      "peak_rank": 1,
-      "days_on_chart": 643,
-      "streams": 2339586
-    },
-    {
-      "rank": 39,
       "prev_rank": 45,
       "change": {
         "status": "up",
-        "delta": 6
-      },
-      "title": "Earrings",
-      "artists": [
-        "Malcolm Todd"
-      ],
-      "track_id": "0eAuGrXyGFYwur9ARUe7LJ",
-      "track_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
-      "peak_rank": 1,
-      "days_on_chart": 266,
-      "streams": 2280396
-    },
-    {
-      "rank": 40,
-      "prev_rank": 39,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Olimpo",
-      "artists": [
-        "Neton Vega",
-        "Fuerza Regida"
-      ],
-      "track_id": "0vGKL7wzfkhzGEJScbYt7N",
-      "track_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
-      "peak_rank": 26,
-      "days_on_chart": 53,
-      "streams": 2214581
-    },
-    {
-      "rank": 41,
-      "prev_rank": 48,
-      "change": {
-        "status": "up",
-        "delta": 7
-      },
-      "title": "Merry Christmas",
-      "artists": [
-        "Ed Sheeran",
-        "Elton John"
-      ],
-      "track_id": "0hz5PNF2wejwUKCMpesQWt",
-      "track_url": "https://open.spotify.com/track/0hz5PNF2wejwUKCMpesQWt",
-      "peak_rank": 16,
-      "days_on_chart": 154,
-      "streams": 2193240
-    },
-    {
-      "rank": 42,
-      "prev_rank": 46,
-      "change": {
-        "status": "up",
-        "delta": 4
-      },
-      "title": "The One That Got Away",
-      "artists": [
-        "Katy Perry"
-      ],
-      "track_id": "2009X8GyWTqyxIdzAEYW6N",
-      "track_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
-      "peak_rank": 3,
-      "days_on_chart": 277,
-      "streams": 2188763
-    },
-    {
-      "rank": 43,
-      "prev_rank": 51,
-      "change": {
-        "status": "up",
-        "delta": 8
-      },
-      "title": "Fairytale of New York",
-      "artists": [
-        "The Pogues",
-        "Kirsty MacColl"
-      ],
-      "track_id": "3VTNVsTTu05dmTsVFrmGpK",
-      "track_url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
-      "peak_rank": 18,
-      "days_on_chart": 277,
-      "streams": 2187165
-    },
-    {
-      "rank": 44,
-      "prev_rank": 47,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "Treat You Better",
-      "artists": [
-        "Shawn Mendes"
-      ],
-      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
-      "track_url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd",
-      "peak_rank": 4,
-      "days_on_chart": 843,
-      "streams": 2184746
-    },
-    {
-      "rank": 45,
-      "prev_rank": 42,
-      "change": {
-        "status": "down",
-        "delta": -3
+        "delta": 11
       },
       "title": "Die With A Smile",
       "artists": [
@@ -795,15 +604,49 @@
       "track_id": "7so0lgd0zP2Sbgs2d7a1SZ",
       "track_url": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ",
       "peak_rank": 1,
-      "days_on_chart": 857,
-      "streams": 2178589
+      "days_on_chart": 858,
+      "streams": 2392024
     },
     {
-      "rank": 46,
-      "prev_rank": 41,
+      "rank": 35,
+      "prev_rank": 29,
       "change": {
         "status": "down",
-        "delta": -5
+        "delta": -6
+      },
+      "title": "Driving Home for Christmas - 2019 Remaster",
+      "artists": [
+        "Chris Rea"
+      ],
+      "track_id": "27qAMKrDdKEs8HDXcvR24R",
+      "track_url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
+      "peak_rank": 9,
+      "days_on_chart": 230,
+      "streams": 2389568
+    },
+    {
+      "rank": 36,
+      "prev_rank": 44,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "Treat You Better",
+      "artists": [
+        "Shawn Mendes"
+      ],
+      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
+      "track_url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd",
+      "peak_rank": 4,
+      "days_on_chart": 844,
+      "streams": 2389241
+    },
+    {
+      "rank": 37,
+      "prev_rank": 46,
+      "change": {
+        "status": "up",
+        "delta": 9
       },
       "title": "Nicole Kidman",
       "artists": [
@@ -812,15 +655,15 @@
       "track_id": "70cHKK8bHAfJrOGVnfRG9J",
       "track_url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
       "peak_rank": 2,
-      "days_on_chart": 108,
-      "streams": 2170550
+      "days_on_chart": 109,
+      "streams": 2376329
     },
     {
-      "rank": 47,
-      "prev_rank": 40,
+      "rank": 38,
+      "prev_rank": 47,
       "change": {
-        "status": "down",
-        "delta": -7
+        "status": "up",
+        "delta": 9
       },
       "title": "Beauty And A Beat",
       "artists": [
@@ -830,15 +673,118 @@
       "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
       "track_url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
       "peak_rank": 1,
-      "days_on_chart": 297,
-      "streams": 2169902
+      "days_on_chart": 298,
+      "streams": 2352481
     },
     {
-      "rank": 48,
-      "prev_rank": 44,
+      "rank": 39,
+      "prev_rank": 40,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "Olimpo",
+      "artists": [
+        "Neton Vega",
+        "Fuerza Regida"
+      ],
+      "track_id": "0vGKL7wzfkhzGEJScbYt7N",
+      "track_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
+      "peak_rank": 26,
+      "days_on_chart": 54,
+      "streams": 2347886
+    },
+    {
+      "rank": 40,
+      "prev_rank": 42,
+      "change": {
+        "status": "up",
+        "delta": 2
+      },
+      "title": "The One That Got Away",
+      "artists": [
+        "Katy Perry"
+      ],
+      "track_id": "2009X8GyWTqyxIdzAEYW6N",
+      "track_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
+      "peak_rank": 3,
+      "days_on_chart": 278,
+      "streams": 2335324
+    },
+    {
+      "rank": 41,
+      "prev_rank": 51,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "Iris",
+      "artists": [
+        "The Goo Goo Dolls"
+      ],
+      "track_id": "6Qyc6fS4DsZjB2mRW9DsQs",
+      "track_url": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
+      "peak_rank": 6,
+      "days_on_chart": 1194,
+      "streams": 2334295
+    },
+    {
+      "rank": 42,
+      "prev_rank": 35,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -7
+      },
+      "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
+      "artists": [
+        "Eagles"
+      ],
+      "track_id": "3QIoEi8Enr9uHffwInGIsC",
+      "track_url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+      "peak_rank": 19,
+      "days_on_chart": 110,
+      "streams": 2328601
+    },
+    {
+      "rank": 43,
+      "prev_rank": 34,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "Do They Know It's Christmas? - 1984 Version",
+      "artists": [
+        "Band Aid"
+      ],
+      "track_id": "4Yg2w0P29BBBMixyeNjDtj",
+      "track_url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
+      "peak_rank": 3,
+      "days_on_chart": 347,
+      "streams": 2322439
+    },
+    {
+      "rank": 44,
+      "prev_rank": 50,
+      "change": {
+        "status": "up",
+        "delta": 6
+      },
+      "title": "Man I Need",
+      "artists": [
+        "Olivia Dean"
+      ],
+      "track_id": "1qbmS6ep2hbBRaEZFpn7BX",
+      "track_url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+      "peak_rank": 2,
+      "days_on_chart": 489,
+      "streams": 2309578
+    },
+    {
+      "rank": 45,
+      "prev_rank": 48,
+      "change": {
+        "status": "up",
+        "delta": 3
       },
       "title": "Suzuki (from GTAVI: The Album)",
       "artists": [
@@ -848,15 +794,32 @@
       "track_id": "6VDw2mGBIa4csypjOhS6JT",
       "track_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
       "peak_rank": 5,
-      "days_on_chart": 63,
-      "streams": 2131795
+      "days_on_chart": 64,
+      "streams": 2307924
     },
     {
-      "rank": 49,
-      "prev_rank": 50,
+      "rank": 46,
+      "prev_rank": 36,
+      "change": {
+        "status": "down",
+        "delta": -10
+      },
+      "title": "Run Rudolph Run - Single Version",
+      "artists": [
+        "Chuck Berry"
+      ],
+      "track_id": "2pnPe4pJtq7689i5ydzvJJ",
+      "track_url": "https://open.spotify.com/track/2pnPe4pJtq7689i5ydzvJJ",
+      "peak_rank": 22,
+      "days_on_chart": 201,
+      "streams": 2294789
+    },
+    {
+      "rank": 47,
+      "prev_rank": 49,
       "change": {
         "status": "up",
-        "delta": 1
+        "delta": 2
       },
       "title": "Just Give Me a Reason",
       "artists": [
@@ -866,49 +829,204 @@
       "track_id": "1mKXFLRA179hdOWQBwUk9e",
       "track_url": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
       "peak_rank": 11,
-      "days_on_chart": 208,
-      "streams": 2103684
+      "days_on_chart": 209,
+      "streams": 2281347
+    },
+    {
+      "rank": 48,
+      "prev_rank": 37,
+      "change": {
+        "status": "down",
+        "delta": -11
+      },
+      "title": "Step Into Christmas",
+      "artists": [
+        "Elton John"
+      ],
+      "track_id": "6sBWmE23q6xQHlnEZ8jYPT",
+      "track_url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
+      "peak_rank": 19,
+      "days_on_chart": 195,
+      "streams": 2263920
+    },
+    {
+      "rank": 49,
+      "prev_rank": 56,
+      "change": {
+        "status": "up",
+        "delta": 7
+      },
+      "title": "Great Expectation",
+      "artists": [
+        "SIENNA SPIRO"
+      ],
+      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
+      "track_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
+      "peak_rank": 12,
+      "days_on_chart": 167,
+      "streams": 2216034
     },
     {
       "rank": 50,
-      "prev_rank": 43,
+      "prev_rank": 33,
       "change": {
         "status": "down",
-        "delta": -7
+        "delta": -17
       },
-      "title": "Man I Need",
+      "title": "Carol of the Bells",
       "artists": [
-        "Olivia Dean"
+        "Mykola Dmytrovych Leontovych",
+        "John Williams"
       ],
-      "track_id": "1qbmS6ep2hbBRaEZFpn7BX",
-      "track_url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
-      "peak_rank": 2,
-      "days_on_chart": 488,
-      "streams": 2097462
+      "track_id": "4tHqQMWSqmL6YjXwsqthDI",
+      "track_url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
+      "peak_rank": 22,
+      "days_on_chart": 148,
+      "streams": 2213727
     },
     {
       "rank": 51,
-      "prev_rank": 49,
+      "prev_rank": 57,
       "change": {
-        "status": "down",
-        "delta": -2
+        "status": "up",
+        "delta": 6
       },
-      "title": "Iris",
+      "title": "Sweater Weather",
       "artists": [
-        "The Goo Goo Dolls"
+        "The Neighbourhood"
       ],
-      "track_id": "6Qyc6fS4DsZjB2mRW9DsQs",
-      "track_url": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
-      "peak_rank": 6,
-      "days_on_chart": 1193,
-      "streams": 2096196
+      "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
+      "track_url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
+      "peak_rank": 10,
+      "days_on_chart": 2395,
+      "streams": 2208514
     },
     {
       "rank": 52,
-      "prev_rank": 53,
+      "prev_rank": 60,
       "change": {
         "status": "up",
-        "delta": 1
+        "delta": 8
+      },
+      "title": "stupid song",
+      "artists": [
+        "Olivia Rodrigo"
+      ],
+      "track_id": "49j6SvuvWfbEKZKzsHCdLJ",
+      "track_url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
+      "peak_rank": 1,
+      "days_on_chart": 193,
+      "streams": 2157851
+    },
+    {
+      "rank": 53,
+      "prev_rank": 58,
+      "change": {
+        "status": "up",
+        "delta": 5
+      },
+      "title": "I Wanna Be Yours",
+      "artists": [
+        "Arctic Monkeys"
+      ],
+      "track_id": "5XeFesFbtLpXzIVDNQP22n",
+      "track_url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
+      "peak_rank": 11,
+      "days_on_chart": 1629,
+      "streams": 2156193
+    },
+    {
+      "rank": 54,
+      "prev_rank": 66,
+      "change": {
+        "status": "up",
+        "delta": 12
+      },
+      "title": "Self Aware",
+      "artists": [
+        "Temper City"
+      ],
+      "track_id": "4qW3BbQAwZsrnu8a3ZRdyT",
+      "track_url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT",
+      "peak_rank": 5,
+      "days_on_chart": 260,
+      "streams": 2087284
+    },
+    {
+      "rank": 55,
+      "prev_rank": 63,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "Vuelve",
+      "artists": [
+        "Anuel AA"
+      ],
+      "track_id": "4ahIZE1DJMjXcbw2DbXn3l",
+      "track_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
+      "peak_rank": 18,
+      "days_on_chart": 33,
+      "streams": 2086077
+    },
+    {
+      "rank": 56,
+      "prev_rank": 55,
+      "change": {
+        "status": "down",
+        "delta": -1
+      },
+      "title": "Merry Christmas, Please Don't Call",
+      "artists": [
+        "Bleachers"
+      ],
+      "track_id": "0UOG0zUn7t8m8QcxfzR7AH",
+      "track_url": "https://open.spotify.com/track/0UOG0zUn7t8m8QcxfzR7AH",
+      "peak_rank": 55,
+      "days_on_chart": 41,
+      "streams": 2084860
+    },
+    {
+      "rank": 57,
+      "prev_rank": 65,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "Sailor Song",
+      "artists": [
+        "Gigi Perez"
+      ],
+      "track_id": "21IYMdzTrzSe191Cy5eMap",
+      "track_url": "https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap",
+      "peak_rank": 5,
+      "days_on_chart": 856,
+      "streams": 2059015
+    },
+    {
+      "rank": 58,
+      "prev_rank": 41,
+      "change": {
+        "status": "down",
+        "delta": -17
+      },
+      "title": "Merry Christmas",
+      "artists": [
+        "Ed Sheeran",
+        "Elton John"
+      ],
+      "track_id": "0hz5PNF2wejwUKCMpesQWt",
+      "track_url": "https://open.spotify.com/track/0hz5PNF2wejwUKCMpesQWt",
+      "peak_rank": 16,
+      "days_on_chart": 155,
+      "streams": 2051705
+    },
+    {
+      "rank": 59,
+      "prev_rank": 52,
+      "change": {
+        "status": "down",
+        "delta": -7
       },
       "title": "Hallelujah",
       "artists": [
@@ -917,15 +1035,135 @@
       "track_id": "550rQQCGkrTzvp4SfpOPzx",
       "track_url": "https://open.spotify.com/track/550rQQCGkrTzvp4SfpOPzx",
       "peak_rank": 31,
-      "days_on_chart": 145,
-      "streams": 2071000
+      "days_on_chart": 146,
+      "streams": 2049049
     },
     {
-      "rank": 53,
-      "prev_rank": 52,
+      "rank": 60,
+      "prev_rank": 64,
+      "change": {
+        "status": "up",
+        "delta": 4
+      },
+      "title": "So Easy (To Fall In Love)",
+      "artists": [
+        "Olivia Dean"
+      ],
+      "track_id": "6sGIMrtIzQjdzNndVxe397",
+      "track_url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+      "peak_rank": 5,
+      "days_on_chart": 451,
+      "streams": 2048909
+    },
+    {
+      "rank": 61,
+      "prev_rank": 43,
       "change": {
         "status": "down",
-        "delta": -1
+        "delta": -18
+      },
+      "title": "Fairytale of New York",
+      "artists": [
+        "The Pogues",
+        "Kirsty MacColl"
+      ],
+      "track_id": "3VTNVsTTu05dmTsVFrmGpK",
+      "track_url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
+      "peak_rank": 18,
+      "days_on_chart": 278,
+      "streams": 2047602
+    },
+    {
+      "rank": 62,
+      "prev_rank": 70,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "Babydoll",
+      "artists": [
+        "Dominic Fike"
+      ],
+      "track_id": "7yNf9YjeO5JXUE3JEBgnYc",
+      "track_url": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc",
+      "peak_rank": 1,
+      "days_on_chart": 394,
+      "streams": 1981741
+    },
+    {
+      "rank": 63,
+      "prev_rank": 72,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "deja vu",
+      "artists": [
+        "Olivia Rodrigo"
+      ],
+      "track_id": "6HU7h9RYOaPRFeh0R3UeAr",
+      "track_url": "https://open.spotify.com/track/6HU7h9RYOaPRFeh0R3UeAr",
+      "peak_rank": 3,
+      "days_on_chart": 706,
+      "streams": 1972689
+    },
+    {
+      "rank": 64,
+      "prev_rank": 71,
+      "change": {
+        "status": "up",
+        "delta": 7
+      },
+      "title": "Love Me Not",
+      "artists": [
+        "Ravyn Lenae"
+      ],
+      "track_id": "4WFgvKVfEhb3IUAFGrutTR",
+      "track_url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
+      "peak_rank": 5,
+      "days_on_chart": 643,
+      "streams": 1969175
+    },
+    {
+      "rank": 65,
+      "prev_rank": 83,
+      "change": {
+        "status": "up",
+        "delta": 18
+      },
+      "title": "Locked out of Heaven",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "track_id": "5g7sDjBhZ4I3gcFIpkrLuI",
+      "track_url": "https://open.spotify.com/track/5g7sDjBhZ4I3gcFIpkrLuI",
+      "peak_rank": 14,
+      "days_on_chart": 1823,
+      "streams": 1966877
+    },
+    {
+      "rank": 66,
+      "prev_rank": 96,
+      "change": {
+        "status": "up",
+        "delta": 30
+      },
+      "title": "Do I Wanna Know?",
+      "artists": [
+        "Arctic Monkeys"
+      ],
+      "track_id": "5FVd6KXrgO9B3JPmC8OPst",
+      "track_url": "https://open.spotify.com/track/5FVd6KXrgO9B3JPmC8OPst",
+      "peak_rank": 55,
+      "days_on_chart": 1523,
+      "streams": 1958899
+    },
+    {
+      "rank": 67,
+      "prev_rank": 53,
+      "change": {
+        "status": "down",
+        "delta": -14
       },
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artists": [
@@ -935,410 +1173,15 @@
       "track_id": "4kKdvXD0ez7jp1296JmAts",
       "track_url": "https://open.spotify.com/track/4kKdvXD0ez7jp1296JmAts",
       "peak_rank": 10,
-      "days_on_chart": 366,
-      "streams": 2069568
-    },
-    {
-      "rank": 54,
-      "prev_rank": 57,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "Blue Christmas",
-      "artists": [
-        "Elvis Presley"
-      ],
-      "track_id": "3QiAAp20rPC3dcAtKtMaqQ",
-      "track_url": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ",
-      "peak_rank": 14,
-      "days_on_chart": 283,
-      "streams": 2044031
-    },
-    {
-      "rank": 55,
-      "prev_rank": 60,
-      "change": {
-        "status": "up",
-        "delta": 5
-      },
-      "title": "Merry Christmas, Please Don't Call",
-      "artists": [
-        "Bleachers"
-      ],
-      "track_id": "0UOG0zUn7t8m8QcxfzR7AH",
-      "track_url": "https://open.spotify.com/track/0UOG0zUn7t8m8QcxfzR7AH",
-      "peak_rank": 55,
-      "days_on_chart": 40,
-      "streams": 2043808
-    },
-    {
-      "rank": 56,
-      "prev_rank": 54,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "Great Expectation",
-      "artists": [
-        "SIENNA SPIRO"
-      ],
-      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
-      "track_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
-      "peak_rank": 12,
-      "days_on_chart": 166,
-      "streams": 2012823
-    },
-    {
-      "rank": 57,
-      "prev_rank": 59,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Sweater Weather",
-      "artists": [
-        "The Neighbourhood"
-      ],
-      "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
-      "track_url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
-      "peak_rank": 10,
-      "days_on_chart": 2394,
-      "streams": 1998408
-    },
-    {
-      "rank": 58,
-      "prev_rank": 66,
-      "change": {
-        "status": "up",
-        "delta": 8
-      },
-      "title": "I Wanna Be Yours",
-      "artists": [
-        "Arctic Monkeys"
-      ],
-      "track_id": "5XeFesFbtLpXzIVDNQP22n",
-      "track_url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
-      "peak_rank": 11,
-      "days_on_chart": 1628,
-      "streams": 1991713
-    },
-    {
-      "rank": 59,
-      "prev_rank": 64,
-      "change": {
-        "status": "up",
-        "delta": 5
-      },
-      "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
-      "artists": [
-        "Bruce Springsteen"
-      ],
-      "track_id": "6s2wpWPFPAgKg2LXxi1Oee",
-      "track_url": "https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee",
-      "peak_rank": 25,
-      "days_on_chart": 116,
-      "streams": 1969859
-    },
-    {
-      "rank": 60,
-      "prev_rank": 56,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "stupid song",
-      "artists": [
-        "Olivia Rodrigo"
-      ],
-      "track_id": "49j6SvuvWfbEKZKzsHCdLJ",
-      "track_url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
-      "peak_rank": 1,
-      "days_on_chart": 192,
-      "streams": 1960419
-    },
-    {
-      "rank": 61,
-      "prev_rank": 63,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Jingle Bells - Remastered 1999",
-      "artists": [
-        "Frank Sinatra"
-      ],
-      "track_id": "4HEOgBHRCExyYVeTyrXsnL",
-      "track_url": "https://open.spotify.com/track/4HEOgBHRCExyYVeTyrXsnL",
-      "peak_rank": 25,
-      "days_on_chart": 148,
-      "streams": 1950425
-    },
-    {
-      "rank": 62,
-      "prev_rank": 62,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "White Christmas - 1947 Version",
-      "artists": [
-        "Bing Crosby",
-        "Ken Darby Singers",
-        "John Scott Trotter & His Orchestra"
-      ],
-      "track_id": "3XsaSIPWvM61RIFfeb0BBR",
-      "track_url": "https://open.spotify.com/track/3XsaSIPWvM61RIFfeb0BBR",
-      "peak_rank": 21,
-      "days_on_chart": 72,
-      "streams": 1936244
-    },
-    {
-      "rank": 63,
-      "prev_rank": 55,
-      "change": {
-        "status": "down",
-        "delta": -8
-      },
-      "title": "Vuelve",
-      "artists": [
-        "Anuel AA"
-      ],
-      "track_id": "4ahIZE1DJMjXcbw2DbXn3l",
-      "track_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
-      "peak_rank": 18,
-      "days_on_chart": 32,
-      "streams": 1923824
-    },
-    {
-      "rank": 64,
-      "prev_rank": 61,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "So Easy (To Fall In Love)",
-      "artists": [
-        "Olivia Dean"
-      ],
-      "track_id": "6sGIMrtIzQjdzNndVxe397",
-      "track_url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-      "peak_rank": 5,
-      "days_on_chart": 450,
-      "streams": 1892124
-    },
-    {
-      "rank": 65,
-      "prev_rank": 71,
-      "change": {
-        "status": "up",
-        "delta": 6
-      },
-      "title": "Sailor Song",
-      "artists": [
-        "Gigi Perez"
-      ],
-      "track_id": "21IYMdzTrzSe191Cy5eMap",
-      "track_url": "https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap",
-      "peak_rank": 5,
-      "days_on_chart": 855,
-      "streams": 1890474
-    },
-    {
-      "rank": 66,
-      "prev_rank": 67,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Self Aware",
-      "artists": [
-        "Temper City"
-      ],
-      "track_id": "4qW3BbQAwZsrnu8a3ZRdyT",
-      "track_url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT",
-      "peak_rank": 5,
-      "days_on_chart": 259,
-      "streams": 1873201
-    },
-    {
-      "rank": 67,
-      "prev_rank": 78,
-      "change": {
-        "status": "up",
-        "delta": 11
-      },
-      "title": "Have Yourself A Merry Little Christmas - Remastered",
-      "artists": [
-        "Frank Sinatra"
-      ],
-      "track_id": "2FPfeYlrbSBR8PwCU0zaqq",
-      "track_url": "https://open.spotify.com/track/2FPfeYlrbSBR8PwCU0zaqq",
-      "peak_rank": 29,
-      "days_on_chart": 87,
-      "streams": 1867809
+      "days_on_chart": 367,
+      "streams": 1953718
     },
     {
       "rank": 68,
-      "prev_rank": 73,
-      "change": {
-        "status": "up",
-        "delta": 5
-      },
-      "title": "Winter Wonderland",
-      "artists": [
-        "Laufey"
-      ],
-      "track_id": "6eODMWDVi22dpEZJoqg5h7",
-      "track_url": "https://open.spotify.com/track/6eODMWDVi22dpEZJoqg5h7",
-      "peak_rank": 34,
-      "days_on_chart": 44,
-      "streams": 1862359
-    },
-    {
-      "rank": 69,
-      "prev_rank": 65,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "You Make It Feel Like Christmas",
-      "artists": [
-        "Gwen Stefani",
-        "Blake Shelton"
-      ],
-      "track_id": "2OQ6a4CfUeYskpTTgyawyJ",
-      "track_url": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
-      "peak_rank": 38,
-      "days_on_chart": 121,
-      "streams": 1859506
-    },
-    {
-      "rank": 70,
-      "prev_rank": 69,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Babydoll",
-      "artists": [
-        "Dominic Fike"
-      ],
-      "track_id": "7yNf9YjeO5JXUE3JEBgnYc",
-      "track_url": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc",
-      "peak_rank": 1,
-      "days_on_chart": 393,
-      "streams": 1848129
-    },
-    {
-      "rank": 71,
-      "prev_rank": 72,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Love Me Not",
-      "artists": [
-        "Ravyn Lenae"
-      ],
-      "track_id": "4WFgvKVfEhb3IUAFGrutTR",
-      "track_url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
-      "peak_rank": 5,
-      "days_on_chart": 642,
-      "streams": 1841405
-    },
-    {
-      "rank": 72,
       "prev_rank": 77,
       "change": {
         "status": "up",
-        "delta": 5
-      },
-      "title": "deja vu",
-      "artists": [
-        "Olivia Rodrigo"
-      ],
-      "track_id": "6HU7h9RYOaPRFeh0R3UeAr",
-      "track_url": "https://open.spotify.com/track/6HU7h9RYOaPRFeh0R3UeAr",
-      "peak_rank": 3,
-      "days_on_chart": 705,
-      "streams": 1835776
-    },
-    {
-      "rank": 73,
-      "prev_rank": 58,
-      "change": {
-        "status": "down",
-        "delta": -15
-      },
-      "title": "Pós - Ao Vivo",
-      "artists": [
-        "Felipe e Rodrigo"
-      ],
-      "track_id": "2XCT6boK7AFba6av4NOIj7",
-      "track_url": "https://open.spotify.com/track/2XCT6boK7AFba6av4NOIj7",
-      "peak_rank": 7,
-      "days_on_chart": 73,
-      "streams": 1835506
-    },
-    {
-      "rank": 74,
-      "prev_rank": 82,
-      "change": {
-        "status": "up",
-        "delta": 8
-      },
-      "title": "Little Saint Nick - Stereo Version",
-      "artists": [
-        "The Beach Boys"
-      ],
-      "track_id": "13UjUPSn3ChD6935ZRNuic",
-      "track_url": "https://open.spotify.com/track/13UjUPSn3ChD6935ZRNuic",
-      "peak_rank": 74,
-      "days_on_chart": 15,
-      "streams": 1800895
-    },
-    {
-      "rank": 75,
-      "prev_rank": 85,
-      "change": {
-        "status": "up",
-        "delta": 10
-      },
-      "title": "Christmas (Baby Please Come Home)",
-      "artists": [
-        "Mariah Carey"
-      ],
-      "track_id": "3PIDciSFdrQxSQSihim3hN",
-      "track_url": "https://open.spotify.com/track/3PIDciSFdrQxSQSihim3hN",
-      "peak_rank": 31,
-      "days_on_chart": 153,
-      "streams": 1796134
-    },
-    {
-      "rank": 76,
-      "prev_rank": 88,
-      "change": {
-        "status": "up",
-        "delta": 12
-      },
-      "title": "Alfaaz",
-      "artists": [
-        "Hamza Malik",
-        "Zain Zohaib"
-      ],
-      "track_id": "0tW2gwaRzFQQrgr2UCO56G",
-      "track_url": "https://open.spotify.com/track/0tW2gwaRzFQQrgr2UCO56G",
-      "peak_rank": 26,
-      "days_on_chart": 78,
-      "streams": 1786557
-    },
-    {
-      "rank": 77,
-      "prev_rank": 80,
-      "change": {
-        "status": "up",
-        "delta": 3
+        "delta": 9
       },
       "title": "End of Beginning",
       "artists": [
@@ -1347,67 +1190,49 @@
       "track_id": "3qhlB30KknSejmIvZZLjOD",
       "track_url": "https://open.spotify.com/track/3qhlB30KknSejmIvZZLjOD",
       "peak_rank": 1,
-      "days_on_chart": 1038,
-      "streams": 1772468
+      "days_on_chart": 1039,
+      "streams": 1947684
     },
     {
-      "rank": 78,
+      "rank": 69,
       "prev_rank": 86,
       "change": {
         "status": "up",
-        "delta": 8
+        "delta": 17
       },
-      "title": "Mele Kalikimaka (Merry Christmas)",
+      "title": "Coming Up Roses",
       "artists": [
-        "Bing Crosby",
-        "The Andrews Sisters"
+        "Harry Styles"
       ],
-      "track_id": "04vLj9QUXoKdRlsp3gkURo",
-      "track_url": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo",
-      "peak_rank": 32,
-      "days_on_chart": 54,
-      "streams": 1771030
+      "track_id": "0QPdjsMOUhwouq1NS3HwfQ",
+      "track_url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
+      "peak_rank": 8,
+      "days_on_chart": 86,
+      "streams": 1945307
     },
     {
-      "rank": 79,
-      "prev_rank": 79,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "Like It's Christmas",
-      "artists": [
-        "Jonas Brothers"
-      ],
-      "track_id": "1OjmlSFuzYflWjSMTCyTJv",
-      "track_url": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv",
-      "peak_rank": 44,
-      "days_on_chart": 94,
-      "streams": 1766450
-    },
-    {
-      "rank": 80,
-      "prev_rank": 70,
+      "rank": 70,
+      "prev_rank": 54,
       "change": {
         "status": "down",
-        "delta": -10
+        "delta": -16
       },
-      "title": "Mr. Brightside",
+      "title": "Blue Christmas",
       "artists": [
-        "The Killers"
+        "Elvis Presley"
       ],
-      "track_id": "003vvx7Niy0yvhvHt4a68B",
-      "track_url": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B",
-      "peak_rank": 22,
-      "days_on_chart": 1956,
-      "streams": 1764369
+      "track_id": "3QiAAp20rPC3dcAtKtMaqQ",
+      "track_url": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ",
+      "peak_rank": 14,
+      "days_on_chart": 284,
+      "streams": 1943761
     },
     {
-      "rank": 81,
-      "prev_rank": 83,
+      "rank": 71,
+      "prev_rank": 81,
       "change": {
         "status": "up",
-        "delta": 2
+        "delta": 10
       },
       "title": "Creep",
       "artists": [
@@ -1416,15 +1241,32 @@
       "track_id": "70LcF31zb1H0PyJoS1Sx1r",
       "track_url": "https://open.spotify.com/track/70LcF31zb1H0PyJoS1Sx1r",
       "peak_rank": 22,
-      "days_on_chart": 1116,
-      "streams": 1744179
+      "days_on_chart": 1117,
+      "streams": 1928453
     },
     {
-      "rank": 82,
-      "prev_rank": 68,
+      "rank": 72,
+      "prev_rank": 91,
       "change": {
-        "status": "down",
-        "delta": -14
+        "status": "up",
+        "delta": 19
+      },
+      "title": "Sign of the Times",
+      "artists": [
+        "Harry Styles"
+      ],
+      "track_id": "5Ohxk2dO5COHF1krpoPigN",
+      "track_url": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
+      "peak_rank": 13,
+      "days_on_chart": 606,
+      "streams": 1909791
+    },
+    {
+      "rank": 73,
+      "prev_rank": 82,
+      "change": {
+        "status": "up",
+        "delta": 9
       },
       "title": "VOGUE",
       "artists": [
@@ -1435,8 +1277,166 @@
       "track_id": "0KZi2EIPlUGzm75Mcp9MGo",
       "track_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
       "peak_rank": 11,
-      "days_on_chart": 17,
-      "streams": 1742056
+      "days_on_chart": 18,
+      "streams": 1906812
+    },
+    {
+      "rank": 74,
+      "prev_rank": 80,
+      "change": {
+        "status": "up",
+        "delta": 6
+      },
+      "title": "Mr. Brightside",
+      "artists": [
+        "The Killers"
+      ],
+      "track_id": "003vvx7Niy0yvhvHt4a68B",
+      "track_url": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B",
+      "peak_rank": 22,
+      "days_on_chart": 1957,
+      "streams": 1892409
+    },
+    {
+      "rank": 75,
+      "prev_rank": 99,
+      "change": {
+        "status": "up",
+        "delta": 24
+      },
+      "title": "UNETHICAL",
+      "artists": [
+        "Faouzia"
+      ],
+      "track_id": "7G8EmDx7L5zRHb6rBJDqEG",
+      "track_url": "https://open.spotify.com/track/7G8EmDx7L5zRHb6rBJDqEG",
+      "peak_rank": 64,
+      "days_on_chart": 82,
+      "streams": 1867926
+    },
+    {
+      "rank": 76,
+      "prev_rank": 87,
+      "change": {
+        "status": "up",
+        "delta": 11
+      },
+      "title": "Every Breath You Take",
+      "artists": [
+        "The Police"
+      ],
+      "track_id": "1JSTJqkT5qHq8MDJnJbRE1",
+      "track_url": "https://open.spotify.com/track/1JSTJqkT5qHq8MDJnJbRE1",
+      "peak_rank": 6,
+      "days_on_chart": 1894,
+      "streams": 1866292
+    },
+    {
+      "rank": 77,
+      "prev_rank": 62,
+      "change": {
+        "status": "down",
+        "delta": -15
+      },
+      "title": "White Christmas - 1947 Version",
+      "artists": [
+        "Bing Crosby",
+        "Ken Darby Singers",
+        "John Scott Trotter & His Orchestra"
+      ],
+      "track_id": "3XsaSIPWvM61RIFfeb0BBR",
+      "track_url": "https://open.spotify.com/track/3XsaSIPWvM61RIFfeb0BBR",
+      "peak_rank": 21,
+      "days_on_chart": 73,
+      "streams": 1862080
+    },
+    {
+      "rank": 78,
+      "prev_rank": 61,
+      "change": {
+        "status": "down",
+        "delta": -17
+      },
+      "title": "Jingle Bells - Remastered 1999",
+      "artists": [
+        "Frank Sinatra"
+      ],
+      "track_id": "4HEOgBHRCExyYVeTyrXsnL",
+      "track_url": "https://open.spotify.com/track/4HEOgBHRCExyYVeTyrXsnL",
+      "peak_rank": 25,
+      "days_on_chart": 149,
+      "streams": 1846705
+    },
+    {
+      "rank": 79,
+      "prev_rank": 69,
+      "change": {
+        "status": "down",
+        "delta": -10
+      },
+      "title": "You Make It Feel Like Christmas",
+      "artists": [
+        "Gwen Stefani",
+        "Blake Shelton"
+      ],
+      "track_id": "2OQ6a4CfUeYskpTTgyawyJ",
+      "track_url": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
+      "peak_rank": 38,
+      "days_on_chart": 122,
+      "streams": 1840974
+    },
+    {
+      "rank": 80,
+      "prev_rank": 95,
+      "change": {
+        "status": "up",
+        "delta": 15
+      },
+      "title": "SWIM",
+      "artists": [
+        "BTS"
+      ],
+      "track_id": "68lbSrXDORS51pmyjZv712",
+      "track_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
+      "peak_rank": 1,
+      "days_on_chart": 277,
+      "streams": 1836539
+    },
+    {
+      "rank": 81,
+      "prev_rank": 90,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "One Of The Girls",
+      "artists": [
+        "The Weeknd",
+        "JENNIE",
+        "Lily-Rose Depp"
+      ],
+      "track_id": "7CyPwkp0oE8Ro9Dd5CUDjW",
+      "track_url": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW",
+      "peak_rank": 2,
+      "days_on_chart": 1171,
+      "streams": 1822089
+    },
+    {
+      "rank": 82,
+      "prev_rank": 102,
+      "change": {
+        "status": "up",
+        "delta": 20
+      },
+      "title": "Loser",
+      "artists": [
+        "Tame Impala"
+      ],
+      "track_id": "7bxaFZ1O3cHkgLKMsdC3xR",
+      "track_url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR",
+      "peak_rank": 1,
+      "days_on_chart": 144,
+      "streams": 1801023
     },
     {
       "rank": 83,
@@ -1445,22 +1445,39 @@
         "status": "down",
         "delta": -9
       },
-      "title": "Locked out of Heaven",
+      "title": "Little Saint Nick - Stereo Version",
       "artists": [
-        "Bruno Mars"
+        "The Beach Boys"
       ],
-      "track_id": "5g7sDjBhZ4I3gcFIpkrLuI",
-      "track_url": "https://open.spotify.com/track/5g7sDjBhZ4I3gcFIpkrLuI",
-      "peak_rank": 14,
-      "days_on_chart": 1822,
-      "streams": 1741597
+      "track_id": "13UjUPSn3ChD6935ZRNuic",
+      "track_url": "https://open.spotify.com/track/13UjUPSn3ChD6935ZRNuic",
+      "peak_rank": 74,
+      "days_on_chart": 16,
+      "streams": 1800285
     },
     {
       "rank": 84,
-      "prev_rank": 94,
+      "prev_rank": 67,
       "change": {
-        "status": "up",
-        "delta": 10
+        "status": "down",
+        "delta": -17
+      },
+      "title": "Have Yourself A Merry Little Christmas - Remastered",
+      "artists": [
+        "Frank Sinatra"
+      ],
+      "track_id": "2FPfeYlrbSBR8PwCU0zaqq",
+      "track_url": "https://open.spotify.com/track/2FPfeYlrbSBR8PwCU0zaqq",
+      "peak_rank": 29,
+      "days_on_chart": 88,
+      "streams": 1792195
+    },
+    {
+      "rank": 85,
+      "prev_rank": 84,
+      "change": {
+        "status": "down",
+        "delta": -1
       },
       "title": "Alice",
       "artists": [
@@ -1469,15 +1486,432 @@
       "track_id": "4VnWT9DFcirLS1w90neMmM",
       "track_url": "https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM",
       "peak_rank": 82,
-      "days_on_chart": 14,
-      "streams": 1738824
+      "days_on_chart": 15,
+      "streams": 1791482
     },
     {
-      "rank": 85,
-      "prev_rank": 84,
+      "rank": 86,
+      "prev_rank": 93,
+      "change": {
+        "status": "up",
+        "delta": 7
+      },
+      "title": "Choosin' Texas",
+      "artists": [
+        "Ella Langley"
+      ],
+      "track_id": "7scFxt9VhL4FJwuPSfRlfN",
+      "track_url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
+      "peak_rank": 8,
+      "days_on_chart": 355,
+      "streams": 1770400
+    },
+    {
+      "rank": 87,
+      "prev_rank": 105,
+      "change": {
+        "status": "up",
+        "delta": 18
+      },
+      "title": "Die On This Hill",
+      "artists": [
+        "SIENNA SPIRO"
+      ],
+      "track_id": "2gYTC8DsplN3RNdpdBcCOQ",
+      "track_url": "https://open.spotify.com/track/2gYTC8DsplN3RNdpdBcCOQ",
+      "peak_rank": 8,
+      "days_on_chart": 376,
+      "streams": 1769710
+    },
+    {
+      "rank": 88,
+      "prev_rank": 88,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "take me home (4 christmas)",
+      "artists": [
+        "Olivia Rodrigo"
+      ],
+      "track_id": "4UjYZS6Jbt3lee27qmiNOu",
+      "track_url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
+      "peak_rank": 42,
+      "days_on_chart": 20,
+      "streams": 1756990
+    },
+    {
+      "rank": 89,
+      "prev_rank": 79,
       "change": {
         "status": "down",
-        "delta": -1
+        "delta": -10
+      },
+      "title": "Like It's Christmas",
+      "artists": [
+        "Jonas Brothers"
+      ],
+      "track_id": "1OjmlSFuzYflWjSMTCyTJv",
+      "track_url": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv",
+      "peak_rank": 44,
+      "days_on_chart": 95,
+      "streams": 1755531
+    },
+    {
+      "rank": 90,
+      "prev_rank": 92,
+      "change": {
+        "status": "up",
+        "delta": 2
+      },
+      "title": "ATRAVESAO",
+      "artists": [
+        "Rey Quinto",
+        "Peso Pluma"
+      ],
+      "track_id": "6U7pLc5fR5ksO2Ljl7Bgjo",
+      "track_url": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo",
+      "peak_rank": 53,
+      "days_on_chart": 22,
+      "streams": 1750227
+    },
+    {
+      "rank": 91,
+      "prev_rank": 68,
+      "change": {
+        "status": "down",
+        "delta": -23
+      },
+      "title": "Winter Wonderland",
+      "artists": [
+        "Laufey"
+      ],
+      "track_id": "6eODMWDVi22dpEZJoqg5h7",
+      "track_url": "https://open.spotify.com/track/6eODMWDVi22dpEZJoqg5h7",
+      "peak_rank": 34,
+      "days_on_chart": 45,
+      "streams": 1743129
+    },
+    {
+      "rank": 92,
+      "prev_rank": 101,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "About You",
+      "artists": [
+        "The 1975"
+      ],
+      "track_id": "1fDFHXcykq4iw8Gg7s5hG9",
+      "track_url": "https://open.spotify.com/track/1fDFHXcykq4iw8Gg7s5hG9",
+      "peak_rank": 92,
+      "days_on_chart": 129,
+      "streams": 1742534
+    },
+    {
+      "rank": 93,
+      "prev_rank": 103,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "The Night We Met",
+      "artists": [
+        "Lord Huron"
+      ],
+      "track_id": "3hRV0jL3vUpRrcy398teAU",
+      "track_url": "https://open.spotify.com/track/3hRV0jL3vUpRrcy398teAU",
+      "peak_rank": 15,
+      "days_on_chart": 1602,
+      "streams": 1742330
+    },
+    {
+      "rank": 94,
+      "prev_rank": 76,
+      "change": {
+        "status": "down",
+        "delta": -18
+      },
+      "title": "Alfaaz",
+      "artists": [
+        "Hamza Malik",
+        "Zain Zohaib"
+      ],
+      "track_id": "0tW2gwaRzFQQrgr2UCO56G",
+      "track_url": "https://open.spotify.com/track/0tW2gwaRzFQQrgr2UCO56G",
+      "peak_rank": 26,
+      "days_on_chart": 79,
+      "streams": 1727085
+    },
+    {
+      "rank": 95,
+      "prev_rank": 75,
+      "change": {
+        "status": "down",
+        "delta": -20
+      },
+      "title": "Christmas (Baby Please Come Home)",
+      "artists": [
+        "Mariah Carey"
+      ],
+      "track_id": "3PIDciSFdrQxSQSihim3hN",
+      "track_url": "https://open.spotify.com/track/3PIDciSFdrQxSQSihim3hN",
+      "peak_rank": 31,
+      "days_on_chart": 154,
+      "streams": 1722872
+    },
+    {
+      "rank": 96,
+      "prev_rank": 119,
+      "change": {
+        "status": "up",
+        "delta": 23
+      },
+      "title": "Shotta's.",
+      "artists": [
+        "Season 25"
+      ],
+      "track_id": "1ApUYfDejOBvrTnar2Wyf3",
+      "track_url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3",
+      "peak_rank": 52,
+      "days_on_chart": 44,
+      "streams": 1718681
+    },
+    {
+      "rank": 97,
+      "prev_rank": 110,
+      "change": {
+        "status": "up",
+        "delta": 13
+      },
+      "title": "Ordinary",
+      "artists": [
+        "Alex Warren"
+      ],
+      "track_id": "2RkZ5LkEzeHGRsmDqKwmaJ",
+      "track_url": "https://open.spotify.com/track/2RkZ5LkEzeHGRsmDqKwmaJ",
+      "peak_rank": 1,
+      "days_on_chart": 683,
+      "streams": 1697927
+    },
+    {
+      "rank": 98,
+      "prev_rank": 108,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "Starboy",
+      "artists": [
+        "The Weeknd",
+        "Daft Punk"
+      ],
+      "track_id": "7MXVkk9YMctZqd1Srtv4MB",
+      "track_url": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
+      "peak_rank": 1,
+      "days_on_chart": 2370,
+      "streams": 1691979
+    },
+    {
+      "rank": 99,
+      "prev_rank": 107,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "artists": [
+        "CODE KUNST",
+        "Jung Kook"
+      ],
+      "track_id": "6DBSLZM0XwIeRtlb5RaFw7",
+      "track_url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
+      "peak_rank": 8,
+      "days_on_chart": 19,
+      "streams": 1691503
+    },
+    {
+      "rank": 100,
+      "prev_rank": 109,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "505",
+      "artists": [
+        "Arctic Monkeys"
+      ],
+      "track_id": "58ge6dfP91o9oXMzq3XkIS",
+      "track_url": "https://open.spotify.com/track/58ge6dfP91o9oXMzq3XkIS",
+      "peak_rank": 40,
+      "days_on_chart": 1812,
+      "streams": 1689745
+    },
+    {
+      "rank": 101,
+      "prev_rank": 78,
+      "change": {
+        "status": "down",
+        "delta": -23
+      },
+      "title": "Mele Kalikimaka (Merry Christmas)",
+      "artists": [
+        "Bing Crosby",
+        "The Andrews Sisters"
+      ],
+      "track_id": "04vLj9QUXoKdRlsp3gkURo",
+      "track_url": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo",
+      "peak_rank": 32,
+      "days_on_chart": 55,
+      "streams": 1675122
+    },
+    {
+      "rank": 102,
+      "prev_rank": 116,
+      "change": {
+        "status": "up",
+        "delta": 14
+      },
+      "title": "BIRDS OF A FEATHER",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "track_id": "6dOtVTDdiauQNBQEDOtlAB",
+      "track_url": "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB",
+      "peak_rank": 1,
+      "days_on_chart": 949,
+      "streams": 1657776
+    },
+    {
+      "rank": 103,
+      "prev_rank": 112,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "Raindance",
+      "artists": [
+        "Dave",
+        "Tems"
+      ],
+      "track_id": "3oTuTpF1F3A7rEC6RKsMRz",
+      "track_url": "https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz",
+      "peak_rank": 5,
+      "days_on_chart": 384,
+      "streams": 1655547
+    },
+    {
+      "rank": 104,
+      "prev_rank": 113,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "One Dance",
+      "artists": [
+        "Drake",
+        "Wizkid",
+        "Kyla"
+      ],
+      "track_id": "1zi7xx7UVEFkmKfv06H8x0",
+      "track_url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
+      "peak_rank": 1,
+      "days_on_chart": 2410,
+      "streams": 1655492
+    },
+    {
+      "rank": 105,
+      "prev_rank": 126,
+      "change": {
+        "status": "up",
+        "delta": 21
+      },
+      "title": "Bring Me To Life",
+      "artists": [
+        "Evanescence"
+      ],
+      "track_id": "0COqiPhxzoWICwFCS4eZcp",
+      "track_url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
+      "peak_rank": 41,
+      "days_on_chart": 616,
+      "streams": 1641661
+    },
+    {
+      "rank": 106,
+      "prev_rank": 89,
+      "change": {
+        "status": "down",
+        "delta": -17
+      },
+      "title": "Santa Baby",
+      "artists": [
+        "Eartha Kitt",
+        "Henri René and His Orchestra"
+      ],
+      "track_id": "3EO3fBZjoiiNPozbdplKJf",
+      "track_url": "https://open.spotify.com/track/3EO3fBZjoiiNPozbdplKJf",
+      "peak_rank": 86,
+      "days_on_chart": 16,
+      "streams": 1638624
+    },
+    {
+      "rank": 107,
+      "prev_rank": 120,
+      "change": {
+        "status": "up",
+        "delta": 13
+      },
+      "title": "hate that i made you love me",
+      "artists": [
+        "Ariana Grande"
+      ],
+      "track_id": "3iy2QuCtCzpWnR6tia39AB",
+      "track_url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
+      "peak_rank": 1,
+      "days_on_chart": 207,
+      "streams": 1634918
+    },
+    {
+      "rank": 108,
+      "prev_rank": 94,
+      "change": {
+        "status": "down",
+        "delta": -14
+      },
+      "title": "A Nonsense Christmas",
+      "artists": [
+        "Sabrina Carpenter"
+      ],
+      "track_id": "7yogx3TwxGwSxO2QITsT2q",
+      "track_url": "https://open.spotify.com/track/7yogx3TwxGwSxO2QITsT2q",
+      "peak_rank": 32,
+      "days_on_chart": 59,
+      "streams": 1620207
+    },
+    {
+      "rank": 109,
+      "prev_rank": 121,
+      "change": {
+        "status": "up",
+        "delta": 12
+      },
+      "title": "Sure Thing",
+      "artists": [
+        "Miguel"
+      ],
+      "track_id": "0JXXNGljqupsJaZsgSbMZV",
+      "track_url": "https://open.spotify.com/track/0JXXNGljqupsJaZsgSbMZV",
+      "peak_rank": 14,
+      "days_on_chart": 741,
+      "streams": 1615108
+    },
+    {
+      "rank": 110,
+      "prev_rank": 85,
+      "change": {
+        "status": "down",
+        "delta": -25
       },
       "title": "Resenha 062",
       "artists": [
@@ -1507,440 +1941,8 @@
       "track_id": "1D3LCb0GE9wFLBLm0jVrTV",
       "track_url": "https://open.spotify.com/track/1D3LCb0GE9wFLBLm0jVrTV",
       "peak_rank": 84,
-      "days_on_chart": 7,
-      "streams": 1722432
-    },
-    {
-      "rank": 86,
-      "prev_rank": 90,
-      "change": {
-        "status": "up",
-        "delta": 4
-      },
-      "title": "Coming Up Roses",
-      "artists": [
-        "Harry Styles"
-      ],
-      "track_id": "0QPdjsMOUhwouq1NS3HwfQ",
-      "track_url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
-      "peak_rank": 8,
-      "days_on_chart": 85,
-      "streams": 1721782
-    },
-    {
-      "rank": 87,
-      "prev_rank": 81,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "Every Breath You Take",
-      "artists": [
-        "The Police"
-      ],
-      "track_id": "1JSTJqkT5qHq8MDJnJbRE1",
-      "track_url": "https://open.spotify.com/track/1JSTJqkT5qHq8MDJnJbRE1",
-      "peak_rank": 6,
-      "days_on_chart": 1893,
-      "streams": 1721770
-    },
-    {
-      "rank": 88,
-      "prev_rank": 89,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "take me home (4 christmas)",
-      "artists": [
-        "Olivia Rodrigo"
-      ],
-      "track_id": "4UjYZS6Jbt3lee27qmiNOu",
-      "track_url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
-      "peak_rank": 42,
-      "days_on_chart": 19,
-      "streams": 1721540
-    },
-    {
-      "rank": 89,
-      "prev_rank": 92,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "Santa Baby",
-      "artists": [
-        "Eartha Kitt",
-        "Henri René and His Orchestra"
-      ],
-      "track_id": "3EO3fBZjoiiNPozbdplKJf",
-      "track_url": "https://open.spotify.com/track/3EO3fBZjoiiNPozbdplKJf",
-      "peak_rank": 86,
-      "days_on_chart": 15,
-      "streams": 1721480
-    },
-    {
-      "rank": 90,
-      "prev_rank": 91,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "One Of The Girls",
-      "artists": [
-        "The Weeknd",
-        "JENNIE",
-        "Lily-Rose Depp"
-      ],
-      "track_id": "7CyPwkp0oE8Ro9Dd5CUDjW",
-      "track_url": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW",
-      "peak_rank": 2,
-      "days_on_chart": 1170,
-      "streams": 1713730
-    },
-    {
-      "rank": 91,
-      "prev_rank": 87,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "Sign of the Times",
-      "artists": [
-        "Harry Styles"
-      ],
-      "track_id": "5Ohxk2dO5COHF1krpoPigN",
-      "track_url": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
-      "peak_rank": 13,
-      "days_on_chart": 605,
-      "streams": 1698867
-    },
-    {
-      "rank": 92,
-      "prev_rank": 75,
-      "change": {
-        "status": "down",
-        "delta": -17
-      },
-      "title": "ATRAVESAO",
-      "artists": [
-        "Rey Quinto",
-        "Peso Pluma"
-      ],
-      "track_id": "6U7pLc5fR5ksO2Ljl7Bgjo",
-      "track_url": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo",
-      "peak_rank": 53,
-      "days_on_chart": 21,
-      "streams": 1687697
-    },
-    {
-      "rank": 93,
-      "prev_rank": 76,
-      "change": {
-        "status": "down",
-        "delta": -17
-      },
-      "title": "Choosin' Texas",
-      "artists": [
-        "Ella Langley"
-      ],
-      "track_id": "7scFxt9VhL4FJwuPSfRlfN",
-      "track_url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
-      "peak_rank": 8,
-      "days_on_chart": 354,
-      "streams": 1675775
-    },
-    {
-      "rank": 94,
-      "prev_rank": 93,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "A Nonsense Christmas",
-      "artists": [
-        "Sabrina Carpenter"
-      ],
-      "track_id": "7yogx3TwxGwSxO2QITsT2q",
-      "track_url": "https://open.spotify.com/track/7yogx3TwxGwSxO2QITsT2q",
-      "peak_rank": 32,
-      "days_on_chart": 58,
-      "streams": 1660368
-    },
-    {
-      "rank": 95,
-      "prev_rank": 95,
-      "change": {
-        "status": "same",
-        "delta": 0
-      },
-      "title": "SWIM",
-      "artists": [
-        "BTS"
-      ],
-      "track_id": "68lbSrXDORS51pmyjZv712",
-      "track_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
-      "peak_rank": 1,
-      "days_on_chart": 276,
-      "streams": 1654293
-    },
-    {
-      "rank": 96,
-      "prev_rank": 110,
-      "change": {
-        "status": "up",
-        "delta": 14
-      },
-      "title": "Do I Wanna Know?",
-      "artists": [
-        "Arctic Monkeys"
-      ],
-      "track_id": "5FVd6KXrgO9B3JPmC8OPst",
-      "track_url": "https://open.spotify.com/track/5FVd6KXrgO9B3JPmC8OPst",
-      "peak_rank": 55,
-      "days_on_chart": 1522,
-      "streams": 1653523
-    },
-    {
-      "rank": 97,
-      "prev_rank": 103,
-      "change": {
-        "status": "up",
-        "delta": 6
-      },
-      "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
-      "artists": [
-        "Gene Autry"
-      ],
-      "track_id": "25leEEaz1gIpp7o21Fqyjo",
-      "track_url": "https://open.spotify.com/track/25leEEaz1gIpp7o21Fqyjo",
-      "peak_rank": 40,
-      "days_on_chart": 64,
-      "streams": 1653195
-    },
-    {
-      "rank": 98,
-      "prev_rank": 96,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "My Only Wish (This Year)",
-      "artists": [
-        "Britney Spears"
-      ],
-      "track_id": "0YWUHZPJVg4iujddsJDwhM",
-      "track_url": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM",
-      "peak_rank": 29,
-      "days_on_chart": 212,
-      "streams": 1624614
-    },
-    {
-      "rank": 99,
-      "prev_rank": 100,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "UNETHICAL",
-      "artists": [
-        "Faouzia"
-      ],
-      "track_id": "7G8EmDx7L5zRHb6rBJDqEG",
-      "track_url": "https://open.spotify.com/track/7G8EmDx7L5zRHb6rBJDqEG",
-      "peak_rank": 64,
-      "days_on_chart": 81,
-      "streams": 1624236
-    },
-    {
-      "rank": 100,
-      "prev_rank": 120,
-      "change": {
-        "status": "up",
-        "delta": 20
-      },
-      "title": "La Noche Perfecta",
-      "artists": [
-        "Fuerza Regida",
-        "Neton Vega"
-      ],
-      "track_id": "2PaVEv17Rf8KIHQwb98zqF",
-      "track_url": "https://open.spotify.com/track/2PaVEv17Rf8KIHQwb98zqF",
-      "peak_rank": 91,
-      "days_on_chart": 13,
-      "streams": 1619417
-    },
-    {
-      "rank": 101,
-      "prev_rank": 107,
-      "change": {
-        "status": "up",
-        "delta": 6
-      },
-      "title": "About You",
-      "artists": [
-        "The 1975"
-      ],
-      "track_id": "1fDFHXcykq4iw8Gg7s5hG9",
-      "track_url": "https://open.spotify.com/track/1fDFHXcykq4iw8Gg7s5hG9",
-      "peak_rank": 93,
-      "days_on_chart": 128,
-      "streams": 1619043
-    },
-    {
-      "rank": 102,
-      "prev_rank": 97,
-      "change": {
-        "status": "down",
-        "delta": -5
-      },
-      "title": "Loser",
-      "artists": [
-        "Tame Impala"
-      ],
-      "track_id": "7bxaFZ1O3cHkgLKMsdC3xR",
-      "track_url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR",
-      "peak_rank": 1,
-      "days_on_chart": 143,
-      "streams": 1618929
-    },
-    {
-      "rank": 103,
-      "prev_rank": 113,
-      "change": {
-        "status": "up",
-        "delta": 10
-      },
-      "title": "The Night We Met",
-      "artists": [
-        "Lord Huron"
-      ],
-      "track_id": "3hRV0jL3vUpRrcy398teAU",
-      "track_url": "https://open.spotify.com/track/3hRV0jL3vUpRrcy398teAU",
-      "peak_rank": 15,
-      "days_on_chart": 1601,
-      "streams": 1601590
-    },
-    {
-      "rank": 104,
-      "prev_rank": 109,
-      "change": {
-        "status": "up",
-        "delta": 5
-      },
-      "title": "This Christmas",
-      "artists": [
-        "Donny Hathaway"
-      ],
-      "track_id": "7MSYSOobsombc1mbDWFxtD",
-      "track_url": "https://open.spotify.com/track/7MSYSOobsombc1mbDWFxtD",
-      "peak_rank": 42,
-      "days_on_chart": 46,
-      "streams": 1582946
-    },
-    {
-      "rank": 105,
-      "prev_rank": 111,
-      "change": {
-        "status": "up",
-        "delta": 6
-      },
-      "title": "Die On This Hill",
-      "artists": [
-        "SIENNA SPIRO"
-      ],
-      "track_id": "2gYTC8DsplN3RNdpdBcCOQ",
-      "track_url": "https://open.spotify.com/track/2gYTC8DsplN3RNdpdBcCOQ",
-      "peak_rank": 8,
-      "days_on_chart": 375,
-      "streams": 1580904
-    },
-    {
-      "rank": 106,
-      "prev_rank": 104,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "A Holly Jolly Christmas - Single Version",
-      "artists": [
-        "Burl Ives"
-      ],
-      "track_id": "77khP2fIVhSW23NwxrRluh",
-      "track_url": "https://open.spotify.com/track/77khP2fIVhSW23NwxrRluh",
-      "peak_rank": 13,
-      "days_on_chart": 266,
-      "streams": 1580491
-    },
-    {
-      "rank": 107,
-      "prev_rank": 106,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Love is Blind (Feat. Jung Kook of BTS)",
-      "artists": [
-        "CODE KUNST",
-        "Jung Kook"
-      ],
-      "track_id": "6DBSLZM0XwIeRtlb5RaFw7",
-      "track_url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
-      "peak_rank": 8,
-      "days_on_chart": 18,
-      "streams": 1547603
-    },
-    {
-      "rank": 108,
-      "prev_rank": 105,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Starboy",
-      "artists": [
-        "The Weeknd",
-        "Daft Punk"
-      ],
-      "track_id": "7MXVkk9YMctZqd1Srtv4MB",
-      "track_url": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
-      "peak_rank": 1,
-      "days_on_chart": 2369,
-      "streams": 1545644
-    },
-    {
-      "rank": 109,
-      "prev_rank": 121,
-      "change": {
-        "status": "up",
-        "delta": 12
-      },
-      "title": "505",
-      "artists": [
-        "Arctic Monkeys"
-      ],
-      "track_id": "58ge6dfP91o9oXMzq3XkIS",
-      "track_url": "https://open.spotify.com/track/58ge6dfP91o9oXMzq3XkIS",
-      "peak_rank": 40,
-      "days_on_chart": 1811,
-      "streams": 1544036
-    },
-    {
-      "rank": 110,
-      "prev_rank": 99,
-      "change": {
-        "status": "down",
-        "delta": -11
-      },
-      "title": "Ordinary",
-      "artists": [
-        "Alex Warren"
-      ],
-      "track_id": "2RkZ5LkEzeHGRsmDqKwmaJ",
-      "track_url": "https://open.spotify.com/track/2RkZ5LkEzeHGRsmDqKwmaJ",
-      "peak_rank": 1,
-      "days_on_chart": 682,
-      "streams": 1531079
+      "days_on_chart": 8,
+      "streams": 1610277
     },
     {
       "rank": 111,
@@ -1949,59 +1951,39 @@
         "status": "up",
         "delta": 11
       },
-      "title": "Thank God It's Christmas",
+      "title": "Reflections",
       "artists": [
-        "Queen"
+        "The Neighbourhood"
       ],
-      "track_id": "2AEjZQblAZwdbcYA1qiexM",
-      "track_url": "https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM",
-      "peak_rank": 111,
-      "days_on_chart": 7,
-      "streams": 1529230
+      "track_id": "2xql0pid3EUwW38AsywxhV",
+      "track_url": "https://open.spotify.com/track/2xql0pid3EUwW38AsywxhV",
+      "peak_rank": 54,
+      "days_on_chart": 142,
+      "streams": 1605112
     },
     {
       "rank": 112,
-      "prev_rank": 108,
+      "prev_rank": 59,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -53
       },
-      "title": "Raindance",
+      "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
       "artists": [
-        "Dave",
-        "Tems"
+        "Bruce Springsteen"
       ],
-      "track_id": "3oTuTpF1F3A7rEC6RKsMRz",
-      "track_url": "https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz",
-      "peak_rank": 5,
-      "days_on_chart": 383,
-      "streams": 1524815
+      "track_id": "6s2wpWPFPAgKg2LXxi1Oee",
+      "track_url": "https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee",
+      "peak_rank": 25,
+      "days_on_chart": 117,
+      "streams": 1597100
     },
     {
       "rank": 113,
-      "prev_rank": 102,
+      "prev_rank": 114,
       "change": {
-        "status": "down",
-        "delta": -11
-      },
-      "title": "One Dance",
-      "artists": [
-        "Drake",
-        "Wizkid",
-        "Kyla"
-      ],
-      "track_id": "1zi7xx7UVEFkmKfv06H8x0",
-      "track_url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
-      "peak_rank": 1,
-      "days_on_chart": 2409,
-      "streams": 1520533
-    },
-    {
-      "rank": 114,
-      "prev_rank": 98,
-      "change": {
-        "status": "down",
-        "delta": -16
+        "status": "up",
+        "delta": 1
       },
       "title": "DtMF",
       "artists": [
@@ -2010,66 +1992,32 @@
       "track_id": "3sK8wGT43QFpWrvNQsrQya",
       "track_url": "https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya",
       "peak_rank": 1,
-      "days_on_chart": 715,
-      "streams": 1520445
+      "days_on_chart": 716,
+      "streams": 1594007
+    },
+    {
+      "rank": 114,
+      "prev_rank": 104,
+      "change": {
+        "status": "down",
+        "delta": -10
+      },
+      "title": "This Christmas",
+      "artists": [
+        "Donny Hathaway"
+      ],
+      "track_id": "7MSYSOobsombc1mbDWFxtD",
+      "track_url": "https://open.spotify.com/track/7MSYSOobsombc1mbDWFxtD",
+      "peak_rank": 42,
+      "days_on_chart": 47,
+      "streams": 1583466
     },
     {
       "rank": 115,
-      "prev_rank": 101,
-      "change": {
-        "status": "down",
-        "delta": -14
-      },
-      "title": "Billie Jean",
-      "artists": [
-        "Michael Jackson"
-      ],
-      "track_id": "7J1uxwnxfQLu4APicE5Rnj",
-      "track_url": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
-      "peak_rank": 1,
-      "days_on_chart": 637,
-      "streams": 1515804
-    },
-    {
-      "rank": 116,
-      "prev_rank": 114,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "BIRDS OF A FEATHER",
-      "artists": [
-        "Billie Eilish"
-      ],
-      "track_id": "6dOtVTDdiauQNBQEDOtlAB",
-      "track_url": "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB",
-      "peak_rank": 1,
-      "days_on_chart": 948,
-      "streams": 1504318
-    },
-    {
-      "rank": 117,
-      "prev_rank": 123,
+      "prev_rank": 118,
       "change": {
         "status": "up",
-        "delta": 6
-      },
-      "title": "Christmas Time Is Here - Vocal / Remastered 2026",
-      "artists": [
-        "Vince Guaraldi Trio"
-      ],
-      "track_id": "7blMiCmiTPxpFuJVHWfCi8",
-      "track_url": "https://open.spotify.com/track/7blMiCmiTPxpFuJVHWfCi8",
-      "peak_rank": 117,
-      "days_on_chart": 7,
-      "streams": 1486059
-    },
-    {
-      "rank": 118,
-      "prev_rank": 124,
-      "change": {
-        "status": "up",
-        "delta": 6
+        "delta": 3
       },
       "title": "Cinderella",
       "artists": [
@@ -2079,100 +2027,100 @@
       "track_id": "2lpygKqzPFtItQ4ss3cgfb",
       "track_url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
       "peak_rank": 18,
-      "days_on_chart": 215,
-      "streams": 1478625
+      "days_on_chart": 216,
+      "streams": 1574234
     },
     {
-      "rank": 119,
+      "rank": 116,
+      "prev_rank": 97,
+      "change": {
+        "status": "down",
+        "delta": -19
+      },
+      "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+      "artists": [
+        "Gene Autry"
+      ],
+      "track_id": "25leEEaz1gIpp7o21Fqyjo",
+      "track_url": "https://open.spotify.com/track/25leEEaz1gIpp7o21Fqyjo",
+      "peak_rank": 40,
+      "days_on_chart": 65,
+      "streams": 1571443
+    },
+    {
+      "rank": 117,
       "prev_rank": 115,
       "change": {
         "status": "down",
-        "delta": -4
+        "delta": -2
       },
-      "title": "Shotta's.",
+      "title": "Billie Jean",
       "artists": [
-        "Season 25"
+        "Michael Jackson"
       ],
-      "track_id": "1ApUYfDejOBvrTnar2Wyf3",
-      "track_url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3",
-      "peak_rank": 52,
-      "days_on_chart": 43,
-      "streams": 1473491
+      "track_id": "7J1uxwnxfQLu4APicE5Rnj",
+      "track_url": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
+      "peak_rank": 1,
+      "days_on_chart": 638,
+      "streams": 1561508
+    },
+    {
+      "rank": 118,
+      "prev_rank": 132,
+      "change": {
+        "status": "up",
+        "delta": 14
+      },
+      "title": "My Body Isn't Ready",
+      "artists": [
+        "sombr"
+      ],
+      "track_id": "79RJg6MqIJlBuedcMqB9F0",
+      "track_url": "https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0",
+      "peak_rank": 61,
+      "days_on_chart": 107,
+      "streams": 1558615
+    },
+    {
+      "rank": 119,
+      "prev_rank": 73,
+      "change": {
+        "status": "down",
+        "delta": -46
+      },
+      "title": "Pós - Ao Vivo",
+      "artists": [
+        "Felipe e Rodrigo"
+      ],
+      "track_id": "2XCT6boK7AFba6av4NOIj7",
+      "track_url": "https://open.spotify.com/track/2XCT6boK7AFba6av4NOIj7",
+      "peak_rank": 7,
+      "days_on_chart": 74,
+      "streams": 1549863
     },
     {
       "rank": 120,
-      "prev_rank": 117,
+      "prev_rank": 98,
       "change": {
         "status": "down",
-        "delta": -3
+        "delta": -22
       },
-      "title": "hate that i made you love me",
+      "title": "My Only Wish (This Year)",
       "artists": [
-        "Ariana Grande"
+        "Britney Spears"
       ],
-      "track_id": "3iy2QuCtCzpWnR6tia39AB",
-      "track_url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
-      "peak_rank": 1,
-      "days_on_chart": 206,
-      "streams": 1472101
+      "track_id": "0YWUHZPJVg4iujddsJDwhM",
+      "track_url": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM",
+      "peak_rank": 29,
+      "days_on_chart": 213,
+      "streams": 1534407
     },
     {
       "rank": 121,
-      "prev_rank": 118,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Sure Thing",
-      "artists": [
-        "Miguel"
-      ],
-      "track_id": "0JXXNGljqupsJaZsgSbMZV",
-      "track_url": "https://open.spotify.com/track/0JXXNGljqupsJaZsgSbMZV",
-      "peak_rank": 14,
-      "days_on_chart": 740,
-      "streams": 1469467
-    },
-    {
-      "rank": 122,
-      "prev_rank": 130,
-      "change": {
-        "status": "up",
-        "delta": 8
-      },
-      "title": "Reflections",
-      "artists": [
-        "The Neighbourhood"
-      ],
-      "track_id": "2xql0pid3EUwW38AsywxhV",
-      "track_url": "https://open.spotify.com/track/2xql0pid3EUwW38AsywxhV",
-      "peak_rank": 54,
-      "days_on_chart": 141,
-      "streams": 1461432
-    },
-    {
-      "rank": 123,
-      "prev_rank": 126,
+      "prev_rank": 124,
       "change": {
         "status": "up",
         "delta": 3
-      },
-      "title": "Risk It All",
-      "artists": [
-        "Bruno Mars"
-      ],
-      "track_id": "5y2ijHECwFYWqcAHKTZgzD",
-      "track_url": "https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD",
-      "peak_rank": 1,
-      "days_on_chart": 297,
-      "streams": 1446442
-    },
-    {
-      "rank": 124,
-      "prev_rank": 112,
-      "change": {
-        "status": "down",
-        "delta": -12
       },
       "title": "Cuando No Era Cantante RMX - Remix",
       "artists": [
@@ -2184,84 +2132,49 @@
       "track_id": "56V7nzrqr6Sq1uFym4odwa",
       "track_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
       "peak_rank": 39,
-      "days_on_chart": 167,
-      "streams": 1443426
+      "days_on_chart": 168,
+      "streams": 1532798
     },
     {
-      "rank": 125,
+      "rank": 122,
+      "prev_rank": 106,
+      "change": {
+        "status": "down",
+        "delta": -16
+      },
+      "title": "A Holly Jolly Christmas - Single Version",
+      "artists": [
+        "Burl Ives"
+      ],
+      "track_id": "77khP2fIVhSW23NwxrRluh",
+      "track_url": "https://open.spotify.com/track/77khP2fIVhSW23NwxrRluh",
+      "peak_rank": 13,
+      "days_on_chart": 267,
+      "streams": 1532196
+    },
+    {
+      "rank": 123,
+      "prev_rank": 123,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "Risk It All",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "track_id": "5y2ijHECwFYWqcAHKTZgzD",
+      "track_url": "https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD",
+      "peak_rank": 1,
+      "days_on_chart": 298,
+      "streams": 1527416
+    },
+    {
+      "rank": 124,
       "prev_rank": 129,
       "change": {
         "status": "up",
-        "delta": 4
-      },
-      "title": "Postinho de Gasolina",
-      "artists": [
-        "João Gustavo e Murilo",
-        "Grelo"
-      ],
-      "track_id": "4RuRAwMmuBxw4QsKeFVhxh",
-      "track_url": "https://open.spotify.com/track/4RuRAwMmuBxw4QsKeFVhxh",
-      "peak_rank": 25,
-      "days_on_chart": 81,
-      "streams": 1433914
-    },
-    {
-      "rank": 126,
-      "prev_rank": 116,
-      "change": {
-        "status": "down",
-        "delta": -10
-      },
-      "title": "Bring Me To Life",
-      "artists": [
-        "Evanescence"
-      ],
-      "track_id": "0COqiPhxzoWICwFCS4eZcp",
-      "track_url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
-      "peak_rank": 41,
-      "days_on_chart": 615,
-      "streams": 1430370
-    },
-    {
-      "rank": 127,
-      "prev_rank": 132,
-      "change": {
-        "status": "up",
         "delta": 5
-      },
-      "title": "Christmas Lights",
-      "artists": [
-        "Coldplay"
-      ],
-      "track_id": "4fzyvSu73BhGvi96p2zwjL",
-      "track_url": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL",
-      "peak_rank": 23,
-      "days_on_chart": 180,
-      "streams": 1394865
-    },
-    {
-      "rank": 128,
-      "prev_rank": 119,
-      "change": {
-        "status": "down",
-        "delta": -9
-      },
-      "title": "BAILE INoLVIDABLE",
-      "artists": [
-        "Bad Bunny"
-      ],
-      "track_id": "2lTm559tuIvatlT1u0JYG2",
-      "track_url": "https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2",
-      "peak_rank": 2,
-      "days_on_chart": 715,
-      "streams": 1390836
-    },
-    {
-      "rank": 129,
-      "prev_rank": 128,
-      "change": {
-        "status": "down",
-        "delta": -1
       },
       "title": "Wonderwall - Remastered",
       "artists": [
@@ -2270,15 +2183,549 @@
       "track_id": "5qqabIl2vWzo9ApSC317sa",
       "track_url": "https://open.spotify.com/track/5qqabIl2vWzo9ApSC317sa",
       "peak_rank": 1,
-      "days_on_chart": 1157,
-      "streams": 1388269
+      "days_on_chart": 1158,
+      "streams": 1515496
+    },
+    {
+      "rank": 125,
+      "prev_rank": 158,
+      "change": {
+        "status": "up",
+        "delta": 33
+      },
+      "title": "Music All Over Her Body",
+      "artists": [
+        "Finn Askew"
+      ],
+      "track_id": "6oR9Lb8TWwZ60ybem3SHF8",
+      "track_url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
+      "peak_rank": 125,
+      "days_on_chart": 8,
+      "streams": 1492345
+    },
+    {
+      "rank": 126,
+      "prev_rank": 128,
+      "change": {
+        "status": "up",
+        "delta": 2
+      },
+      "title": "BAILE INoLVIDABLE",
+      "artists": [
+        "Bad Bunny"
+      ],
+      "track_id": "2lTm559tuIvatlT1u0JYG2",
+      "track_url": "https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2",
+      "peak_rank": 2,
+      "days_on_chart": 716,
+      "streams": 1475865
+    },
+    {
+      "rank": 127,
+      "prev_rank": 143,
+      "change": {
+        "status": "up",
+        "delta": 16
+      },
+      "title": "Training Season",
+      "artists": [
+        "Dua Lipa"
+      ],
+      "track_id": "5b5cPscqVEMChvDqscVw26",
+      "track_url": "https://open.spotify.com/track/5b5cPscqVEMChvDqscVw26",
+      "peak_rank": 7,
+      "days_on_chart": 300,
+      "streams": 1470328
+    },
+    {
+      "rank": 128,
+      "prev_rank": 138,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "Smells Like Teen Spirit - Remastered",
+      "artists": [
+        "Nirvana"
+      ],
+      "track_id": "0gucTLf7trAf37Ua1uAyAu",
+      "track_url": "https://open.spotify.com/track/0gucTLf7trAf37Ua1uAyAu",
+      "peak_rank": 67,
+      "days_on_chart": 1002,
+      "streams": 1466455
+    },
+    {
+      "rank": 129,
+      "prev_rank": 146,
+      "change": {
+        "status": "up",
+        "delta": 17
+      },
+      "title": "The Fate of Ophelia",
+      "artists": [
+        "Taylor Swift"
+      ],
+      "track_id": "53iuhJlwXhSER5J2IYYv1W",
+      "track_url": "https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W",
+      "peak_rank": 1,
+      "days_on_chart": 445,
+      "streams": 1464644
     },
     {
       "rank": 130,
-      "prev_rank": 125,
+      "prev_rank": 139,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "Just the Way You Are",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "track_id": "7BqBn9nzAq8spo5e7cZ0dJ",
+      "track_url": "https://open.spotify.com/track/7BqBn9nzAq8spo5e7cZ0dJ",
+      "peak_rank": 24,
+      "days_on_chart": 1472,
+      "streams": 1461063
+    },
+    {
+      "rank": 131,
+      "prev_rank": 117,
       "change": {
         "status": "down",
-        "delta": -5
+        "delta": -14
+      },
+      "title": "Christmas Time Is Here - Vocal / Remastered 2026",
+      "artists": [
+        "Vince Guaraldi Trio"
+      ],
+      "track_id": "7blMiCmiTPxpFuJVHWfCi8",
+      "track_url": "https://open.spotify.com/track/7blMiCmiTPxpFuJVHWfCi8",
+      "peak_rank": 117,
+      "days_on_chart": 8,
+      "streams": 1446259
+    },
+    {
+      "rank": 132,
+      "prev_rank": 133,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "Apocalypse",
+      "artists": [
+        "Cigarettes After Sex"
+      ],
+      "track_id": "1oAwsWBovWRIp7qLMGPIet",
+      "track_url": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet",
+      "peak_rank": 44,
+      "days_on_chart": 1568,
+      "streams": 1432917
+    },
+    {
+      "rank": 133,
+      "prev_rank": 134,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "Love Options",
+      "artists": [
+        "BESTie"
+      ],
+      "track_id": "63gCdrDtZlt1PMIGrzYEqt",
+      "track_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
+      "peak_rank": 133,
+      "days_on_chart": 5,
+      "streams": 1431037
+    },
+    {
+      "rank": 134,
+      "prev_rank": 151,
+      "change": {
+        "status": "up",
+        "delta": 17
+      },
+      "title": "All The Stars",
+      "artists": [
+        "Kendrick Lamar",
+        "SZA"
+      ],
+      "track_id": "3GCdLUSnKSMJhs4Tj6CV3s",
+      "track_url": "https://open.spotify.com/track/3GCdLUSnKSMJhs4Tj6CV3s",
+      "peak_rank": 2,
+      "days_on_chart": 1290,
+      "streams": 1419432
+    },
+    {
+      "rank": 135,
+      "prev_rank": 142,
+      "change": {
+        "status": "up",
+        "delta": 7
+      },
+      "title": "WILDFLOWER",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "track_id": "3QaPy1KgI7nu9FJEQUgn6h",
+      "track_url": "https://open.spotify.com/track/3QaPy1KgI7nu9FJEQUgn6h",
+      "peak_rank": 8,
+      "days_on_chart": 949,
+      "streams": 1414000
+    },
+    {
+      "rank": 136,
+      "prev_rank": 152,
+      "change": {
+        "status": "up",
+        "delta": 16
+      },
+      "title": "Unforgettable",
+      "artists": [
+        "French Montana",
+        "Swae Lee"
+      ],
+      "track_id": "3B54sVLJ402zGa6Xm4YGNe",
+      "track_url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
+      "peak_rank": 3,
+      "days_on_chart": 1183,
+      "streams": 1402659
+    },
+    {
+      "rank": 137,
+      "prev_rank": 141,
+      "change": {
+        "status": "up",
+        "delta": 4
+      },
+      "title": "Dracula - JENNIE Remix",
+      "artists": [
+        "Tame Impala",
+        "JENNIE"
+      ],
+      "track_id": "5yvVYFDUpbnjcnRBgjwTzM",
+      "track_url": "https://open.spotify.com/track/5yvVYFDUpbnjcnRBgjwTzM",
+      "peak_rank": 7,
+      "days_on_chart": 311,
+      "streams": 1398296
+    },
+    {
+      "rank": 138,
+      "prev_rank": 148,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "drop dead",
+      "artists": [
+        "Olivia Rodrigo"
+      ],
+      "track_id": "3fRCAPMMZ8l8P9YKI6OCzD",
+      "track_url": "https://open.spotify.com/track/3fRCAPMMZ8l8P9YKI6OCzD",
+      "peak_rank": 1,
+      "days_on_chart": 249,
+      "streams": 1396191
+    },
+    {
+      "rank": 139,
+      "prev_rank": 147,
+      "change": {
+        "status": "up",
+        "delta": 8
+      },
+      "title": "Young And Beautiful",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "track_id": "2nMeu6UenVvwUktBCpLMK9",
+      "track_url": "https://open.spotify.com/track/2nMeu6UenVvwUktBCpLMK9",
+      "peak_rank": 74,
+      "days_on_chart": 575,
+      "streams": 1390623
+    },
+    {
+      "rank": 140,
+      "prev_rank": 157,
+      "change": {
+        "status": "up",
+        "delta": 17
+      },
+      "title": "Rein Me In",
+      "artists": [
+        "Sam Fender",
+        "Olivia Dean"
+      ],
+      "track_id": "0MUXBhPUDF8or0kfQ0EHwV",
+      "track_url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
+      "peak_rank": 45,
+      "days_on_chart": 298,
+      "streams": 1372568
+    },
+    {
+      "rank": 141,
+      "prev_rank": 144,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "Shape of You",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "track_id": "7qiZfU4dY1lWllzX7mPBI3",
+      "track_url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
+      "peak_rank": 1,
+      "days_on_chart": 3090,
+      "streams": 1354899
+    },
+    {
+      "rank": 142,
+      "prev_rank": 156,
+      "change": {
+        "status": "up",
+        "delta": 14
+      },
+      "title": "Beautiful Things",
+      "artists": [
+        "Benson Boone"
+      ],
+      "track_id": "3xkHsmpQCBMytMJNiDf3Ii",
+      "track_url": "https://open.spotify.com/track/3xkHsmpQCBMytMJNiDf3Ii",
+      "peak_rank": 1,
+      "days_on_chart": 1068,
+      "streams": 1353098
+    },
+    {
+      "rank": 143,
+      "prev_rank": 163,
+      "change": {
+        "status": "up",
+        "delta": 20
+      },
+      "title": "Riptide",
+      "artists": [
+        "Vance Joy"
+      ],
+      "track_id": "7yq4Qj7cqayVTp3FF9CWbm",
+      "track_url": "https://open.spotify.com/track/7yq4Qj7cqayVTp3FF9CWbm",
+      "peak_rank": 16,
+      "days_on_chart": 2861,
+      "streams": 1353038
+    },
+    {
+      "rank": 144,
+      "prev_rank": 153,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "2000 Miles - Spotify Singles Holiday",
+      "artists": [
+        "Freya Skye"
+      ],
+      "track_id": "1HftwnsmpwF97Q3hnbyYWg",
+      "track_url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg",
+      "peak_rank": 144,
+      "days_on_chart": 2,
+      "streams": 1352458
+    },
+    {
+      "rank": 145,
+      "prev_rank": 145,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "COQUETA",
+      "artists": [
+        "Fuerza Regida",
+        "Grupo Frontera"
+      ],
+      "track_id": "1PREzVLuDT6PSE9sej4wnV",
+      "track_url": "https://open.spotify.com/track/1PREzVLuDT6PSE9sej4wnV",
+      "peak_rank": 76,
+      "days_on_chart": 583,
+      "streams": 1347809
+    },
+    {
+      "rank": 146,
+      "prev_rank": 135,
+      "change": {
+        "status": "down",
+        "delta": -11
+      },
+      "title": "Dai Dai",
+      "artists": [
+        "Shakira",
+        "Burna Boy"
+      ],
+      "track_id": "0kosUz0jePvjiz4ctmR6wL",
+      "track_url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
+      "peak_rank": 1,
+      "days_on_chart": 215,
+      "streams": 1346155
+    },
+    {
+      "rank": 147,
+      "prev_rank": 161,
+      "change": {
+        "status": "up",
+        "delta": 14
+      },
+      "title": "Die For You",
+      "artists": [
+        "The Weeknd"
+      ],
+      "track_id": "2LBqCSwhJGcFQeTHMVGwy3",
+      "track_url": "https://open.spotify.com/track/2LBqCSwhJGcFQeTHMVGwy3",
+      "peak_rank": 9,
+      "days_on_chart": 1728,
+      "streams": 1339607
+    },
+    {
+      "rank": 148,
+      "prev_rank": 111,
+      "change": {
+        "status": "down",
+        "delta": -37
+      },
+      "title": "Thank God It's Christmas",
+      "artists": [
+        "Queen"
+      ],
+      "track_id": "2AEjZQblAZwdbcYA1qiexM",
+      "track_url": "https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM",
+      "peak_rank": 111,
+      "days_on_chart": 8,
+      "streams": 1334157
+    },
+    {
+      "rank": 149,
+      "prev_rank": 167,
+      "change": {
+        "status": "up",
+        "delta": 18
+      },
+      "title": "honeybee",
+      "artists": [
+        "Olivia Rodrigo"
+      ],
+      "track_id": "4kX7xkopoXZCfE1D6fNwl2",
+      "track_url": "https://open.spotify.com/track/4kX7xkopoXZCfE1D6fNwl2",
+      "peak_rank": 4,
+      "days_on_chart": 189,
+      "streams": 1329812
+    },
+    {
+      "rank": 150,
+      "prev_rank": 155,
+      "change": {
+        "status": "up",
+        "delta": 5
+      },
+      "title": "nothing",
+      "artists": [
+        "Steve Lacy"
+      ],
+      "track_id": "3lIHa4fUwNKOCSS5k3Za0i",
+      "track_url": "https://open.spotify.com/track/3lIHa4fUwNKOCSS5k3Za0i",
+      "peak_rank": 86,
+      "days_on_chart": 47,
+      "streams": 1323262
+    },
+    {
+      "rank": 151,
+      "prev_rank": 165,
+      "change": {
+        "status": "up",
+        "delta": 14
+      },
+      "title": "Let Me Love You",
+      "artists": [
+        "DJ Snake",
+        "Justin Bieber"
+      ],
+      "track_id": "4pdPtRcBmOSQDlJ3Fk945m",
+      "track_url": "https://open.spotify.com/track/4pdPtRcBmOSQDlJ3Fk945m",
+      "peak_rank": 2,
+      "days_on_chart": 1073,
+      "streams": 1322478
+    },
+    {
+      "rank": 152,
+      "prev_rank": 131,
+      "change": {
+        "status": "down",
+        "delta": -21
+      },
+      "title": "Es de Tejas",
+      "artists": [
+        "Fuerza Regida"
+      ],
+      "track_id": "0jPa3Wk3aChakJSsAJtq8n",
+      "track_url": "https://open.spotify.com/track/0jPa3Wk3aChakJSsAJtq8n",
+      "peak_rank": 131,
+      "days_on_chart": 11,
+      "streams": 1320633
+    },
+    {
+      "rank": 153,
+      "prev_rank": 127,
+      "change": {
+        "status": "down",
+        "delta": -26
+      },
+      "title": "Christmas Lights",
+      "artists": [
+        "Coldplay"
+      ],
+      "track_id": "4fzyvSu73BhGvi96p2zwjL",
+      "track_url": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL",
+      "peak_rank": 23,
+      "days_on_chart": 181,
+      "streams": 1309831
+    },
+    {
+      "rank": 154,
+      "prev_rank": 169,
+      "change": {
+        "status": "up",
+        "delta": 15
+      },
+      "title": "Blinding Lights",
+      "artists": [
+        "The Weeknd"
+      ],
+      "track_id": "0VjIjW4GlUZAMYd2vXMi3b",
+      "track_url": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
+      "peak_rank": 1,
+      "days_on_chart": 2574,
+      "streams": 1308589
+    },
+    {
+      "rank": 155,
+      "prev_rank": 137,
+      "change": {
+        "status": "down",
+        "delta": -18
+      },
+      "title": "Christmas Tree Farm",
+      "artists": [
+        "Taylor Swift"
+      ],
+      "track_id": "2mvabkN1i2gLnGAPUVdwek",
+      "track_url": "https://open.spotify.com/track/2mvabkN1i2gLnGAPUVdwek",
+      "peak_rank": 52,
+      "days_on_chart": 61,
+      "streams": 1307757
+    },
+    {
+      "rank": 156,
+      "prev_rank": 130,
+      "change": {
+        "status": "down",
+        "delta": -26
       },
       "title": "Resenha dos Amigos 4.0",
       "artists": [
@@ -2299,760 +2746,15 @@
       "track_id": "7xLy44zC4Ox0nCn4Orlwgu",
       "track_url": "https://open.spotify.com/track/7xLy44zC4Ox0nCn4Orlwgu",
       "peak_rank": 125,
-      "days_on_chart": 10,
-      "streams": 1367800
-    },
-    {
-      "rank": 131,
-      "prev_rank": 135,
-      "change": {
-        "status": "up",
-        "delta": 4
-      },
-      "title": "Es de Tejas",
-      "artists": [
-        "Fuerza Regida"
-      ],
-      "track_id": "0jPa3Wk3aChakJSsAJtq8n",
-      "track_url": "https://open.spotify.com/track/0jPa3Wk3aChakJSsAJtq8n",
-      "peak_rank": 131,
-      "days_on_chart": 10,
-      "streams": 1360342
-    },
-    {
-      "rank": 132,
-      "prev_rank": 133,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "My Body Isn't Ready",
-      "artists": [
-        "sombr"
-      ],
-      "track_id": "79RJg6MqIJlBuedcMqB9F0",
-      "track_url": "https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0",
-      "peak_rank": 61,
-      "days_on_chart": 106,
-      "streams": 1346068
-    },
-    {
-      "rank": 133,
-      "prev_rank": 150,
-      "change": {
-        "status": "up",
-        "delta": 17
-      },
-      "title": "Apocalypse",
-      "artists": [
-        "Cigarettes After Sex"
-      ],
-      "track_id": "1oAwsWBovWRIp7qLMGPIet",
-      "track_url": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet",
-      "peak_rank": 44,
-      "days_on_chart": 1567,
-      "streams": 1334735
-    },
-    {
-      "rank": 134,
-      "prev_rank": 154,
-      "change": {
-        "status": "up",
-        "delta": 20
-      },
-      "title": "Love Options",
-      "artists": [
-        "BESTie"
-      ],
-      "track_id": "63gCdrDtZlt1PMIGrzYEqt",
-      "track_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
-      "peak_rank": 134,
-      "days_on_chart": 4,
-      "streams": 1334578
-    },
-    {
-      "rank": 135,
-      "prev_rank": 127,
-      "change": {
-        "status": "down",
-        "delta": -8
-      },
-      "title": "Dai Dai",
-      "artists": [
-        "Shakira",
-        "Burna Boy"
-      ],
-      "track_id": "0kosUz0jePvjiz4ctmR6wL",
-      "track_url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
-      "peak_rank": 1,
-      "days_on_chart": 214,
-      "streams": 1319027
-    },
-    {
-      "rank": 136,
-      "prev_rank": 144,
-      "change": {
-        "status": "up",
-        "delta": 8
-      },
-      "title": "Rudolph The Red-Nosed Reindeer",
-      "artists": [
-        "Burl Ives"
-      ],
-      "track_id": "47otoIkhx3fkdivEXL5OB6",
-      "track_url": "https://open.spotify.com/track/47otoIkhx3fkdivEXL5OB6",
-      "peak_rank": 52,
-      "days_on_chart": 39,
-      "streams": 1315709
-    },
-    {
-      "rank": 137,
-      "prev_rank": 139,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Christmas Tree Farm",
-      "artists": [
-        "Taylor Swift"
-      ],
-      "track_id": "2mvabkN1i2gLnGAPUVdwek",
-      "track_url": "https://open.spotify.com/track/2mvabkN1i2gLnGAPUVdwek",
-      "peak_rank": 52,
-      "days_on_chart": 60,
-      "streams": 1313417
-    },
-    {
-      "rank": 138,
-      "prev_rank": 131,
-      "change": {
-        "status": "down",
-        "delta": -7
-      },
-      "title": "Smells Like Teen Spirit - Remastered",
-      "artists": [
-        "Nirvana"
-      ],
-      "track_id": "0gucTLf7trAf37Ua1uAyAu",
-      "track_url": "https://open.spotify.com/track/0gucTLf7trAf37Ua1uAyAu",
-      "peak_rank": 67,
-      "days_on_chart": 1001,
-      "streams": 1313385
-    },
-    {
-      "rank": 139,
-      "prev_rank": 138,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "Just the Way You Are",
-      "artists": [
-        "Bruno Mars"
-      ],
-      "track_id": "7BqBn9nzAq8spo5e7cZ0dJ",
-      "track_url": "https://open.spotify.com/track/7BqBn9nzAq8spo5e7cZ0dJ",
-      "peak_rank": 24,
-      "days_on_chart": 1471,
-      "streams": 1305942
-    },
-    {
-      "rank": 140,
-      "prev_rank": 149,
-      "change": {
-        "status": "up",
-        "delta": 9
-      },
-      "title": "The Christmas Song",
-      "artists": [
-        "Olivia Dean"
-      ],
-      "track_id": "4WRb5qAPnvMbUIrnjLaggC",
-      "track_url": "https://open.spotify.com/track/4WRb5qAPnvMbUIrnjLaggC",
-      "peak_rank": 131,
-      "days_on_chart": 3,
-      "streams": 1304102
-    },
-    {
-      "rank": 141,
-      "prev_rank": 134,
-      "change": {
-        "status": "down",
-        "delta": -7
-      },
-      "title": "Dracula - JENNIE Remix",
-      "artists": [
-        "Tame Impala",
-        "JENNIE"
-      ],
-      "track_id": "5yvVYFDUpbnjcnRBgjwTzM",
-      "track_url": "https://open.spotify.com/track/5yvVYFDUpbnjcnRBgjwTzM",
-      "peak_rank": 7,
-      "days_on_chart": 310,
-      "streams": 1296396
-    },
-    {
-      "rank": 142,
-      "prev_rank": 155,
-      "change": {
-        "status": "up",
-        "delta": 13
-      },
-      "title": "WILDFLOWER",
-      "artists": [
-        "Billie Eilish"
-      ],
-      "track_id": "3QaPy1KgI7nu9FJEQUgn6h",
-      "track_url": "https://open.spotify.com/track/3QaPy1KgI7nu9FJEQUgn6h",
-      "peak_rank": 8,
-      "days_on_chart": 948,
-      "streams": 1294730
-    },
-    {
-      "rank": 143,
-      "prev_rank": 146,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "Training Season",
-      "artists": [
-        "Dua Lipa"
-      ],
-      "track_id": "5b5cPscqVEMChvDqscVw26",
-      "track_url": "https://open.spotify.com/track/5b5cPscqVEMChvDqscVw26",
-      "peak_rank": 7,
-      "days_on_chart": 299,
-      "streams": 1294598
-    },
-    {
-      "rank": 144,
-      "prev_rank": 141,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Shape of You",
-      "artists": [
-        "Ed Sheeran"
-      ],
-      "track_id": "7qiZfU4dY1lWllzX7mPBI3",
-      "track_url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
-      "peak_rank": 1,
-      "days_on_chart": 3089,
-      "streams": 1282413
-    },
-    {
-      "rank": 145,
-      "prev_rank": 137,
-      "change": {
-        "status": "down",
-        "delta": -8
-      },
-      "title": "COQUETA",
-      "artists": [
-        "Fuerza Regida",
-        "Grupo Frontera"
-      ],
-      "track_id": "1PREzVLuDT6PSE9sej4wnV",
-      "track_url": "https://open.spotify.com/track/1PREzVLuDT6PSE9sej4wnV",
-      "peak_rank": 76,
-      "days_on_chart": 582,
-      "streams": 1281590
-    },
-    {
-      "rank": 146,
-      "prev_rank": 136,
-      "change": {
-        "status": "down",
-        "delta": -10
-      },
-      "title": "The Fate of Ophelia",
-      "artists": [
-        "Taylor Swift"
-      ],
-      "track_id": "53iuhJlwXhSER5J2IYYv1W",
-      "track_url": "https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W",
-      "peak_rank": 1,
-      "days_on_chart": 444,
-      "streams": 1279908
-    },
-    {
-      "rank": 147,
-      "prev_rank": 157,
-      "change": {
-        "status": "up",
-        "delta": 10
-      },
-      "title": "Young And Beautiful",
-      "artists": [
-        "Lana Del Rey"
-      ],
-      "track_id": "2nMeu6UenVvwUktBCpLMK9",
-      "track_url": "https://open.spotify.com/track/2nMeu6UenVvwUktBCpLMK9",
-      "peak_rank": 74,
-      "days_on_chart": 574,
-      "streams": 1267714
-    },
-    {
-      "rank": 148,
-      "prev_rank": 151,
-      "change": {
-        "status": "up",
-        "delta": 3
-      },
-      "title": "drop dead",
-      "artists": [
-        "Olivia Rodrigo"
-      ],
-      "track_id": "3fRCAPMMZ8l8P9YKI6OCzD",
-      "track_url": "https://open.spotify.com/track/3fRCAPMMZ8l8P9YKI6OCzD",
-      "peak_rank": 1,
-      "days_on_chart": 248,
-      "streams": 1259336
-    },
-    {
-      "rank": 149,
-      "prev_rank": 166,
-      "change": {
-        "status": "up",
-        "delta": 17
-      },
-      "title": "Jingle Bell Rock - Daryl's Version",
-      "artists": [
-        "Daryl Hall & John Oates"
-      ],
-      "track_id": "6pVW5LRWgeLaHudxauOTJU",
-      "track_url": "https://open.spotify.com/track/6pVW5LRWgeLaHudxauOTJU",
-      "peak_rank": 25,
-      "days_on_chart": 128,
-      "streams": 1258356
-    },
-    {
-      "rank": 150,
-      "prev_rank": 165,
-      "change": {
-        "status": "up",
-        "delta": 15
-      },
-      "title": "ako ang bagyo",
-      "artists": [
-        "SHEAN"
-      ],
-      "track_id": "1EqRuhrJZU5R7aeWyw1z8D",
-      "track_url": "https://open.spotify.com/track/1EqRuhrJZU5R7aeWyw1z8D",
-      "peak_rank": 57,
-      "days_on_chart": 56,
-      "streams": 1252373
-    },
-    {
-      "rank": 151,
-      "prev_rank": 147,
-      "change": {
-        "status": "down",
-        "delta": -4
-      },
-      "title": "All The Stars",
-      "artists": [
-        "Kendrick Lamar",
-        "SZA"
-      ],
-      "track_id": "3GCdLUSnKSMJhs4Tj6CV3s",
-      "track_url": "https://open.spotify.com/track/3GCdLUSnKSMJhs4Tj6CV3s",
-      "peak_rank": 2,
-      "days_on_chart": 1289,
-      "streams": 1252332
-    },
-    {
-      "rank": 152,
-      "prev_rank": 145,
-      "change": {
-        "status": "down",
-        "delta": -7
-      },
-      "title": "Unforgettable",
-      "artists": [
-        "French Montana",
-        "Swae Lee"
-      ],
-      "track_id": "3B54sVLJ402zGa6Xm4YGNe",
-      "track_url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
-      "peak_rank": 3,
-      "days_on_chart": 1182,
-      "streams": 1249940
-    },
-    {
-      "rank": 153,
-      "prev_rank": null,
-      "change": {
-        "status": "new",
-        "delta": null
-      },
-      "title": "2000 Miles - Spotify Singles Holiday",
-      "artists": [
-        "Freya Skye"
-      ],
-      "track_id": "1HftwnsmpwF97Q3hnbyYWg",
-      "track_url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg",
-      "peak_rank": 153,
-      "days_on_chart": 1,
-      "streams": 1248332
-    },
-    {
-      "rank": 154,
-      "prev_rank": 140,
-      "change": {
-        "status": "down",
-        "delta": -14
-      },
-      "title": "Geme Baixo",
-      "artists": [
-        "MC Jvila",
-        "Menor MC",
-        "Honaiser",
-        "DJ Dael",
-        "DJ JOÃO PEREIRA",
-        "G.A",
-        "Galdino"
-      ],
-      "track_id": "1YHEv0Afxh1TqrnuWtBENJ",
-      "track_url": "https://open.spotify.com/track/1YHEv0Afxh1TqrnuWtBENJ",
-      "peak_rank": 119,
-      "days_on_chart": 18,
-      "streams": 1246311
-    },
-    {
-      "rank": 155,
-      "prev_rank": 180,
-      "change": {
-        "status": "up",
-        "delta": 25
-      },
-      "title": "nothing",
-      "artists": [
-        "Steve Lacy"
-      ],
-      "track_id": "3lIHa4fUwNKOCSS5k3Za0i",
-      "track_url": "https://open.spotify.com/track/3lIHa4fUwNKOCSS5k3Za0i",
-      "peak_rank": 86,
-      "days_on_chart": 46,
-      "streams": 1241118
-    },
-    {
-      "rank": 156,
-      "prev_rank": 143,
-      "change": {
-        "status": "down",
-        "delta": -13
-      },
-      "title": "Beautiful Things",
-      "artists": [
-        "Benson Boone"
-      ],
-      "track_id": "3xkHsmpQCBMytMJNiDf3Ii",
-      "track_url": "https://open.spotify.com/track/3xkHsmpQCBMytMJNiDf3Ii",
-      "peak_rank": 1,
-      "days_on_chart": 1067,
-      "streams": 1233541
+      "days_on_chart": 11,
+      "streams": 1304813
     },
     {
       "rank": 157,
-      "prev_rank": 148,
-      "change": {
-        "status": "down",
-        "delta": -9
-      },
-      "title": "Rein Me In",
-      "artists": [
-        "Sam Fender",
-        "Olivia Dean"
-      ],
-      "track_id": "0MUXBhPUDF8or0kfQ0EHwV",
-      "track_url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
-      "peak_rank": 45,
-      "days_on_chart": 297,
-      "streams": 1227499
-    },
-    {
-      "rank": 158,
-      "prev_rank": 173,
+      "prev_rank": 174,
       "change": {
         "status": "up",
-        "delta": 15
-      },
-      "title": "Music All Over Her Body",
-      "artists": [
-        "Finn Askew"
-      ],
-      "track_id": "6oR9Lb8TWwZ60ybem3SHF8",
-      "track_url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
-      "peak_rank": 137,
-      "days_on_chart": 7,
-      "streams": 1226616
-    },
-    {
-      "rank": 159,
-      "prev_rank": 142,
-      "change": {
-        "status": "down",
-        "delta": -17
-      },
-      "title": "EoO",
-      "artists": [
-        "Bad Bunny"
-      ],
-      "track_id": "6J5kc12BW5HuP3d7C3vvx8",
-      "track_url": "https://open.spotify.com/track/6J5kc12BW5HuP3d7C3vvx8",
-      "peak_rank": 4,
-      "days_on_chart": 710,
-      "streams": 1224312
-    },
-    {
-      "rank": 160,
-      "prev_rank": 195,
-      "change": {
-        "status": "up",
-        "delta": 35
-      },
-      "title": "The Man Who Can't Be Moved",
-      "artists": [
-        "The Script"
-      ],
-      "track_id": "3nqqDo8CcCLke3ZoTgiOKf",
-      "track_url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
-      "peak_rank": 79,
-      "days_on_chart": 408,
-      "streams": 1221916
-    },
-    {
-      "rank": 161,
-      "prev_rank": 163,
-      "change": {
-        "status": "up",
-        "delta": 2
-      },
-      "title": "Die For You",
-      "artists": [
-        "The Weeknd"
-      ],
-      "track_id": "2LBqCSwhJGcFQeTHMVGwy3",
-      "track_url": "https://open.spotify.com/track/2LBqCSwhJGcFQeTHMVGwy3",
-      "peak_rank": 9,
-      "days_on_chart": 1727,
-      "streams": 1221800
-    },
-    {
-      "rank": 162,
-      "prev_rank": 161,
-      "change": {
-        "status": "down",
-        "delta": -1
-      },
-      "title": "체포하겠어",
-      "artists": [
-        "ILLIT"
-      ],
-      "track_id": "30T1Q5lsYzCEKzifUWwFWM",
-      "track_url": "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM",
-      "peak_rank": 69,
-      "days_on_chart": 38,
-      "streams": 1220874
-    },
-    {
-      "rank": 163,
-      "prev_rank": 152,
-      "change": {
-        "status": "down",
-        "delta": -11
-      },
-      "title": "Riptide",
-      "artists": [
-        "Vance Joy"
-      ],
-      "track_id": "7yq4Qj7cqayVTp3FF9CWbm",
-      "track_url": "https://open.spotify.com/track/7yq4Qj7cqayVTp3FF9CWbm",
-      "peak_rank": 16,
-      "days_on_chart": 2860,
-      "streams": 1217109
-    },
-    {
-      "rank": 164,
-      "prev_rank": 153,
-      "change": {
-        "status": "down",
-        "delta": -11
-      },
-      "title": "Amor",
-      "artists": [
-        "Emmanuel Cortes"
-      ],
-      "track_id": "6r6IPuFvUX72kQGc9b46rk",
-      "track_url": "https://open.spotify.com/track/6r6IPuFvUX72kQGc9b46rk",
-      "peak_rank": 75,
-      "days_on_chart": 186,
-      "streams": 1216251
-    },
-    {
-      "rank": 165,
-      "prev_rank": 159,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "Let Me Love You",
-      "artists": [
-        "DJ Snake",
-        "Justin Bieber"
-      ],
-      "track_id": "4pdPtRcBmOSQDlJ3Fk945m",
-      "track_url": "https://open.spotify.com/track/4pdPtRcBmOSQDlJ3Fk945m",
-      "peak_rank": 2,
-      "days_on_chart": 1072,
-      "streams": 1215579
-    },
-    {
-      "rank": 166,
-      "prev_rank": 175,
-      "change": {
-        "status": "up",
-        "delta": 9
-      },
-      "title": "I Saw Mommy Kissing Santa Claus",
-      "artists": [
-        "The Jackson 5"
-      ],
-      "track_id": "3lkYS3iMpWMVpaJ0yJAFrJ",
-      "track_url": "https://open.spotify.com/track/3lkYS3iMpWMVpaJ0yJAFrJ",
-      "peak_rank": 36,
-      "days_on_chart": 46,
-      "streams": 1206570
-    },
-    {
-      "rank": 167,
-      "prev_rank": 196,
-      "change": {
-        "status": "up",
-        "delta": 29
-      },
-      "title": "honeybee",
-      "artists": [
-        "Olivia Rodrigo"
-      ],
-      "track_id": "4kX7xkopoXZCfE1D6fNwl2",
-      "track_url": "https://open.spotify.com/track/4kX7xkopoXZCfE1D6fNwl2",
-      "peak_rank": 4,
-      "days_on_chart": 188,
-      "streams": 1196763
-    },
-    {
-      "rank": 168,
-      "prev_rank": 191,
-      "change": {
-        "status": "up",
-        "delta": 23
-      },
-      "title": "Do You Hear What I Hear? - Remastered 2006",
-      "artists": [
-        "Bing Crosby"
-      ],
-      "track_id": "4cQ9ucRx0brWky04cw1Mxr",
-      "track_url": "https://open.spotify.com/track/4cQ9ucRx0brWky04cw1Mxr",
-      "peak_rank": 51,
-      "days_on_chart": 13,
-      "streams": 1193682
-    },
-    {
-      "rank": 169,
-      "prev_rank": 156,
-      "change": {
-        "status": "down",
-        "delta": -13
-      },
-      "title": "Blinding Lights",
-      "artists": [
-        "The Weeknd"
-      ],
-      "track_id": "0VjIjW4GlUZAMYd2vXMi3b",
-      "track_url": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
-      "peak_rank": 1,
-      "days_on_chart": 2573,
-      "streams": 1193346
-    },
-    {
-      "rank": 170,
-      "prev_rank": 193,
-      "change": {
-        "status": "up",
-        "delta": 23
-      },
-      "title": "See You Again",
-      "artists": [
-        "Tyler, The Creator",
-        "Kali Uchis"
-      ],
-      "track_id": "7KA4W4McWYRpgf0fWsJZWB",
-      "track_url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
-      "peak_rank": 13,
-      "days_on_chart": 1339,
-      "streams": 1185525
-    },
-    {
-      "rank": 171,
-      "prev_rank": 168,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Have You Ever Seen The Rain",
-      "artists": [
-        "Creedence Clearwater Revival"
-      ],
-      "track_id": "2LawezPeJhN4AWuSB0GtAU",
-      "track_url": "https://open.spotify.com/track/2LawezPeJhN4AWuSB0GtAU",
-      "peak_rank": 58,
-      "days_on_chart": 663,
-      "streams": 1175990
-    },
-    {
-      "rank": 172,
-      "prev_rank": 170,
-      "change": {
-        "status": "down",
-        "delta": -2
-      },
-      "title": "Feel Good Inc",
-      "artists": [
-        "Gorillaz"
-      ],
-      "track_id": "0d28khcov6AiegSCpG5TuT",
-      "track_url": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
-      "peak_rank": 39,
-      "days_on_chart": 713,
-      "streams": 1172180
-    },
-    {
-      "rank": 173,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Good Looking",
-      "artists": [
-        "Suki Waterhouse"
-      ],
-      "track_id": "026wpXkLAjImiWOzzcJBHj",
-      "track_url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
-      "peak_rank": 155,
-      "days_on_chart": 10,
-      "streams": 1168239
-    },
-    {
-      "rank": 174,
-      "prev_rank": 160,
-      "change": {
-        "status": "down",
-        "delta": -14
+        "delta": 17
       },
       "title": "Counting Stars",
       "artists": [
@@ -3061,314 +2763,32 @@
       "track_id": "2tpWsVSb9UEmDRxAl1zhX1",
       "track_url": "https://open.spotify.com/track/2tpWsVSb9UEmDRxAl1zhX1",
       "peak_rank": 31,
-      "days_on_chart": 2767,
-      "streams": 1167930
+      "days_on_chart": 2768,
+      "streams": 1304736
     },
     {
-      "rank": 175,
-      "prev_rank": 172,
-      "change": {
-        "status": "down",
-        "delta": -3
-      },
-      "title": "Dreams - 2001 Remaster",
-      "artists": [
-        "Fleetwood Mac"
-      ],
-      "track_id": "53qkszfgztIvkFyF31GfdQ",
-      "track_url": "https://open.spotify.com/track/53qkszfgztIvkFyF31GfdQ",
-      "peak_rank": 43,
-      "days_on_chart": 252,
-      "streams": 1156902
-    },
-    {
-      "rank": 176,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Who Knows",
-      "artists": [
-        "Daniel Caesar"
-      ],
-      "track_id": "6DH13QYXK7lKkYHSU88N48",
-      "track_url": "https://open.spotify.com/track/6DH13QYXK7lKkYHSU88N48",
-      "peak_rank": 51,
-      "days_on_chart": 253,
-      "streams": 1151769
-    },
-    {
-      "rank": 177,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Let Down",
-      "artists": [
-        "Radiohead"
-      ],
-      "track_id": "2fuYa3Lx06QQJAm0MjztKr",
-      "track_url": "https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr",
-      "peak_rank": 49,
-      "days_on_chart": 443,
-      "streams": 1150655
-    },
-    {
-      "rank": 178,
-      "prev_rank": 197,
+      "rank": 158,
+      "prev_rank": 160,
       "change": {
         "status": "up",
-        "delta": 19
+        "delta": 2
       },
-      "title": "What Christmas Means To Me",
+      "title": "The Man Who Can't Be Moved",
       "artists": [
-        "Stevie Wonder"
+        "The Script"
       ],
-      "track_id": "1V0qqWBbIWt8hlAjxTZedR",
-      "track_url": "https://open.spotify.com/track/1V0qqWBbIWt8hlAjxTZedR",
-      "peak_rank": 42,
-      "days_on_chart": 49,
-      "streams": 1149297
+      "track_id": "3nqqDo8CcCLke3ZoTgiOKf",
+      "track_url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
+      "peak_rank": 79,
+      "days_on_chart": 409,
+      "streams": 1299836
     },
     {
-      "rank": 179,
-      "prev_rank": 187,
+      "rank": 159,
+      "prev_rank": 192,
       "change": {
         "status": "up",
-        "delta": 8
-      },
-      "title": "Into You",
-      "artists": [
-        "Ariana Grande"
-      ],
-      "track_id": "7yHEDfrJNd0zWOfXwydNH0",
-      "track_url": "https://open.spotify.com/track/7yHEDfrJNd0zWOfXwydNH0",
-      "peak_rank": 12,
-      "days_on_chart": 548,
-      "streams": 1148405
-    },
-    {
-      "rank": 180,
-      "prev_rank": 171,
-      "change": {
-        "status": "down",
-        "delta": -9
-      },
-      "title": "Beat It",
-      "artists": [
-        "Michael Jackson"
-      ],
-      "track_id": "3BovdzfaX4jb5KFQwoPfAw",
-      "track_url": "https://open.spotify.com/track/3BovdzfaX4jb5KFQwoPfAw",
-      "peak_rank": 5,
-      "days_on_chart": 260,
-      "streams": 1146896
-    },
-    {
-      "rank": 181,
-      "prev_rank": 167,
-      "change": {
-        "status": "down",
-        "delta": -14
-      },
-      "title": "On The Floor",
-      "artists": [
-        "Jennifer Lopez",
-        "Pitbull"
-      ],
-      "track_id": "3C0nOe05EIt1390bVABLyN",
-      "track_url": "https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN",
-      "peak_rank": 21,
-      "days_on_chart": 209,
-      "streams": 1145773
-    },
-    {
-      "rank": 182,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Linger - Remastered 2026",
-      "artists": [
-        "The Cranberries"
-      ],
-      "track_id": "1WYrTfvKjQYaYfVziGG1ET",
-      "track_url": "https://open.spotify.com/track/1WYrTfvKjQYaYfVziGG1ET",
-      "peak_rank": 68,
-      "days_on_chart": 82,
-      "streams": 1139297
-    },
-    {
-      "rank": 183,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Closer",
-      "artists": [
-        "The Chainsmokers",
-        "Halsey"
-      ],
-      "track_id": "7BKLCZ1jbUBVqRi2FVlTVw",
-      "track_url": "https://open.spotify.com/track/7BKLCZ1jbUBVqRi2FVlTVw",
-      "peak_rank": 1,
-      "days_on_chart": 2022,
-      "streams": 1132522
-    },
-    {
-      "rank": 184,
-      "prev_rank": 198,
-      "change": {
-        "status": "up",
-        "delta": 14
-      },
-      "title": "The Reason",
-      "artists": [
-        "Hoobastank"
-      ],
-      "track_id": "5B5eTk7DF8KVp1zpQoY1XY",
-      "track_url": "https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY",
-      "peak_rank": 105,
-      "days_on_chart": 66,
-      "streams": 1127777
-    },
-    {
-      "rank": 185,
-      "prev_rank": 164,
-      "change": {
-        "status": "down",
-        "delta": -21
-      },
-      "title": "Don't Stop The Music",
-      "artists": [
-        "Rihanna"
-      ],
-      "track_id": "1Jo0Zg7XlrA6z0mFTZVdkn",
-      "track_url": "https://open.spotify.com/track/1Jo0Zg7XlrA6z0mFTZVdkn",
-      "peak_rank": 56,
-      "days_on_chart": 386,
-      "streams": 1127250
-    },
-    {
-      "rank": 186,
-      "prev_rank": 158,
-      "change": {
-        "status": "down",
-        "delta": -28
-      },
-      "title": "Si Antes Te Hubiera Conocido",
-      "artists": [
-        "KAROL G"
-      ],
-      "track_id": "6WatFBLVB0x077xWeoVc2k",
-      "track_url": "https://open.spotify.com/track/6WatFBLVB0x077xWeoVc2k",
-      "peak_rank": 4,
-      "days_on_chart": 856,
-      "streams": 1126195
-    },
-    {
-      "rank": 187,
-      "prev_rank": 181,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "Viva La Vida",
-      "artists": [
-        "Coldplay"
-      ],
-      "track_id": "1mea3bSkSGXuIRvnydlB5b",
-      "track_url": "https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b",
-      "peak_rank": 27,
-      "days_on_chart": 1603,
-      "streams": 1125518
-    },
-    {
-      "rank": 188,
-      "prev_rank": 182,
-      "change": {
-        "status": "down",
-        "delta": -6
-      },
-      "title": "Zombie - 2025 Remastered",
-      "artists": [
-        "The Cranberries"
-      ],
-      "track_id": "3gjHnylel3PTRpjS44ocqr",
-      "track_url": "https://open.spotify.com/track/3gjHnylel3PTRpjS44ocqr",
-      "peak_rank": 49,
-      "days_on_chart": 101,
-      "streams": 1125037
-    },
-    {
-      "rank": 189,
-      "prev_rank": 190,
-      "change": {
-        "status": "up",
-        "delta": 1
-      },
-      "title": "Resenha dos Amigos 2.0 ( Especial )",
-      "artists": [
-        "DG e Batidão Stronda",
-        "Iguzin",
-        "DLIMA7",
-        "Bernardo Gomes",
-        "Ana Liz",
-        "Sofia Reis",
-        "Davi Motta",
-        "Camila Miranda"
-      ],
-      "track_id": "7wW8HwFnKatnDBIFmbOLc5",
-      "track_url": "https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5",
-      "peak_rank": 145,
-      "days_on_chart": 7,
-      "streams": 1123194
-    },
-    {
-      "rank": 190,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Yellow",
-      "artists": [
-        "Coldplay"
-      ],
-      "track_id": "3AJwUDP919kvQ9QcozQPxg",
-      "track_url": "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg",
-      "peak_rank": 15,
-      "days_on_chart": 2177,
-      "streams": 1122507
-    },
-    {
-      "rank": 191,
-      "prev_rank": 177,
-      "change": {
-        "status": "down",
-        "delta": -14
-      },
-      "title": "Tu Boda",
-      "artists": [
-        "Oscar Maydon",
-        "Fuerza Regida"
-      ],
-      "track_id": "1cOboCuWYI2osTOfolMRS6",
-      "track_url": "https://open.spotify.com/track/1cOboCuWYI2osTOfolMRS6",
-      "peak_rank": 4,
-      "days_on_chart": 304,
-      "streams": 1122050
-    },
-    {
-      "rank": 192,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
+        "delta": 33
       },
       "title": "My Moon My Man",
       "artists": [
@@ -3377,194 +2797,151 @@
       "track_id": "3VYSKGBdjbGC4owpHULCPe",
       "track_url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe",
       "peak_rank": 60,
-      "days_on_chart": 24,
-      "streams": 1121026
+      "days_on_chart": 25,
+      "streams": 1296731
     },
     {
-      "rank": 193,
-      "prev_rank": 169,
+      "rank": 160,
+      "prev_rank": 159,
       "change": {
         "status": "down",
-        "delta": -24
+        "delta": -1
       },
-      "title": "Flash (Minha Mente) 💠",
+      "title": "EoO",
       "artists": [
-        "Hugo & Guilherme",
-        "Zé Vaqueiro"
+        "Bad Bunny"
       ],
-      "track_id": "4mTwKZPVhgWs6olQWxtUEG",
-      "track_url": "https://open.spotify.com/track/4mTwKZPVhgWs6olQWxtUEG",
-      "peak_rank": 88,
-      "days_on_chart": 8,
-      "streams": 1120767
+      "track_id": "6J5kc12BW5HuP3d7C3vvx8",
+      "track_url": "https://open.spotify.com/track/6J5kc12BW5HuP3d7C3vvx8",
+      "peak_rank": 4,
+      "days_on_chart": 711,
+      "streams": 1295384
     },
     {
-      "rank": 194,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Somewhere Only We Know",
-      "artists": [
-        "Keane"
-      ],
-      "track_id": "0ll8uFnc0nANY35E0Lfxvg",
-      "track_url": "https://open.spotify.com/track/0ll8uFnc0nANY35E0Lfxvg",
-      "peak_rank": 60,
-      "days_on_chart": 1449,
-      "streams": 1114427
-    },
-    {
-      "rank": 195,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Don't Dream It's Over",
-      "artists": [
-        "Crowded House"
-      ],
-      "track_id": "7G7tgVYORlDuVprcYHuFJh",
-      "track_url": "https://open.spotify.com/track/7G7tgVYORlDuVprcYHuFJh",
-      "peak_rank": 102,
-      "days_on_chart": 19,
-      "streams": 1114085
-    },
-    {
-      "rank": 196,
-      "prev_rank": null,
-      "change": {
-        "status": "re-entry",
-        "delta": null
-      },
-      "title": "Merry Christmas, Happy Holidays",
-      "artists": [
-        "*NSYNC"
-      ],
-      "track_id": "15coTBAzEN1bOeipoNDZAR",
-      "track_url": "https://open.spotify.com/track/15coTBAzEN1bOeipoNDZAR",
-      "peak_rank": 61,
-      "days_on_chart": 47,
-      "streams": 1112865
-    },
-    {
-      "rank": 197,
-      "prev_rank": null,
-      "change": {
-        "status": "new",
-        "delta": null
-      },
-      "title": "Joy To The World - Remastered 1999",
-      "artists": [
-        "Nat King Cole"
-      ],
-      "track_id": "65YvxGS3GVnqDFjLCt5HUV",
-      "track_url": "https://open.spotify.com/track/65YvxGS3GVnqDFjLCt5HUV",
-      "peak_rank": 197,
-      "days_on_chart": 1,
-      "streams": 1112345
-    },
-    {
-      "rank": 198,
-      "prev_rank": 183,
-      "change": {
-        "status": "down",
-        "delta": -15
-      },
-      "title": "No Scrubs",
-      "artists": [
-        "TLC"
-      ],
-      "track_id": "1KGi9sZVMeszgZOWivFpxs",
-      "track_url": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
-      "peak_rank": 47,
-      "days_on_chart": 108,
-      "streams": 1112043
-    },
-    {
-      "rank": 199,
-      "prev_rank": 174,
-      "change": {
-        "status": "down",
-        "delta": -25
-      },
-      "title": "Sexo Nama",
-      "artists": [
-        "Anuel AA",
-        "De La Rose"
-      ],
-      "track_id": "0quNm8c3QIzX86qnIXp5in",
-      "track_url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
-      "peak_rank": 12,
-      "days_on_chart": 24,
-      "streams": 1108614
-    },
-    {
-      "rank": 200,
-      "prev_rank": 179,
-      "change": {
-        "status": "down",
-        "delta": -21
-      },
-      "title": "OLIVIA LA FLAKA",
-      "artists": [
-        "Natanael Cano",
-        "Tito Double P",
-        "Victor Mendivil",
-        "Ovi"
-      ],
-      "track_id": "6756nr1dYiw5aNLSgIHNOI",
-      "track_url": "https://open.spotify.com/track/6756nr1dYiw5aNLSgIHNOI",
-      "peak_rank": 26,
-      "days_on_chart": 51,
-      "streams": 1107964
-    }
-  ],
-  "new_entries": [
-    {
-      "rank": 153,
-      "prev_rank": null,
-      "change": {
-        "status": "new",
-        "delta": null
-      },
-      "title": "2000 Miles - Spotify Singles Holiday",
-      "artists": [
-        "Freya Skye"
-      ],
-      "track_id": "1HftwnsmpwF97Q3hnbyYWg",
-      "track_url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg",
-      "peak_rank": 153,
-      "days_on_chart": 1,
-      "streams": 1248332
-    },
-    {
-      "rank": 197,
-      "prev_rank": null,
-      "change": {
-        "status": "new",
-        "delta": null
-      },
-      "title": "Joy To The World - Remastered 1999",
-      "artists": [
-        "Nat King Cole"
-      ],
-      "track_id": "65YvxGS3GVnqDFjLCt5HUV",
-      "track_url": "https://open.spotify.com/track/65YvxGS3GVnqDFjLCt5HUV",
-      "peak_rank": 197,
-      "days_on_chart": 1,
-      "streams": 1112345
-    }
-  ],
-  "top_climbers": [
-    {
-      "rank": 100,
-      "prev_rank": 120,
+      "rank": 161,
+      "prev_rank": 184,
       "change": {
         "status": "up",
-        "delta": 20
+        "delta": 23
+      },
+      "title": "The Reason",
+      "artists": [
+        "Hoobastank"
+      ],
+      "track_id": "5B5eTk7DF8KVp1zpQoY1XY",
+      "track_url": "https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY",
+      "peak_rank": 105,
+      "days_on_chart": 67,
+      "streams": 1294196
+    },
+    {
+      "rank": 162,
+      "prev_rank": 136,
+      "change": {
+        "status": "down",
+        "delta": -26
+      },
+      "title": "Rudolph The Red-Nosed Reindeer",
+      "artists": [
+        "Burl Ives"
+      ],
+      "track_id": "47otoIkhx3fkdivEXL5OB6",
+      "track_url": "https://open.spotify.com/track/47otoIkhx3fkdivEXL5OB6",
+      "peak_rank": 52,
+      "days_on_chart": 40,
+      "streams": 1293690
+    },
+    {
+      "rank": 163,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "In the End",
+      "artists": [
+        "Linkin Park"
+      ],
+      "track_id": "60a0Rd6pjrkxjPbaKzXjfq",
+      "track_url": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq",
+      "peak_rank": 8,
+      "days_on_chart": 1284,
+      "streams": 1284818
+    },
+    {
+      "rank": 164,
+      "prev_rank": 182,
+      "change": {
+        "status": "up",
+        "delta": 18
+      },
+      "title": "Linger - Remastered 2026",
+      "artists": [
+        "The Cranberries"
+      ],
+      "track_id": "1WYrTfvKjQYaYfVziGG1ET",
+      "track_url": "https://open.spotify.com/track/1WYrTfvKjQYaYfVziGG1ET",
+      "peak_rank": 68,
+      "days_on_chart": 83,
+      "streams": 1283346
+    },
+    {
+      "rank": 165,
+      "prev_rank": 172,
+      "change": {
+        "status": "up",
+        "delta": 7
+      },
+      "title": "Feel Good Inc",
+      "artists": [
+        "Gorillaz"
+      ],
+      "track_id": "0d28khcov6AiegSCpG5TuT",
+      "track_url": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
+      "peak_rank": 39,
+      "days_on_chart": 714,
+      "streams": 1276546
+    },
+    {
+      "rank": 166,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Back In Black",
+      "artists": [
+        "AC/DC"
+      ],
+      "track_id": "08mG3Y1vljYA6bvDt4Wqkj",
+      "track_url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
+      "peak_rank": 133,
+      "days_on_chart": 18,
+      "streams": 1270142
+    },
+    {
+      "rank": 167,
+      "prev_rank": 164,
+      "change": {
+        "status": "down",
+        "delta": -3
+      },
+      "title": "Amor",
+      "artists": [
+        "Emmanuel Cortes"
+      ],
+      "track_id": "6r6IPuFvUX72kQGc9b46rk",
+      "track_url": "https://open.spotify.com/track/6r6IPuFvUX72kQGc9b46rk",
+      "peak_rank": 75,
+      "days_on_chart": 187,
+      "streams": 1269491
+    },
+    {
+      "rank": 168,
+      "prev_rank": 100,
+      "change": {
+        "status": "down",
+        "delta": -68
       },
       "title": "La Noche Perfecta",
       "artists": [
@@ -3574,134 +2951,15 @@
       "track_id": "2PaVEv17Rf8KIHQwb98zqF",
       "track_url": "https://open.spotify.com/track/2PaVEv17Rf8KIHQwb98zqF",
       "peak_rank": 91,
-      "days_on_chart": 13,
-      "streams": 1619417
+      "days_on_chart": 14,
+      "streams": 1266449
     },
     {
-      "rank": 133,
-      "prev_rank": 150,
+      "rank": 169,
+      "prev_rank": 170,
       "change": {
         "status": "up",
-        "delta": 17
-      },
-      "title": "Apocalypse",
-      "artists": [
-        "Cigarettes After Sex"
-      ],
-      "track_id": "1oAwsWBovWRIp7qLMGPIet",
-      "track_url": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet",
-      "peak_rank": 44,
-      "days_on_chart": 1567,
-      "streams": 1334735
-    },
-    {
-      "rank": 134,
-      "prev_rank": 154,
-      "change": {
-        "status": "up",
-        "delta": 20
-      },
-      "title": "Love Options",
-      "artists": [
-        "BESTie"
-      ],
-      "track_id": "63gCdrDtZlt1PMIGrzYEqt",
-      "track_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
-      "peak_rank": 134,
-      "days_on_chart": 4,
-      "streams": 1334578
-    },
-    {
-      "rank": 149,
-      "prev_rank": 166,
-      "change": {
-        "status": "up",
-        "delta": 17
-      },
-      "title": "Jingle Bell Rock - Daryl's Version",
-      "artists": [
-        "Daryl Hall & John Oates"
-      ],
-      "track_id": "6pVW5LRWgeLaHudxauOTJU",
-      "track_url": "https://open.spotify.com/track/6pVW5LRWgeLaHudxauOTJU",
-      "peak_rank": 25,
-      "days_on_chart": 128,
-      "streams": 1258356
-    },
-    {
-      "rank": 155,
-      "prev_rank": 180,
-      "change": {
-        "status": "up",
-        "delta": 25
-      },
-      "title": "nothing",
-      "artists": [
-        "Steve Lacy"
-      ],
-      "track_id": "3lIHa4fUwNKOCSS5k3Za0i",
-      "track_url": "https://open.spotify.com/track/3lIHa4fUwNKOCSS5k3Za0i",
-      "peak_rank": 86,
-      "days_on_chart": 46,
-      "streams": 1241118
-    },
-    {
-      "rank": 160,
-      "prev_rank": 195,
-      "change": {
-        "status": "up",
-        "delta": 35
-      },
-      "title": "The Man Who Can't Be Moved",
-      "artists": [
-        "The Script"
-      ],
-      "track_id": "3nqqDo8CcCLke3ZoTgiOKf",
-      "track_url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
-      "peak_rank": 79,
-      "days_on_chart": 408,
-      "streams": 1221916
-    },
-    {
-      "rank": 167,
-      "prev_rank": 196,
-      "change": {
-        "status": "up",
-        "delta": 29
-      },
-      "title": "honeybee",
-      "artists": [
-        "Olivia Rodrigo"
-      ],
-      "track_id": "4kX7xkopoXZCfE1D6fNwl2",
-      "track_url": "https://open.spotify.com/track/4kX7xkopoXZCfE1D6fNwl2",
-      "peak_rank": 4,
-      "days_on_chart": 188,
-      "streams": 1196763
-    },
-    {
-      "rank": 168,
-      "prev_rank": 191,
-      "change": {
-        "status": "up",
-        "delta": 23
-      },
-      "title": "Do You Hear What I Hear? - Remastered 2006",
-      "artists": [
-        "Bing Crosby"
-      ],
-      "track_id": "4cQ9ucRx0brWky04cw1Mxr",
-      "track_url": "https://open.spotify.com/track/4cQ9ucRx0brWky04cw1Mxr",
-      "peak_rank": 51,
-      "days_on_chart": 13,
-      "streams": 1193682
-    },
-    {
-      "rank": 170,
-      "prev_rank": 193,
-      "change": {
-        "status": "up",
-        "delta": 23
+        "delta": 1
       },
       "title": "See You Again",
       "artists": [
@@ -3711,25 +2969,741 @@
       "track_id": "7KA4W4McWYRpgf0fWsJZWB",
       "track_url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
       "peak_rank": 13,
-      "days_on_chart": 1339,
-      "streams": 1185525
+      "days_on_chart": 1340,
+      "streams": 1262591
+    },
+    {
+      "rank": 170,
+      "prev_rank": 179,
+      "change": {
+        "status": "up",
+        "delta": 9
+      },
+      "title": "Into You",
+      "artists": [
+        "Ariana Grande"
+      ],
+      "track_id": "7yHEDfrJNd0zWOfXwydNH0",
+      "track_url": "https://open.spotify.com/track/7yHEDfrJNd0zWOfXwydNH0",
+      "peak_rank": 12,
+      "days_on_chart": 549,
+      "streams": 1262277
+    },
+    {
+      "rank": 171,
+      "prev_rank": 140,
+      "change": {
+        "status": "down",
+        "delta": -31
+      },
+      "title": "The Christmas Song",
+      "artists": [
+        "Olivia Dean"
+      ],
+      "track_id": "4WRb5qAPnvMbUIrnjLaggC",
+      "track_url": "https://open.spotify.com/track/4WRb5qAPnvMbUIrnjLaggC",
+      "peak_rank": 131,
+      "days_on_chart": 4,
+      "streams": 1255145
+    },
+    {
+      "rank": 172,
+      "prev_rank": 194,
+      "change": {
+        "status": "up",
+        "delta": 22
+      },
+      "title": "Somewhere Only We Know",
+      "artists": [
+        "Keane"
+      ],
+      "track_id": "0ll8uFnc0nANY35E0Lfxvg",
+      "track_url": "https://open.spotify.com/track/0ll8uFnc0nANY35E0Lfxvg",
+      "peak_rank": 60,
+      "days_on_chart": 1450,
+      "streams": 1252806
+    },
+    {
+      "rank": 173,
+      "prev_rank": 183,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "Closer",
+      "artists": [
+        "The Chainsmokers",
+        "Halsey"
+      ],
+      "track_id": "7BKLCZ1jbUBVqRi2FVlTVw",
+      "track_url": "https://open.spotify.com/track/7BKLCZ1jbUBVqRi2FVlTVw",
+      "peak_rank": 1,
+      "days_on_chart": 2023,
+      "streams": 1251222
+    },
+    {
+      "rank": 174,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "DMX - Olivia La Flaka 2",
+      "artists": [
+        "Natanael Cano",
+        "Tito Double P",
+        "Victor Mendivil",
+        "Ovi"
+      ],
+      "track_id": "5c33mICcgyyVw6XlSYrmTT",
+      "track_url": "https://open.spotify.com/track/5c33mICcgyyVw6XlSYrmTT",
+      "peak_rank": 112,
+      "days_on_chart": 3,
+      "streams": 1246176
+    },
+    {
+      "rank": 175,
+      "prev_rank": 166,
+      "change": {
+        "status": "down",
+        "delta": -9
+      },
+      "title": "I Saw Mommy Kissing Santa Claus",
+      "artists": [
+        "The Jackson 5"
+      ],
+      "track_id": "3lkYS3iMpWMVpaJ0yJAFrJ",
+      "track_url": "https://open.spotify.com/track/3lkYS3iMpWMVpaJ0yJAFrJ",
+      "peak_rank": 36,
+      "days_on_chart": 47,
+      "streams": 1244668
+    },
+    {
+      "rank": 176,
+      "prev_rank": 177,
+      "change": {
+        "status": "up",
+        "delta": 1
+      },
+      "title": "Let Down",
+      "artists": [
+        "Radiohead"
+      ],
+      "track_id": "2fuYa3Lx06QQJAm0MjztKr",
+      "track_url": "https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr",
+      "peak_rank": 49,
+      "days_on_chart": 444,
+      "streams": 1241476
+    },
+    {
+      "rank": 177,
+      "prev_rank": 181,
+      "change": {
+        "status": "up",
+        "delta": 4
+      },
+      "title": "On The Floor",
+      "artists": [
+        "Jennifer Lopez",
+        "Pitbull"
+      ],
+      "track_id": "3C0nOe05EIt1390bVABLyN",
+      "track_url": "https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN",
+      "peak_rank": 21,
+      "days_on_chart": 210,
+      "streams": 1241246
     },
     {
       "rank": 178,
-      "prev_rank": 197,
+      "prev_rank": 187,
       "change": {
         "status": "up",
-        "delta": 19
+        "delta": 9
       },
-      "title": "What Christmas Means To Me",
+      "title": "Viva La Vida",
       "artists": [
-        "Stevie Wonder"
+        "Coldplay"
       ],
-      "track_id": "1V0qqWBbIWt8hlAjxTZedR",
-      "track_url": "https://open.spotify.com/track/1V0qqWBbIWt8hlAjxTZedR",
-      "peak_rank": 42,
-      "days_on_chart": 49,
-      "streams": 1149297
+      "track_id": "1mea3bSkSGXuIRvnydlB5b",
+      "track_url": "https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b",
+      "peak_rank": 27,
+      "days_on_chart": 1604,
+      "streams": 1236881
+    },
+    {
+      "rank": 179,
+      "prev_rank": 185,
+      "change": {
+        "status": "up",
+        "delta": 6
+      },
+      "title": "Don't Stop The Music",
+      "artists": [
+        "Rihanna"
+      ],
+      "track_id": "1Jo0Zg7XlrA6z0mFTZVdkn",
+      "track_url": "https://open.spotify.com/track/1Jo0Zg7XlrA6z0mFTZVdkn",
+      "peak_rank": 56,
+      "days_on_chart": 387,
+      "streams": 1236546
+    },
+    {
+      "rank": 180,
+      "prev_rank": 190,
+      "change": {
+        "status": "up",
+        "delta": 10
+      },
+      "title": "Yellow",
+      "artists": [
+        "Coldplay"
+      ],
+      "track_id": "3AJwUDP919kvQ9QcozQPxg",
+      "track_url": "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg",
+      "peak_rank": 15,
+      "days_on_chart": 2178,
+      "streams": 1234334
+    },
+    {
+      "rank": 181,
+      "prev_rank": 173,
+      "change": {
+        "status": "down",
+        "delta": -8
+      },
+      "title": "Good Looking",
+      "artists": [
+        "Suki Waterhouse"
+      ],
+      "track_id": "026wpXkLAjImiWOzzcJBHj",
+      "track_url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
+      "peak_rank": 155,
+      "days_on_chart": 11,
+      "streams": 1233375
+    },
+    {
+      "rank": 182,
+      "prev_rank": 162,
+      "change": {
+        "status": "down",
+        "delta": -20
+      },
+      "title": "체포하겠어",
+      "artists": [
+        "ILLIT"
+      ],
+      "track_id": "30T1Q5lsYzCEKzifUWwFWM",
+      "track_url": "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM",
+      "peak_rank": 69,
+      "days_on_chart": 39,
+      "streams": 1232713
+    },
+    {
+      "rank": 183,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "Te Imagino",
+      "artists": [
+        "Myke Towers"
+      ],
+      "track_id": "2zMwhxsn38rjCCnIwpaoh4",
+      "track_url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
+      "peak_rank": 183,
+      "days_on_chart": 1,
+      "streams": 1230801
+    },
+    {
+      "rank": 184,
+      "prev_rank": 168,
+      "change": {
+        "status": "down",
+        "delta": -16
+      },
+      "title": "Do You Hear What I Hear? - Remastered 2006",
+      "artists": [
+        "Bing Crosby"
+      ],
+      "track_id": "4cQ9ucRx0brWky04cw1Mxr",
+      "track_url": "https://open.spotify.com/track/4cQ9ucRx0brWky04cw1Mxr",
+      "peak_rank": 51,
+      "days_on_chart": 14,
+      "streams": 1227313
+    },
+    {
+      "rank": 185,
+      "prev_rank": 188,
+      "change": {
+        "status": "up",
+        "delta": 3
+      },
+      "title": "Zombie - 2025 Remastered",
+      "artists": [
+        "The Cranberries"
+      ],
+      "track_id": "3gjHnylel3PTRpjS44ocqr",
+      "track_url": "https://open.spotify.com/track/3gjHnylel3PTRpjS44ocqr",
+      "peak_rank": 49,
+      "days_on_chart": 102,
+      "streams": 1226593
+    },
+    {
+      "rank": 186,
+      "prev_rank": 175,
+      "change": {
+        "status": "down",
+        "delta": -11
+      },
+      "title": "Dreams - 2001 Remaster",
+      "artists": [
+        "Fleetwood Mac"
+      ],
+      "track_id": "53qkszfgztIvkFyF31GfdQ",
+      "track_url": "https://open.spotify.com/track/53qkszfgztIvkFyF31GfdQ",
+      "peak_rank": 43,
+      "days_on_chart": 253,
+      "streams": 1224300
+    },
+    {
+      "rank": 187,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Umbrella",
+      "artists": [
+        "Rihanna",
+        "JAŸ-Z"
+      ],
+      "track_id": "2yPoXCs7BSIUrucMdK5PzV",
+      "track_url": "https://open.spotify.com/track/2yPoXCs7BSIUrucMdK5PzV",
+      "peak_rank": 15,
+      "days_on_chart": 246,
+      "streams": 1220155
+    },
+    {
+      "rank": 188,
+      "prev_rank": 199,
+      "change": {
+        "status": "up",
+        "delta": 11
+      },
+      "title": "Sexo Nama",
+      "artists": [
+        "Anuel AA",
+        "De La Rose"
+      ],
+      "track_id": "0quNm8c3QIzX86qnIXp5in",
+      "track_url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
+      "peak_rank": 12,
+      "days_on_chart": 25,
+      "streams": 1218259
+    },
+    {
+      "rank": 189,
+      "prev_rank": 150,
+      "change": {
+        "status": "down",
+        "delta": -39
+      },
+      "title": "ako ang bagyo",
+      "artists": [
+        "SHEAN"
+      ],
+      "track_id": "1EqRuhrJZU5R7aeWyw1z8D",
+      "track_url": "https://open.spotify.com/track/1EqRuhrJZU5R7aeWyw1z8D",
+      "peak_rank": 57,
+      "days_on_chart": 57,
+      "streams": 1216377
+    },
+    {
+      "rank": 190,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Only Girl (In The World)",
+      "artists": [
+        "Rihanna"
+      ],
+      "track_id": "2ENexcMEMsYk0rVJigVD3i",
+      "track_url": "https://open.spotify.com/track/2ENexcMEMsYk0rVJigVD3i",
+      "peak_rank": 45,
+      "days_on_chart": 393,
+      "streams": 1215272
+    },
+    {
+      "rank": 191,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Give Me Everything",
+      "artists": [
+        "Pitbull",
+        "Ne-Yo",
+        "AFROJACK",
+        "Nayer"
+      ],
+      "track_id": "4QNpBfC0zvjKqPJcyqBy9W",
+      "track_url": "https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W",
+      "peak_rank": 58,
+      "days_on_chart": 770,
+      "streams": 1212454
+    },
+    {
+      "rank": 192,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Thunderstruck",
+      "artists": [
+        "AC/DC"
+      ],
+      "track_id": "57bgtoPSgt236HzfBOd8kj",
+      "track_url": "https://open.spotify.com/track/57bgtoPSgt236HzfBOd8kj",
+      "peak_rank": 104,
+      "days_on_chart": 175,
+      "streams": 1211058
+    },
+    {
+      "rank": 193,
+      "prev_rank": 176,
+      "change": {
+        "status": "down",
+        "delta": -17
+      },
+      "title": "Who Knows",
+      "artists": [
+        "Daniel Caesar"
+      ],
+      "track_id": "6DH13QYXK7lKkYHSU88N48",
+      "track_url": "https://open.spotify.com/track/6DH13QYXK7lKkYHSU88N48",
+      "peak_rank": 51,
+      "days_on_chart": 254,
+      "streams": 1208836
+    },
+    {
+      "rank": 194,
+      "prev_rank": 125,
+      "change": {
+        "status": "down",
+        "delta": -69
+      },
+      "title": "Postinho de Gasolina",
+      "artists": [
+        "João Gustavo e Murilo",
+        "Grelo"
+      ],
+      "track_id": "4RuRAwMmuBxw4QsKeFVhxh",
+      "track_url": "https://open.spotify.com/track/4RuRAwMmuBxw4QsKeFVhxh",
+      "peak_rank": 25,
+      "days_on_chart": 82,
+      "streams": 1204899
+    },
+    {
+      "rank": 195,
+      "prev_rank": 195,
+      "change": {
+        "status": "same",
+        "delta": 0
+      },
+      "title": "Don't Dream It's Over",
+      "artists": [
+        "Crowded House"
+      ],
+      "track_id": "7G7tgVYORlDuVprcYHuFJh",
+      "track_url": "https://open.spotify.com/track/7G7tgVYORlDuVprcYHuFJh",
+      "peak_rank": 102,
+      "days_on_chart": 20,
+      "streams": 1204352
+    },
+    {
+      "rank": 196,
+      "prev_rank": 191,
+      "change": {
+        "status": "down",
+        "delta": -5
+      },
+      "title": "Tu Boda",
+      "artists": [
+        "Oscar Maydon",
+        "Fuerza Regida"
+      ],
+      "track_id": "1cOboCuWYI2osTOfolMRS6",
+      "track_url": "https://open.spotify.com/track/1cOboCuWYI2osTOfolMRS6",
+      "peak_rank": 4,
+      "days_on_chart": 305,
+      "streams": 1198286
+    },
+    {
+      "rank": 197,
+      "prev_rank": 180,
+      "change": {
+        "status": "down",
+        "delta": -17
+      },
+      "title": "Beat It",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "track_id": "3BovdzfaX4jb5KFQwoPfAw",
+      "track_url": "https://open.spotify.com/track/3BovdzfaX4jb5KFQwoPfAw",
+      "peak_rank": 5,
+      "days_on_chart": 261,
+      "streams": 1197061
+    },
+    {
+      "rank": 198,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Can't Hold Us",
+      "artists": [
+        "Macklemore & Ryan Lewis",
+        "Macklemore",
+        "Ryan Lewis",
+        "Ray Dalton"
+      ],
+      "track_id": "22skzmqfdWrjJylampe0kt",
+      "track_url": "https://open.spotify.com/track/22skzmqfdWrjJylampe0kt",
+      "peak_rank": 47,
+      "days_on_chart": 1444,
+      "streams": 1196892
+    },
+    {
+      "rank": 199,
+      "prev_rank": null,
+      "change": {
+        "status": "re-entry",
+        "delta": null
+      },
+      "title": "Losing My Religion",
+      "artists": [
+        "R.E.M."
+      ],
+      "track_id": "31AOj9sFz2gM0O3hMARRBx",
+      "track_url": "https://open.spotify.com/track/31AOj9sFz2gM0O3hMARRBx",
+      "peak_rank": 162,
+      "days_on_chart": 19,
+      "streams": 1196124
+    },
+    {
+      "rank": 200,
+      "prev_rank": 198,
+      "change": {
+        "status": "down",
+        "delta": -2
+      },
+      "title": "No Scrubs",
+      "artists": [
+        "TLC"
+      ],
+      "track_id": "1KGi9sZVMeszgZOWivFpxs",
+      "track_url": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
+      "peak_rank": 47,
+      "days_on_chart": 109,
+      "streams": 1195853
+    }
+  ],
+  "new_entries": [
+    {
+      "rank": 183,
+      "prev_rank": null,
+      "change": {
+        "status": "new",
+        "delta": null
+      },
+      "title": "Te Imagino",
+      "artists": [
+        "Myke Towers"
+      ],
+      "track_id": "2zMwhxsn38rjCCnIwpaoh4",
+      "track_url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
+      "peak_rank": 183,
+      "days_on_chart": 1,
+      "streams": 1230801
+    }
+  ],
+  "top_climbers": [
+    {
+      "rank": 66,
+      "prev_rank": 96,
+      "change": {
+        "status": "up",
+        "delta": 30
+      },
+      "title": "Do I Wanna Know?",
+      "artists": [
+        "Arctic Monkeys"
+      ],
+      "track_id": "5FVd6KXrgO9B3JPmC8OPst",
+      "track_url": "https://open.spotify.com/track/5FVd6KXrgO9B3JPmC8OPst",
+      "peak_rank": 55,
+      "days_on_chart": 1523,
+      "streams": 1958899
+    },
+    {
+      "rank": 75,
+      "prev_rank": 99,
+      "change": {
+        "status": "up",
+        "delta": 24
+      },
+      "title": "UNETHICAL",
+      "artists": [
+        "Faouzia"
+      ],
+      "track_id": "7G8EmDx7L5zRHb6rBJDqEG",
+      "track_url": "https://open.spotify.com/track/7G8EmDx7L5zRHb6rBJDqEG",
+      "peak_rank": 64,
+      "days_on_chart": 82,
+      "streams": 1867926
+    },
+    {
+      "rank": 82,
+      "prev_rank": 102,
+      "change": {
+        "status": "up",
+        "delta": 20
+      },
+      "title": "Loser",
+      "artists": [
+        "Tame Impala"
+      ],
+      "track_id": "7bxaFZ1O3cHkgLKMsdC3xR",
+      "track_url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR",
+      "peak_rank": 1,
+      "days_on_chart": 144,
+      "streams": 1801023
+    },
+    {
+      "rank": 96,
+      "prev_rank": 119,
+      "change": {
+        "status": "up",
+        "delta": 23
+      },
+      "title": "Shotta's.",
+      "artists": [
+        "Season 25"
+      ],
+      "track_id": "1ApUYfDejOBvrTnar2Wyf3",
+      "track_url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3",
+      "peak_rank": 52,
+      "days_on_chart": 44,
+      "streams": 1718681
+    },
+    {
+      "rank": 105,
+      "prev_rank": 126,
+      "change": {
+        "status": "up",
+        "delta": 21
+      },
+      "title": "Bring Me To Life",
+      "artists": [
+        "Evanescence"
+      ],
+      "track_id": "0COqiPhxzoWICwFCS4eZcp",
+      "track_url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
+      "peak_rank": 41,
+      "days_on_chart": 616,
+      "streams": 1641661
+    },
+    {
+      "rank": 125,
+      "prev_rank": 158,
+      "change": {
+        "status": "up",
+        "delta": 33
+      },
+      "title": "Music All Over Her Body",
+      "artists": [
+        "Finn Askew"
+      ],
+      "track_id": "6oR9Lb8TWwZ60ybem3SHF8",
+      "track_url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
+      "peak_rank": 125,
+      "days_on_chart": 8,
+      "streams": 1492345
+    },
+    {
+      "rank": 143,
+      "prev_rank": 163,
+      "change": {
+        "status": "up",
+        "delta": 20
+      },
+      "title": "Riptide",
+      "artists": [
+        "Vance Joy"
+      ],
+      "track_id": "7yq4Qj7cqayVTp3FF9CWbm",
+      "track_url": "https://open.spotify.com/track/7yq4Qj7cqayVTp3FF9CWbm",
+      "peak_rank": 16,
+      "days_on_chart": 2861,
+      "streams": 1353038
+    },
+    {
+      "rank": 159,
+      "prev_rank": 192,
+      "change": {
+        "status": "up",
+        "delta": 33
+      },
+      "title": "My Moon My Man",
+      "artists": [
+        "FINNEAS"
+      ],
+      "track_id": "3VYSKGBdjbGC4owpHULCPe",
+      "track_url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe",
+      "peak_rank": 60,
+      "days_on_chart": 25,
+      "streams": 1296731
+    },
+    {
+      "rank": 161,
+      "prev_rank": 184,
+      "change": {
+        "status": "up",
+        "delta": 23
+      },
+      "title": "The Reason",
+      "artists": [
+        "Hoobastank"
+      ],
+      "track_id": "5B5eTk7DF8KVp1zpQoY1XY",
+      "track_url": "https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY",
+      "peak_rank": 105,
+      "days_on_chart": 67,
+      "streams": 1294196
+    },
+    {
+      "rank": 172,
+      "prev_rank": 194,
+      "change": {
+        "status": "up",
+        "delta": 22
+      },
+      "title": "Somewhere Only We Know",
+      "artists": [
+        "Keane"
+      ],
+      "track_id": "0ll8uFnc0nANY35E0Lfxvg",
+      "track_url": "https://open.spotify.com/track/0ll8uFnc0nANY35E0Lfxvg",
+      "peak_rank": 60,
+      "days_on_chart": 1450,
+      "streams": 1252806
     }
   ]
 }
